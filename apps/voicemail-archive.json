@@ -7,6 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
+      "id": "public-release-422984628",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:13:22Z",
+      "kind": "release",
+      "version": "1.0.0",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Native voicemail review, screenshot OCR, transcription correction and chronological evidence-package export."
+        },
+        {
+          "category": "new",
+          "text": "One A4 PDF page per record, with an enlarged screenshot and a tested 400-word transcription allowance."
+        }
+      ],
+      "releaseUrl": "https://github.com/sideways-living/releases/releases/tag/voicemail-archive-v1.0.0-5"
+    },
+    {
       "id": "9936a3979f778aaef2db0e2692df49fcf45d4caa",
       "date": "2026-10-28",
       "kind": "development",
