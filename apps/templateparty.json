@@ -7,652 +7,334 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-f5413d483b977feb3e4c",
+      "id": "history-025e1d9b7c74b8a80269",
       "date": "2026-10-25",
       "occurredAt": "2026-10-24T22:20:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated installation and automatic updates."
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-743f2237e282dedc6602",
+      "id": "history-3496b7ba91d401f537b4",
       "date": "2026-10-25",
       "occurredAt": "2026-10-24T22:20:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-c213492bc0fd9ab8e316",
-      "date": "2026-10-25",
-      "occurredAt": "2026-10-24T22:20:19+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-4a1c408213a7fe45dd1a",
+      "id": "history-b15a8fe2b08c2702cd22",
       "date": "2026-10-24",
       "occurredAt": "2026-10-24T10:45:59+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for installation and automatic updates."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-d27f6d50a03b8aed479d",
-      "date": "2026-10-24",
-      "occurredAt": "2026-10-24T10:45:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e70eedf433771a3a013e",
+      "id": "history-1fd1e8ee1641f1b631ff",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T13:52:50+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for report generation rules."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving report generation rules."
     },
     {
-      "id": "history-c9fb0874f002c8f9be3d",
+      "id": "history-9aacfbb830809e1403dd",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T13:43:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-2ef17a1e474f0cfde0f3",
+      "id": "history-191a8095ee1885ce52a4",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T13:39:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-03dc09f8dcf270a7c97a",
+      "id": "history-ac072119490c2f33633d",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T13:39:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated financial record workflows."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-6c1ae194f6bafa646de8",
-      "date": "2026-09-01",
-      "occurredAt": "2026-09-01T13:39:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
-    },
-    {
-      "id": "history-5db7720a30e56e5993b3",
-      "date": "2026-09-01",
-      "occurredAt": "2026-09-01T13:39:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-117569fa9ab31082a103",
-      "date": "2026-09-01",
-      "occurredAt": "2026-09-01T13:32:00+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device synchronization."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1445f65635b9f0238a7c",
-      "date": "2026-09-01",
-      "occurredAt": "2026-09-01T13:32:00+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3ac6d66f780352727440",
+      "id": "history-48d8e871fc3a5a70d99c",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T12:17:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated report generation rules."
+      "summary": "Development source records changes involving text recognition and extraction."
     },
     {
-      "id": "history-d6a6df3e332fe391c55b",
-      "date": "2026-09-01",
-      "occurredAt": "2026-09-01T12:17:25+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated text recognition and extraction."
-    },
-    {
-      "id": "history-c214ad9ba4bfa915d4cf",
+      "id": "history-d928eb3b7797874eab7a",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T12:11:10+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-3d86e9d5e1ab192c6bc3",
+      "id": "history-2559baccdc801d24d9b1",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T11:54:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-cfde1aa811deffcc2ac9",
+      "id": "history-cb8e7f29d8068a1b77f2",
       "date": "2026-09-01",
       "occurredAt": "2026-09-01T11:47:21+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-7d489ebdce9ce093f8e2",
+      "id": "history-def6dfc23b796fa8d2e8",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:53:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-49d2e9f03b364e484ef6",
+      "id": "history-bbdb251a9f145d982133",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:53:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated app settings."
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-98ff9a3eae6be6a91814",
+      "id": "history-59aadb93ffdfa8591fcd",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:49:36+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-2449f9be293420f80e97",
+      "id": "history-58cb0db2f2f71db58273",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:45:21+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for financial record workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-9b35c93473b459080a6d",
-      "date": "2026-08-28",
-      "occurredAt": "2026-08-27T17:45:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8836c4cc99341ed57891",
+      "id": "history-f8445616d6ece7afd05e",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:42:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-2c43d293c4276117cc3c",
+      "id": "history-ba00796450115bc95e95",
       "date": "2026-08-28",
       "occurredAt": "2026-08-27T17:38:36+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-846592a96aa632ff26fa",
-      "date": "2026-08-28",
-      "occurredAt": "2026-08-27T17:34:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
-    },
-    {
-      "id": "history-a5b702d7c7c21a7d64e0",
+      "id": "history-5b3cdc2879b496c1b88c",
       "date": "2026-08-27",
       "occurredAt": "2026-08-27T11:52:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated report generation rules."
+      "summary": "Development source records changes involving report generation rules."
     },
     {
-      "id": "history-6a4b4423ad1a923a5077",
+      "id": "history-a12d610514ae0ec278b8",
       "date": "2026-08-27",
-      "occurredAt": "2026-08-27T11:52:47+00:00",
+      "occurredAt": "2026-08-27T11:44:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-c08fb5089483aeae82c8",
+      "id": "history-5fecc22408e935c8b5be",
       "date": "2026-08-27",
       "occurredAt": "2026-08-27T11:44:42+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device synchronization."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-bc82d77d7fa1bb94cd1a",
+      "id": "history-297c398396fa4f2c80b7",
       "date": "2026-08-27",
       "occurredAt": "2026-08-27T11:44:42+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for app settings."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-758ff331553c98ad85b3",
-      "date": "2026-08-27",
-      "occurredAt": "2026-08-27T11:44:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-70b15ca534bf3d9b4aad",
+      "id": "history-8d2f6b586532978a44ff",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T12:36:10+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-3e6c6e79b860f92489f6",
+      "id": "history-198ed95e13515d1dd025",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T12:36:10+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-0a151981d9b9c965ab30",
+      "id": "history-17d1e764300f980fb99d",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T11:41:47+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-f68a8dcbc5cc79074102",
+      "id": "history-e9591a5dc3b35c1ff51f",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T09:24:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-bba47fabc608c4751efd",
+      "id": "history-b9c9f22203b9c3a25bbe",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T09:20:45+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-21b84e9f790f58d29fc6",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T09:20:45+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4bda85f50ec8f50a1885",
+      "id": "history-f02bfd47734041582329",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T09:17:36+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving report generation rules."
     },
     {
-      "id": "history-bbb827236ae90019f1f9",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T09:17:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated report generation rules."
-    },
-    {
-      "id": "history-b1730cca78a66aaf6214",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T09:17:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated financial record workflows."
-    },
-    {
-      "id": "history-e764a8763d6f393e37f1",
+      "id": "history-d1f37ad78d11545d5e36",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T07:38:21+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving document management."
     },
     {
-      "id": "history-1066d112e6b6a7c144fc",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T07:38:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for document management."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2de9c57478dbfe590ac9",
+      "id": "history-314bad4a93b4f44608d0",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T07:29:07+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device synchronization."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-9c9f28469317019b445b",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T07:29:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-48919d8bac0d1b4a8d43",
+      "id": "history-b5cc8076e181498d2dfb",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T01:14:13+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-0b20250188992a943ca0",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T00:51:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
-    },
-    {
-      "id": "history-d2e8129c0dba3329cc1f",
+      "id": "history-e4d85991aa51186ddc4d",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T00:47:12+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
+      "summary": "Development source records changes involving private storage and vault access."
     },
     {
-      "id": "history-65c6fcd5caf396685c84",
+      "id": "history-b7969e22f94a9cdb6e3a",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T00:40:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for report generation rules."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-67037e0fd38c0cc8169a",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-26T00:40:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for text recognition and extraction."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-5f877da4008c4ee7336e",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-25T22:52:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving text recognition and extraction."
     },
     {
-      "id": "history-cb1923db67918aa31d0b",
+      "id": "history-0bc2b413fc1917499008",
       "date": "2026-08-26",
       "occurredAt": "2026-08-25T17:33:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated backup and restoration."
-    },
-    {
-      "id": "history-a42f1de610856224f0f0",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-25T16:54:45+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2c56b359a2b63120c161",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-25T16:54:45+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-04c4a09ae069ae5f09ae",
-      "date": "2026-08-26",
-      "occurredAt": "2026-08-25T16:43:11+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for backup and restoration."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving backup and restoration."
     }
   ],
   "sourceAudit": {
@@ -673,7 +355,6 @@
     "accessUrl": "https://github.com/sideways-living/templateparty-releases/releases",
     "accessLabel": "View downloads and release availability",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=TemplateParty%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

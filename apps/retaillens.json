@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-3cb629c5072c587eeb39",
+      "id": "history-326542562ea3a0313911",
       "date": "2025-11-11",
       "occurredAt": "2025-11-10T22:51:51.386000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving maps and location handling."
     },
     {
       "id": "68f12b61294de359fc0fcaa5",
@@ -43,24 +43,14 @@
       "occurredAt": "2025-10-16T17:15:55.297000+00:00"
     },
     {
-      "id": "history-68019124fda1e784526b",
+      "id": "history-068de4422a32026c464e",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:40:40.449000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
-    },
-    {
-      "id": "history-8659ee232e003139f0eb",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-16T16:40:40.449000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving maps and location handling."
     },
     {
       "id": "68f11ec241f42cba89626c09",
@@ -89,118 +79,64 @@
       "occurredAt": "2025-10-16T16:31:01.343000+00:00"
     },
     {
-      "id": "history-a31ce23e455464b4d166",
+      "id": "history-58c9d09d98c52fc80a9d",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:27:06.973000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
+      "summary": "Development source records changes involving merchant and location records."
     },
     {
-      "id": "history-d9d1b53a1d6cdf36e712",
+      "id": "history-de7f21e57ccc9987a0fd",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:27:06.973000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-754e96e13be2309d4b74",
+      "id": "history-eb477a3708d0161f96ee",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:21:50.596000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for maps and location handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-bc4c8b13a397316d6fe5",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-16T16:21:50.596000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2b9bf5a286613fcf0ac0",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-16T16:21:50.596000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3c6e72f103492fb4d909",
+      "id": "history-8b405a29f6e719446aab",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:19:54.968000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated accessibility and readability."
+      "summary": "Development source records changes involving accessibility and readability."
     },
     {
-      "id": "history-1b30cf00f8e6cef4c1b5",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-16T16:14:51.528000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of maps and location handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c501050878e87f960abf",
+      "id": "history-4a5ea0634bf396ee82c3",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:05:20.720000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of text recognition and extraction."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving text recognition and extraction."
     },
     {
-      "id": "history-1d6e6ad1d45eddefddd8",
+      "id": "history-7822b46803d5e2ec2b2d",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T15:54:25.388000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
       "id": "68f114c4bf2ae2f52ac8d885",
@@ -216,20 +152,6 @@
       "occurredAt": "2025-10-16T15:52:36.107000+00:00"
     },
     {
-      "id": "history-58bdb854ad3212015709",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-16T15:49:09.663000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
       "id": "history-43c6a1e229cafc1e7432",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T15:39:26.301000+00:00",
@@ -241,126 +163,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-ae85b73780c3feeebf23",
+      "id": "history-ae5768fee8eed40d1d55",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T05:47:12.944000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving maps and location handling."
     },
     {
-      "id": "history-b90170fe10737796be92",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-02T04:48:12.512000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of maps and location handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-48bba7a2d3c43f938852",
+      "id": "history-12f4a32467e3ba567a82",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:41:49.630000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-59c5aa324bda734506cb",
+      "id": "history-3fe1fb4c04ffb2b63853",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:41:49.630000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of images and photo review."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-1286ef266ffd04e554a9",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-02T04:41:49.630000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-5715e4b9955631c08258",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-02T04:37:41.650000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c2644295f53e3f058c95",
+      "id": "history-ec3eb51fe0e29523bdff",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:30:08.013000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for merchant and location records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-252573199779553d0e1e",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-02T04:30:08.013000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-ca0ebe04fac306acc150",
+      "id": "history-252f97105769ba41e68b",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:23:02.570000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
       "id": "68dd9a8ec51f7945d97070aa",
@@ -376,40 +226,6 @@
       "occurredAt": "2025-10-01T21:18:06.105000+00:00"
     },
     {
-      "id": "history-a8edf8e4afb94f98e424",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-01T20:18:50.519000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
-    },
-    {
-      "id": "history-764affcc975f6f33b630",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-01T20:18:50.519000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
-    },
-    {
-      "id": "history-6bcf5fee687c0ec4b174",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-01T20:17:09.178000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
       "id": "68dd8920225bb00664939193",
       "date": "2025-10-02",
       "kind": "development",
@@ -423,42 +239,14 @@
       "occurredAt": "2025-10-01T20:03:44.149000+00:00"
     },
     {
-      "id": "history-c9446ceae0c8b915ebf3",
+      "id": "history-5d7e7d1895c87d598573",
       "date": "2025-10-02",
-      "occurredAt": "2025-10-01T19:56:20.643000+00:00",
+      "occurredAt": "2025-10-01T19:47:58.304000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
-    },
-    {
-      "id": "history-b50242b2b59b10a56338",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-01T19:47:58.304000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for import and processing workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-74917b434135d7873c63",
-      "date": "2025-10-02",
-      "occurredAt": "2025-10-01T19:47:58.304000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for images and photo review."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
       "id": "history-cc4cb56762d9c60bbd11",
@@ -503,10 +291,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=RetailLens%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added smart parsing for pasted full addresses.",
-      "Added webpage parsing to fill location details."
-    ]
+    "relatedProductId": null
   }
 }

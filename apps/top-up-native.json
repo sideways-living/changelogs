@@ -85,90 +85,54 @@
       "occurredAt": "2026-05-07T00:26:06+00:00"
     },
     {
-      "id": "history-c856d1b30a7991b15bcb",
+      "id": "history-e95f31bb8554d56b98d1",
       "date": "2026-05-07",
       "occurredAt": "2026-05-07T00:01:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of device synchronization."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-02add2f16811bc975861",
-      "date": "2026-05-07",
-      "occurredAt": "2026-05-07T00:01:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of device records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b0c3cd7691eabe8d04b8",
+      "id": "history-928751400a7f8aefe1c8",
       "date": "2026-05-07",
       "occurredAt": "2026-05-07T00:00:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-38c59f1c12452cef3800",
-      "date": "2026-05-07",
-      "occurredAt": "2026-05-07T00:00:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated device records."
-    },
-    {
-      "id": "history-4065f388f954f0c2a8d4",
+      "id": "history-fa0e28656de3766881f4",
       "date": "2026-05-07",
       "occurredAt": "2026-05-06T23:58:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-b59dda8cae2587d81d23",
+      "id": "history-2ee87c9460585214ae4f",
       "date": "2026-05-07",
       "occurredAt": "2026-05-06T20:16:55+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-5ff1e909a675de86f0b6",
+      "id": "history-0f9bfc4a9f8a17c804a5",
       "date": "2026-05-07",
       "occurredAt": "2026-05-06T20:16:55+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for app settings."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving app settings."
     },
     {
       "id": "8285562ae1a0ac04507a80ce1c80e2a242df8e21",
@@ -262,32 +226,24 @@
       "occurredAt": "2026-05-06T18:58:50+00:00"
     },
     {
-      "id": "history-7315ef4db9d1b98457fe",
+      "id": "history-29cd1d6be153fb74f2a3",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T10:05:48+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device synchronization."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-d763370f178751ecb07c",
+      "id": "history-072a4f55fbf2304d1c90",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T10:05:48+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for widgets and companion views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving widgets and companion views."
     },
     {
       "id": "history-086af4045fa27dd232e6",
@@ -301,342 +257,154 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-28707daef13b09e9f59f",
+      "id": "history-3336421be6a6b35fb020",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T04:26:33+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated voucher management."
+      "summary": "Development source records changes involving voucher management."
     },
     {
-      "id": "history-f0f3ceb061c4c70df0d2",
+      "id": "history-b15a6a45453c9a9612b6",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T04:21:11+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-fc3c2532db129c93ef88",
+      "id": "history-853a1749337a0dec90d0",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T04:12:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-947da0c77ce318190722",
+      "id": "history-23f3e41424687c068da2",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T04:12:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-e173f8484cee232f8d63",
+      "id": "history-40667293da886440b223",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T04:12:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-b92ec0c55fd5943baa24",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T04:06:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-422e864ad686081fa9d6",
+      "id": "history-aec351e6f099968c76c6",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:47:12+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6622f0f6afea3845b97c",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:39:18+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated signature capture."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-836e87699d363a138889",
+      "id": "history-167426e85c8077c20103",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:33:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated connections and collection status."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-dc922954b9a953180265",
+      "id": "history-0c4437c7751f90e9530b",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:33:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated text recognition and extraction."
+      "summary": "Development source records changes involving text recognition and extraction."
     },
     {
-      "id": "history-ca04a70dc848af75204f",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:33:34+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-7419ec07fb2d4c57415b",
+      "id": "history-1715566a8f64c57e7120",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:24:18+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of visual presentation."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving profiles and contacts."
     },
     {
-      "id": "history-70a9bbea3333d5ee7a75",
+      "id": "history-6d8e87d49b28e62cb47a",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:24:18+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of profiles and contacts."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving optional Pro features."
     },
     {
-      "id": "history-92ea01b93905a48e5a1a",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:24:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of optional Pro features."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-868b9668a17032f5aaac",
+      "id": "history-27f22f45dec77a60a8c3",
       "date": "2026-05-06",
       "occurredAt": "2026-05-06T01:01:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-29c4b95210e135930409",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:01:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-86f2317c724e269f6708",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:01:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of widgets and companion views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-bd55ffe4e32dfb05d274",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:01:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-ec117cc7e8aa0079cd4c",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:00:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-0dbd0cd1ab8316449232",
+      "id": "history-86561de74ea774342911",
       "date": "2026-05-06",
-      "occurredAt": "2026-05-06T01:00:02+00:00",
+      "occurredAt": "2026-05-06T01:01:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-937c02b1a01c9a28d539",
+      "id": "history-e2a018a0b8e916993e1f",
       "date": "2026-05-06",
       "occurredAt": "2026-05-05T23:39:43+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of text recognition and extraction."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-ae6bbe20246393e42b98",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-05T23:39:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of search and filtering."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-0e3c457cc8a6df87c133",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-05T23:38:04+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of voucher management."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-573c8f4650c23c97b371",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-05T23:31:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of images and photo review."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-da8485ee3d9589c1494b",
+      "id": "history-09eb53472fe53fd8e276",
       "date": "2026-05-06",
       "occurredAt": "2026-05-05T23:30:47+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of app settings."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-ed8ce59ea12dbcbae50d",
+      "id": "history-12c3336b4e8905a6e99b",
       "date": "2026-05-06",
       "occurredAt": "2026-05-05T23:25:44+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f4ee6adf041ad5741fd8",
-      "date": "2026-05-06",
-      "occurredAt": "2026-05-05T23:25:44+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
       "id": "97b5c73e711fd0e0a05d46845bf710be9a0e4a36",
@@ -670,13 +438,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Top-up%20native%20access",
-    "relatedProductId": "top-up-mobile",
-    "features": [
-      "Added CSV, JSON, and PDF voucher export.",
-      "Added expiry warnings and notifications.",
-      "Added raw OCR text and confidence scores to voucher records.",
-      "Added side-by-side duplicate voucher comparison and merging.",
-      "Added spend tracking and a network breakdown dashboard."
-    ]
+    "relatedProductId": "top-up-mobile"
   }
 }

@@ -7,18 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-229f9ae129db36d36243",
+      "id": "history-c78ce278f043aa8617a0",
       "date": "2026-01-06",
       "occurredAt": "2026-01-05T13:29:19.571000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
       "id": "695bbc2fbcdc5fa8c7ebe564",
@@ -47,44 +43,24 @@
       "occurredAt": "2026-01-05T13:25:56.275000+00:00"
     },
     {
-      "id": "history-34990fef72e53b162701",
+      "id": "history-ab5a76d0bb6f2019386c",
       "date": "2026-01-06",
       "occurredAt": "2026-01-05T13:24:42.400000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-87159e857a622e8bb7ec",
-      "date": "2026-01-06",
-      "occurredAt": "2026-01-05T13:24:42.400000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
-    },
-    {
-      "id": "history-1cbe3cfd4905283fc215",
+      "id": "history-14d0adb63c7090bdcb0a",
       "date": "2026-01-06",
       "occurredAt": "2026-01-05T13:23:07.694000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-4dc0f179708e47d79128",
-      "date": "2026-01-05",
-      "occurredAt": "2026-01-04T23:14:12.954000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
       "id": "695af2cc62469c018bab0934",
@@ -100,24 +76,14 @@
       "occurredAt": "2026-01-04T23:07:56.674000+00:00"
     },
     {
-      "id": "history-9206b3fcf1cbcfe9249b",
-      "date": "2026-01-05",
-      "occurredAt": "2026-01-04T23:06:46.386000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-239ed1876a5d6197e3ef",
+      "id": "history-590ddd21cb7d3723a313",
       "date": "2026-01-05",
       "occurredAt": "2026-01-04T22:56:11.153000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
       "id": "695ae96f47073a5494602dfc",
@@ -203,10 +169,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MugshotMaker%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a passport-photo overlay guide.",
-      "Created the passport-photo workflow."
-    ]
+    "relatedProductId": null
   }
 }

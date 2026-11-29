@@ -7,34 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-9c3faee5c5d100f590e4",
+      "id": "history-893730c0478807d75fb6",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T18:33:35.987000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-605eda145b5f1954d691",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T18:33:35.987000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-32379d1052a854738bdb",
+      "id": "history-12886bb8646050878bab",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T18:23:24.266000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
       "id": "6a109ec7a8ad7d2040121749",
@@ -131,9 +121,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Rare%20&%20Retired%20access",
-    "relatedProductId": null,
-    "features": [
-      "Created the LEGO collector site foundation."
-    ]
+    "relatedProductId": null
   }
 }

@@ -20,14 +20,14 @@
       "occurredAt": "2026-04-30T08:40:59.810000+00:00"
     },
     {
-      "id": "history-6cfc14cda58851bc71a3",
+      "id": "history-5d18ffcaadd56c1f5404",
       "date": "2026-04-30",
       "occurredAt": "2026-04-30T08:40:59.810000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated projects, tasks and progress."
+      "summary": "Development source records changes involving progress and task status."
     }
   ],
   "sourceAudit": {
@@ -48,7 +48,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=PaySlipFinder%20—%20App%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

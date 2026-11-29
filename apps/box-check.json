@@ -59,120 +59,54 @@
       "occurredAt": "2026-05-22T16:09:22+00:00"
     },
     {
-      "id": "history-e71795c613ab1b2e20a9",
+      "id": "history-39cf99799fbadf4d2114",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for maps and location handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving maps and location handling."
     },
     {
-      "id": "history-24bf4f960214018c0f80",
+      "id": "history-033d4285d51df7bb4a22",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-64c3ed24bd516db512ec",
+      "id": "history-5442477f288fd04e1003",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-84b0cb5aec5a44328160",
+      "id": "history-843873946d5cd32044c7",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:05:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-cc20536784242b13839e",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T16:05:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
-    },
-    {
-      "id": "history-71a710c930bb4f603e89",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T16:02:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated message handling."
-    },
-    {
-      "id": "history-ea715aea7fd855de660c",
+      "id": "history-c798fd72f7d5f4062a19",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T15:59:09+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
-    },
-    {
-      "id": "history-a2f07d52efe0a61ac2e6",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T15:40:00+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-22341edd8229d4832a93",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T15:37:41+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-d2793a40d8d34afb2518",
-      "date": "2026-05-23",
-      "occurredAt": "2026-05-22T15:28:00+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
       "id": "box-check-first-record",
@@ -219,10 +153,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Box%20Check%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a full-screen map setting.",
-      "Created a shared PO box mail tracker."
-    ]
+    "relatedProductId": null
   }
 }

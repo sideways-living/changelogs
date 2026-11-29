@@ -7,158 +7,94 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-9475f2f9c34a2ae1a579",
+      "id": "history-8f21e5eb4af6d6ecde9e",
       "date": "2026-11-30",
       "occurredAt": "2026-11-29T17:20:56+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-d83cee18383a5165e1c8",
+      "id": "history-2934a176b61851070af9",
       "date": "2026-11-30",
       "occurredAt": "2026-11-29T17:20:56+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-b6dbfd7515c400c35c0d",
+      "id": "history-9ec510c16ad8e32bf21a",
       "date": "2026-11-29",
       "occurredAt": "2026-11-28T17:47:24+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-3fbd7ec0c6a64968e9d0",
+      "id": "history-3041a794c4c7b10363c5",
       "date": "2026-11-29",
       "occurredAt": "2026-11-28T16:32:15+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-47d6f1e26c8b101f5c38",
-      "date": "2026-11-28",
-      "occurredAt": "2026-11-28T12:28:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of maps and location handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d9c706b20c7acb2ab5e9",
+      "id": "history-2a40e7329983e03e07b4",
       "date": "2026-11-28",
       "occurredAt": "2026-11-28T11:55:30+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for maps and location handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving permission controls."
     },
     {
-      "id": "history-c1a53f0e5cb294772c6b",
+      "id": "history-128ce27108f1a2af40f7",
       "date": "2026-11-28",
       "occurredAt": "2026-11-28T11:55:30+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for permission controls."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving private storage and vault access."
     },
     {
-      "id": "history-9d8d258fbe4b30c9cf22",
-      "date": "2026-11-28",
-      "occurredAt": "2026-11-28T11:55:30+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for private storage and vault access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-89ab7cf855b6153fbb86",
+      "id": "history-a4966fac5a98618c23d6",
       "date": "2026-11-27",
       "occurredAt": "2026-11-26T23:52:03+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-c746beccb83352fff89f",
+      "id": "history-9b2ff41434b13e37493b",
       "date": "2026-11-27",
       "occurredAt": "2026-11-26T23:52:03+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device synchronization."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-54515c339372feab7c72",
+      "id": "history-072191170a84f7d9c6d8",
       "date": "2026-11-27",
       "occurredAt": "2026-11-26T23:37:28+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device-related data."
     },
     {
       "id": "5760d3b774351a8e13a54bfd9d4d96104168faee",
@@ -187,34 +123,14 @@
       "occurredAt": "2026-11-19T07:13:22+00:00"
     },
     {
-      "id": "history-2620ec83adc718f5b864",
-      "date": "2026-11-19",
-      "occurredAt": "2026-11-19T05:56:49+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
-    },
-    {
-      "id": "history-d45698350229d48b5d54",
-      "date": "2026-11-19",
-      "occurredAt": "2026-11-19T05:56:49+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-a85cb92c961bacffc86c",
+      "id": "history-8eb7faff07af300485ec",
       "date": "2026-11-19",
       "occurredAt": "2026-11-19T05:21:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
+      "summary": "Development source records changes involving private storage and vault access."
     },
     {
       "id": "ad7970fd6083e557ae19409fab72a3fa47bcfc33",
@@ -248,9 +164,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Device%20Ledger%20access",
-    "relatedProductId": null,
-    "features": [
-      "Created the device ledger with private storage and OCR review."
-    ]
+    "relatedProductId": null
   }
 }

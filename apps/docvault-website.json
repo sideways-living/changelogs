@@ -38,7 +38,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=DocVault%20website%20access",
-    "relatedProductId": "docvault",
-    "features": []
+    "relatedProductId": "docvault"
   }
 }

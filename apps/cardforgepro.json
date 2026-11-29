@@ -7,198 +7,104 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-d49120b0545ee3b6f575",
+      "id": "history-16ececb7102db879e947",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T04:06:26+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-24c2e92c41bd33111ca5",
+      "id": "history-344d7acbb094f8f9e7aa",
       "date": "2026-08-26",
       "occurredAt": "2026-08-26T04:06:26+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-7149a623536ccc3b5942",
+      "id": "history-7dcb24f9baaddc15be1d",
       "date": "2026-08-24",
       "occurredAt": "2026-08-24T04:04:35+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-3173dbfc7415ce10cd89",
+      "id": "history-af853625ae428e56fa97",
       "date": "2026-08-24",
       "occurredAt": "2026-08-24T03:56:05+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-ecafe52a7100a99c7c05",
-      "date": "2026-08-24",
-      "occurredAt": "2026-08-24T03:49:25+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f159c77089dbd8d3ff8a",
+      "id": "history-ed9137360dee98b15b2f",
       "date": "2026-08-22",
       "occurredAt": "2026-08-22T12:19:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-c72e6e7619a6534352e7",
-      "date": "2026-08-22",
-      "occurredAt": "2026-08-22T12:12:10+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
-    },
-    {
-      "id": "history-8cfbf1e296faf47f734d",
+      "id": "history-275dd4294ad91a124ecf",
       "date": "2026-08-21",
       "occurredAt": "2026-08-21T08:33:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-460f469b926135de59ed",
+      "id": "history-14a27b95c8096c593b5d",
       "date": "2026-08-20",
       "occurredAt": "2026-08-20T02:34:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-f1b83bf23e7bc8fbdd56",
-      "date": "2026-08-20",
-      "occurredAt": "2026-08-20T00:44:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for document management."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1e7766f71526d9cbb613",
+      "id": "history-742e748e3467faa77a79",
       "date": "2026-08-20",
       "occurredAt": "2026-08-19T23:49:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-22971014cb84c682bea0",
-      "date": "2026-08-20",
-      "occurredAt": "2026-08-19T23:49:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
-    },
-    {
-      "id": "history-74657a495614f9eec3f9",
-      "date": "2026-08-20",
-      "occurredAt": "2026-08-19T23:45:15+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
-    },
-    {
-      "id": "history-7a5905ec1e1c0cfe12dc",
-      "date": "2026-08-01",
-      "occurredAt": "2026-08-01T03:41:35+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
-    },
-    {
-      "id": "history-8dddf08a19855bd50207",
-      "date": "2026-08-01",
-      "occurredAt": "2026-08-01T03:28:38+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-4c2f87d394e36f5d2a06",
+      "id": "history-7ecca301ef0c789a961b",
       "date": "2026-07-28",
       "occurredAt": "2026-07-28T11:51:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-dac137a2dc038b59b007",
+      "id": "history-5b5a0c668a1b4fcb3d26",
       "date": "2026-07-28",
       "occurredAt": "2026-07-28T09:52:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated connections and collection status."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
       "id": "f28c8b6c9f1a5f3d5ce1073ab757b507ecea5c27",
@@ -240,32 +146,24 @@
       "occurredAt": "2026-07-12T05:42:30+00:00"
     },
     {
-      "id": "history-e02d1884ca3f08c6d8e9",
+      "id": "history-a7d6c054deb80b7bb750",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T04:39:20+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-2eb8fef5b4e22eb1c8bc",
+      "id": "history-65d1e290b2184051f7ed",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T04:39:20+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
       "id": "2c7294696d9918f17301f5761d95e30934593161",
@@ -281,256 +179,84 @@
       "occurredAt": "2026-07-12T04:21:06+00:00"
     },
     {
-      "id": "history-b5283aaeabb4931d45f4",
+      "id": "history-dea8a17a1e11187a0bbd",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T04:08:18+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for document management."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving document management."
     },
     {
-      "id": "history-807b33b726c28b73b955",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T04:08:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-be56d836caac7210a5d0",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T04:07:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for images and photo review."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-14176e142793c94ff87a",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:55:11+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-918d3b4bc0f6f7cce7cc",
+      "id": "history-2a6744a26400594e57d0",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T03:25:48+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-451b37b020dba7aee680",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:16:44+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-d4f143db0dab963a3444",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:09:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-7fd62cf9c4e01377092e",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:09:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8cdfada785e092b0cf9d",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:08:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
-    },
-    {
-      "id": "history-1bc13d7f303a1c6d5507",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T03:02:57+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-71d8457e4f78483f7939",
+      "id": "history-0b8a78e56053aa071194",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T02:59:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-d36e54cbba496c0a324f",
+      "id": "history-1afa02377420619cea89",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T02:58:18+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of duplicate review."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-db6c21c4910acb86615d",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T02:43:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for import and processing workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d9308ab42244e2d9f85a",
+      "id": "history-6e61fd51527890a9863b",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T02:06:13+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-f9c5588f8cc015f7237c",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T02:06:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
-    },
-    {
-      "id": "history-d7642d94f0d856923dd8",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T02:06:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-cd83b98a0f86eb0e321a",
-      "date": "2026-07-12",
-      "occurredAt": "2026-07-12T02:02:54+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f2a5e1e2437ab005ab24",
+      "id": "history-7d74bac706e29e908504",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T01:53:22+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for connections and collection status."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-73cb3d42323e9f1eb5ec",
+      "id": "history-dfbeed1fde600af5b6a8",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T01:53:22+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-53a24e854159f0af643b",
+      "id": "history-ba3e96b501a4a9561243",
       "date": "2026-07-12",
       "occurredAt": "2026-07-12T01:30:04+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
       "id": "771166a3b80090963faba464609f6a7bbc91ac26",
@@ -590,12 +316,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=CardForge%20Pro%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a Windows print agent.",
-      "Added raster bleed preparation.",
-      "Added support for reading print output artifacts in the Mac app.",
-      "Created the native Mac app foundation."
-    ]
+    "relatedProductId": null
   }
 }

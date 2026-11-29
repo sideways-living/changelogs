@@ -33,32 +33,14 @@
       "occurredAt": "2026-11-08T11:50:23+00:00"
     },
     {
-      "id": "history-cf2c989cdbe111876565",
+      "id": "history-5cc6ad231765a9efa385",
       "date": "2026-11-08",
       "occurredAt": "2026-11-08T11:50:23+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4d6792270b080e961b85",
-      "date": "2026-11-08",
-      "occurredAt": "2026-11-08T11:50:23+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
       "id": "45945b6433d7ad6aaaaccf1f51564682d9f49c84",
@@ -100,604 +82,264 @@
       "occurredAt": "2026-11-06T04:00:03+00:00"
     },
     {
-      "id": "history-90bd27c536ee404fe87c",
+      "id": "history-83cc00b286850f80f084",
       "date": "2026-11-06",
       "occurredAt": "2026-11-06T03:58:08+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-cb7f651037fbd683742b",
-      "date": "2026-11-06",
-      "occurredAt": "2026-11-05T21:36:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-0ae54365c3c86effc305",
-      "date": "2026-11-06",
-      "occurredAt": "2026-11-05T21:36:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of private storage and vault access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-481a1f7aabd255150faf",
+      "id": "history-a566f14de8b8a902c918",
       "date": "2026-11-06",
       "occurredAt": "2026-11-05T18:18:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
-      "id": "history-7de77385243c68037170",
+      "id": "history-4d23e2b79ae59135e25d",
       "date": "2026-11-06",
-      "occurredAt": "2026-11-05T18:18:55+00:00",
+      "occurredAt": "2026-11-05T18:14:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated lending and returns."
+      "summary": "Development source records changes involving alerts and reminders."
     },
     {
-      "id": "history-261a576b1e8f3b7a5b07",
-      "date": "2026-11-06",
-      "occurredAt": "2026-11-05T18:14:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for notifications and reminders."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a9b8cb2d2871bb4ff04f",
-      "date": "2026-11-06",
-      "occurredAt": "2026-11-05T18:14:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-43c1119308df8d9caf46",
-      "date": "2026-11-06",
-      "occurredAt": "2026-11-05T18:14:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for lending and returns."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2aa8c4af3618edcdb84e",
+      "id": "history-3d8865be105e04438a8f",
       "date": "2026-11-06",
       "occurredAt": "2026-11-05T17:15:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-43cb28badad5159a3ba8",
+      "id": "history-de170584c79ded2150fc",
       "date": "2026-11-05",
       "occurredAt": "2026-11-05T10:16:27+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-f8ee9041af7f3020fcda",
+      "id": "history-7db6b68baecebefc9968",
       "date": "2026-11-05",
       "occurredAt": "2026-11-05T10:16:27+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-262edb430987bceaee67",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T10:16:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of lending and returns."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-0abd0ace7f3f751d3b84",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:45:18+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
-      "id": "history-69e3d6f8b45c2163b61f",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:45:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated lending and returns."
-    },
-    {
-      "id": "history-84f4d33297cf8c314776",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:45:09+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
-    },
-    {
-      "id": "history-e5de642093754b762308",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:45:09+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-8852f91cd54236aa47c8",
+      "id": "history-caa291e3fcff408c3c96",
       "date": "2026-11-05",
       "occurredAt": "2026-11-05T07:43:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-9b226cdeece0caa87b10",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:43:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-504e47312e8ad4e61328",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:43:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for lending and returns."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-903d79534b82b3960fae",
-      "date": "2026-11-05",
-      "occurredAt": "2026-11-05T07:29:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b1c8b35f1fcaee47845f",
+      "id": "history-400064142b21c55f9305",
       "date": "2026-11-03",
       "occurredAt": "2026-11-03T03:57:48+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-869f6d8e465456afec03",
+      "id": "history-0b561ff2067e761f558f",
       "date": "2026-11-03",
       "occurredAt": "2026-11-03T03:57:48+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-a18dbe19fb34fac69a06",
+      "id": "history-ae4d2f76bb94951e91e1",
       "date": "2026-11-03",
       "occurredAt": "2026-11-03T03:57:48+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
-      "id": "history-8edf2a15307d5123069b",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-03T03:57:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated lending and returns."
-    },
-    {
-      "id": "history-afb1df3aa83556f4167e",
+      "id": "history-9a76e21256310d63056d",
       "date": "2026-11-03",
       "occurredAt": "2026-11-03T03:55:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of connections and collection status."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c57e95eb0deae7f2d42a",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-03T03:55:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-322bc6588b9bb594e594",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-03T03:55:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of lending and returns."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d7581a0dc4e94f8cba77",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-03T03:43:03+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-9c3409987df84a361947",
+      "id": "history-66fe5fc0f861a7a5c24b",
       "date": "2026-11-03",
       "occurredAt": "2026-11-03T03:36:30+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-c2a15d7c2d60b950e787",
+      "id": "history-7f45c5440d8a7a3e58b7",
       "date": "2026-11-03",
       "occurredAt": "2026-11-02T23:51:07+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of backup and restoration."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-f93104b3eef1650a0a53",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-02T23:51:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-54034ee16fddec06e336",
+      "id": "history-bbaea07fa92337ee30ec",
       "date": "2026-11-03",
       "occurredAt": "2026-11-02T23:16:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-094b7a66dbf949ff020b",
+      "id": "history-cd221cab57eb9a8f3275",
       "date": "2026-11-03",
       "occurredAt": "2026-11-02T23:16:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-5fe337b168a42ad3f7c7",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-02T23:12:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-80ca181ac006f2adceaf",
+      "id": "history-b32852e2c0aa2a961944",
       "date": "2026-11-03",
       "occurredAt": "2026-11-02T23:05:18+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-7948711de5cf643c68c9",
-      "date": "2026-11-03",
-      "occurredAt": "2026-11-02T22:52:46+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-84faaa2aec1a0c33baa2",
+      "id": "history-5606170e972e767d83c7",
       "date": "2026-11-03",
       "occurredAt": "2026-11-02T22:47:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated permission controls."
+      "summary": "Development source records changes involving permission controls."
     },
     {
-      "id": "history-b954442a590255666519",
+      "id": "history-2534b3c8ef3289164c81",
       "date": "2026-11-02",
       "occurredAt": "2026-11-02T12:22:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-ff941082cfff7239f851",
+      "id": "history-ff2e31ce52aec844b452",
       "date": "2026-11-02",
       "occurredAt": "2026-11-02T12:22:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-a53c526662e1f4f31923",
-      "date": "2026-11-02",
-      "occurredAt": "2026-11-02T12:22:49+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-66f70720bdabb23fa69c",
+      "id": "history-c15e8927bdc6496d61d6",
       "date": "2026-11-02",
       "occurredAt": "2026-11-02T12:17:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-2e47064decee6fbf7db7",
-      "date": "2026-11-02",
-      "occurredAt": "2026-11-02T10:46:15+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-4e685c589b23853097f9",
+      "id": "history-2e30d318a40425024df1",
       "date": "2026-11-02",
       "occurredAt": "2026-11-02T10:43:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated projects, tasks and progress."
+      "summary": "Development source records changes involving progress and task status."
     },
     {
-      "id": "history-66649da4c008ee8f359f",
+      "id": "history-d7054d107bc38fbd4d7e",
       "date": "2026-10-29",
       "occurredAt": "2026-10-28T22:03:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-19667906549a79162fff",
-      "date": "2026-10-29",
-      "occurredAt": "2026-10-28T22:03:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4339c4af8811350e47d3",
+      "id": "history-c60813a3a9c0ada5aae8",
       "date": "2026-10-29",
       "occurredAt": "2026-10-28T20:58:53+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-aa3a4c10ecaa47942fa3",
+      "id": "history-8db5d2ab423846855cce",
       "date": "2026-10-29",
       "occurredAt": "2026-10-28T20:58:53+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-850bf679015ab1e60088",
-      "date": "2026-10-29",
-      "occurredAt": "2026-10-28T20:58:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-012298d4c0165959ecd7",
+      "id": "history-61845baa633af10fe5b0",
       "date": "2026-10-29",
       "occurredAt": "2026-10-28T20:47:30+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-7802a2e34264e74ab7b4",
+      "id": "history-e680002a769928b1011f",
       "date": "2026-10-25",
       "occurredAt": "2026-10-24T22:33:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated installation and automatic updates."
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
       "id": "rcrt-one-release-0.1.1-2026-10-25",
@@ -714,98 +356,34 @@
       "releaseUrl": "https://github.com/sideways-living/RCRT.one-releases/releases/tag/macos-v0.1.1-2"
     },
     {
-      "id": "history-beac47881b43de6124b2",
-      "date": "2026-10-25",
-      "occurredAt": "2026-10-24T21:57:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
-    },
-    {
-      "id": "history-901d8f0198b994993ae5",
-      "date": "2026-10-25",
-      "occurredAt": "2026-10-24T21:57:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-cafc58f80a1a589a41ac",
-      "date": "2026-10-25",
-      "occurredAt": "2026-10-24T21:57:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-688721c67f026f80f3f9",
-      "date": "2026-10-25",
-      "occurredAt": "2026-10-24T21:55:19+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for installation and automatic updates."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1afeaef0cc605d88da8d",
+      "id": "history-e4af478193c4014b9833",
       "date": "2026-10-24",
       "occurredAt": "2026-10-24T08:10:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-7e951098708504fe797c",
-      "date": "2026-10-24",
-      "occurredAt": "2026-10-24T08:10:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
-    },
-    {
-      "id": "history-1e6d8fe929c72ded5112",
-      "date": "2026-10-24",
-      "occurredAt": "2026-10-24T08:02:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
-    },
-    {
-      "id": "history-8ce8dad736a51f318bc9",
+      "id": "history-dc911d7c47ef810e4c4c",
       "date": "2026-10-23",
       "occurredAt": "2026-10-22T21:17:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-ef3d025da91fd211df08",
+      "id": "history-176ee15145dd760393ec",
       "date": "2026-10-23",
       "occurredAt": "2026-10-22T21:17:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated projects, tasks and progress."
+      "summary": "Development source records changes involving progress and task status."
     },
     {
       "id": "history-e002854e67cb4c068b3a",
@@ -830,96 +408,64 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-2037e80f4523ec496a5d",
+      "id": "history-c31fbc99b8ff76669910",
       "date": "2026-10-18",
       "occurredAt": "2026-10-17T21:10:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
+      "summary": "Development source records changes involving document management."
     },
     {
-      "id": "history-9ec198b059f813fabc80",
+      "id": "history-c26373a78349bd23ec1b",
       "date": "2026-10-18",
       "occurredAt": "2026-10-17T21:10:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-58fb19ecd7e2540d3a96",
-      "date": "2026-10-18",
-      "occurredAt": "2026-10-17T21:10:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-93c9b42fb8284a85981f",
+      "id": "history-33434eb332d4b19882d0",
       "date": "2026-10-18",
       "occurredAt": "2026-10-17T18:15:52+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for installation and automatic updates."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-6eada0623fd145410bf1",
+      "id": "history-4667eb7d0134d98c9460",
       "date": "2026-10-18",
       "occurredAt": "2026-10-17T18:06:15+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-a066ba32a28132dba677",
-      "date": "2026-10-18",
-      "occurredAt": "2026-10-17T18:00:26+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6d768696abbac090c7bd",
+      "id": "history-8ef92b458a96e3152853",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T11:22:33+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-b6b56e69d9d4bbc862ba",
+      "id": "history-d27561b54369635b943a",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T11:13:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
       "id": "history-dad1b136380efa2e47db",
@@ -933,334 +479,164 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-f36a4cdaee7ada39e343",
+      "id": "history-8913b4b471b12087c6fb",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T11:00:48+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for connections and collection status."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-6cad47207573c2c5457f",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T11:00:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3311a7f57ec7a9935802",
+      "id": "history-166b275c09ae2da3222b",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T10:51:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-99df2ad41f6afefa63d9",
+      "id": "history-89b8a99dadfbfda84ced",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T10:51:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-e8135784cd35cd3c5aba",
+      "id": "history-765b3ac89d0d43f395ef",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T10:43:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
+      "summary": "Development source records changes involving document management."
     },
     {
-      "id": "history-2b088a44cdd446590bc4",
+      "id": "history-f05d2ca0e9808f55f217",
       "date": "2026-10-13",
       "occurredAt": "2026-10-13T09:02:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-37ff5b4efce2aeaf3b23",
+      "id": "history-c9eae1d9c4b9d280a5df",
       "date": "2026-10-13",
-      "occurredAt": "2026-10-13T09:02:42+00:00",
+      "occurredAt": "2026-10-13T07:59:36+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-d3efb287acc0b547a869",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T08:58:29+00:00",
+      "id": "history-09443801e2b187b8428c",
+      "date": "2026-10-12",
+      "occurredAt": "2026-10-11T17:14:06+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated signature capture."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-ecab9655c8dd20a0eee1",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T07:59:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f607faf15167fca37e35",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T07:59:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f79b86ba9315869ae6b3",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T07:59:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-cbbea2400286231f4c95",
-      "date": "2026-10-13",
-      "occurredAt": "2026-10-13T07:53:08+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1fef5c52240db9802cbd",
+      "id": "history-32f4219bf116d277343f",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T17:14:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving progress and task status."
     },
     {
-      "id": "history-969ad4b03f39bf881555",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T17:14:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9877c0235d8a440f768c",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T17:14:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-eabaa3dfe00476bdadf4",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T17:14:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of projects, tasks and progress."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-40027b2b41b365284e3b",
+      "id": "history-42437e71f6ec6ba989d6",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T17:04:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-b0d70888883afc89aa2e",
+      "id": "history-4282612dbbc1f4bb7a39",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T17:04:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-62e4609c0663a7e1c0d7",
+      "id": "history-3c0a984cdac3c00439fc",
       "date": "2026-10-12",
-      "occurredAt": "2026-10-11T17:04:23+00:00",
+      "occurredAt": "2026-10-11T16:53:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-453ac3f82351044ff2ee",
+      "id": "history-fbbafd5afdcdae6cc8bc",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T16:53:47+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for report generation rules."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-3bb8e9b39eeda53a6164",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T16:53:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for connections and collection status."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3578f1f3207beb129e07",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T16:53:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-18a9f4b04173de1a4e3b",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T16:36:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-be4e95e1d501e8a45d26",
+      "id": "history-c45b7b3f926426f4ffdc",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T16:27:36+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-ab699d287a8bb36da5e1",
+      "id": "history-414f9347ba6f16a295b7",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T16:12:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-f09a8f80ffc4d36a53e0",
+      "id": "history-eb1d603437ef1115636b",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T16:11:48+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-68273a957ca0fc4cfdba",
+      "id": "history-22ef153d1e8776399b45",
       "date": "2026-10-12",
       "occurredAt": "2026-10-11T16:11:48+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving message handling."
     },
     {
       "id": "history-b009f342a3e07cf1e87c",
@@ -1274,426 +650,206 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-bd84ecdc86a52a0d6994",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T15:34:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
-    },
-    {
-      "id": "history-5d36d9c8a4a37ba7a024",
-      "date": "2026-10-12",
-      "occurredAt": "2026-10-11T15:12:02+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-0a3e54bf3563c42681a4",
+      "id": "history-fee613cd86b6c992ca29",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T01:56:42+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-50c7a4ed214176b2d980",
-      "date": "2026-10-08",
-      "occurredAt": "2026-10-08T01:56:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d4fcccaf5b29b2db86ed",
+      "id": "history-fe8992d24df75f2d7288",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T01:32:59+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-dbdc7144997ea548af3d",
-      "date": "2026-10-08",
-      "occurredAt": "2026-10-08T01:10:40+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-43737771962a1166d3f9",
-      "date": "2026-10-08",
-      "occurredAt": "2026-10-08T01:10:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-6e818c7c4829dea5eefa",
-      "date": "2026-10-08",
-      "occurredAt": "2026-10-08T01:10:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-3486ca22b90c29ed9b73",
+      "id": "history-2d5a8745c0f155a51463",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T00:41:11+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-d6340416dc4a670ca052",
+      "id": "history-a252abf0768d4f090cc1",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T00:41:11+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for connections and collection status."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-bca78ec7a9cda9639bbe",
+      "id": "history-a45181b650e57e3afc72",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T00:21:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-f1b10e1b4683f3a4b5d2",
+      "id": "history-44c76f65782599c07229",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T00:21:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-0c46ba02e324cc1a19d5",
+      "id": "history-248effefd3e228c740b6",
       "date": "2026-10-08",
       "occurredAt": "2026-10-08T00:21:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-36396884a11d69e09780",
+      "id": "history-665fa430e2577d5d3bb6",
       "date": "2026-10-08",
-      "occurredAt": "2026-10-08T00:21:44+00:00",
+      "occurredAt": "2026-10-08T00:04:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
     },
     {
-      "id": "history-92c67584c951bbd7c74e",
+      "id": "history-c762654b7cb480378dd3",
       "date": "2026-10-08",
       "occurredAt": "2026-10-07T23:41:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated app settings."
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-38988d411131156b3267",
+      "id": "history-a7485f51687dfb94cda2",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T06:31:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
     },
     {
-      "id": "history-d3a2e881eb04ce7accb0",
+      "id": "history-c3bd589091f0d83f7e38",
       "date": "2026-10-03",
       "occurredAt": "2026-10-02T18:57:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-6d54faef61965214c36c",
-      "date": "2026-10-03",
-      "occurredAt": "2026-10-02T18:57:44+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
-    },
-    {
-      "id": "history-4fd6edd8731b0c844de7",
+      "id": "history-32f90d468330692d2a0c",
       "date": "2026-10-01",
       "occurredAt": "2026-10-01T12:18:00+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-49472c22fa5c4deca5b7",
-      "date": "2026-10-01",
-      "occurredAt": "2026-10-01T09:02:49+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-09fd25d866ab373a8807",
-      "date": "2026-10-01",
-      "occurredAt": "2026-10-01T08:59:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for maps and location handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1ec2584ce52be9b6fa9c",
+      "id": "history-0fccbae73b901b1d001a",
       "date": "2026-10-01",
       "occurredAt": "2026-10-01T07:11:02+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for import and processing workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-015c311f62fc4699d879",
+      "id": "history-a6999f7ddf6ac576096d",
       "date": "2026-09-26",
       "occurredAt": "2026-09-25T22:38:28+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-e547fc6b675a200ce9e6",
+      "id": "history-311f062d4c2b6d6a9a9a",
       "date": "2026-09-26",
       "occurredAt": "2026-09-25T22:38:28+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-cf5cbbc8e7698d879bde",
+      "id": "history-dd350c72eddebd451b6b",
       "date": "2026-09-26",
       "occurredAt": "2026-09-25T22:38:28+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-6b1832d95f4ab0d2eeba",
+      "id": "history-a08b80c6f6e2759e0ab0",
       "date": "2026-09-26",
       "occurredAt": "2026-09-25T21:44:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated connections and collection status."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-221c9c1698e6c6aeabec",
-      "date": "2026-09-26",
-      "occurredAt": "2026-09-25T21:38:50+00:00",
+      "id": "history-d0e0dfc76768fd48e0c0",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:03:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-42dd92ec9a8fbd7ebf1d",
-      "date": "2026-09-26",
-      "occurredAt": "2026-09-25T21:36:34+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4cbe7e251ff3ffcf1b0b",
-      "date": "2026-09-26",
-      "occurredAt": "2026-09-25T21:36:34+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for connections and collection status."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f038c08bf884fb4b5114",
+      "id": "history-b29271166c5a757e8bcc",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T10:03:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-34749d18c0c936e1352c",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T10:03:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d92a3d07863ccaad6111",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T10:03:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-5ab92e782b4a0c28dc2a",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T10:03:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f3a17ceaf36d46a26a6f",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T09:59:33+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-7d8aaa47c88ed4ad398a",
+      "id": "history-12aab459e221a8d707fd",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T09:47:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
       "id": "history-3380cb4d7ce536f66d1d",
@@ -1707,368 +863,220 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-21261f0189b967740d4c",
+      "id": "history-139f5300e576affbf7f3",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T05:19:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-d139e96e779a866875cf",
+      "id": "history-acfff21894eade4ce925",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T05:19:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-e3286fd4bbbbcb6174c8",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T05:19:49+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
-    },
-    {
-      "id": "history-9993b1b0a1764a1f80a9",
+      "id": "history-3b0128f5dd9b76586329",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T04:51:23+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-13f2a616333ccc20c98f",
+      "id": "history-ca850a7b13643b5fcfb3",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T04:42:29+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-666f43d51a302a570f59",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T04:42:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8341dcf78945916c70bd",
+      "id": "history-e1094b7d164009e782ba",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T04:32:09+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-d98e5687fcfed4c22d4e",
+      "id": "history-74f5e436a17170a22c88",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T04:17:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-b7367d4d5cecb751650b",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T04:14:21+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c048b10adaaf33f61f72",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T04:09:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
-    },
-    {
-      "id": "history-13ba0e8b6f30f7b96b50",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T04:09:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-95173754215fcc48f0ff",
+      "id": "history-8a13b1f2bfdf94ff1282",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T04:03:23+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a4bfc37db082613562c6",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T03:57:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for report generation rules."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b581edb28571ed1bde06",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T03:47:30+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sales and product management."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-ed3181e7a23645d69db2",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T03:35:23+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-b66dc9dba1ec1b84d9a9",
+      "id": "history-09c6f30056bf1269e384",
       "date": "2026-09-24",
       "occurredAt": "2026-09-24T00:20:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-280888a0088807bbfc37",
+      "id": "history-2620e072d2c00f82f555",
       "date": "2026-09-24",
       "occurredAt": "2026-09-24T00:20:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-fc00aa20c5c2320665fe",
-      "date": "2026-09-24",
-      "occurredAt": "2026-09-24T00:20:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-c6ba228a180291140522",
+      "id": "history-29bc52fbaf03fae37ee8",
       "date": "2026-09-24",
       "occurredAt": "2026-09-24T00:16:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-3bb1b179b86493996ca7",
+      "id": "history-029deb6d8f62c7e2735d",
       "date": "2026-09-24",
-      "occurredAt": "2026-09-24T00:06:25+00:00",
+      "occurredAt": "2026-09-23T23:48:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
     },
     {
-      "id": "history-58d87ba9c1abf9019579",
-      "date": "2026-09-24",
-      "occurredAt": "2026-09-23T23:43:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
-    },
-    {
-      "id": "history-08b6f5d1bdce607250c0",
+      "id": "history-c65f400c3504d2b9e9fa",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T23:43:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-1bc37d077e036f08b304",
+      "id": "history-537f1fbefaf1d759623b",
+      "date": "2026-09-24",
+      "occurredAt": "2026-09-23T23:43:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving search and filtering."
+    },
+    {
+      "id": "history-9e90fb7aa49d69920572",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T23:38:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-029deb6d8f62c7e2735d",
-      "date": "2026-09-24",
-      "occurredAt": "2026-09-23T20:36:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
-      "detailStatus": "not-retained"
-    },
-    {
-      "id": "history-481f9300c63ced6ca96a",
+      "id": "history-46e35193bf1f084abeb2",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T20:27:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-f6b86a525dfa1b59ac9f",
+      "id": "history-8fde9f6ac646bd2a605b",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T19:25:57+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated duplicate review."
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-0b20236bc48285b77913",
+      "id": "history-1a244309920765e348dd",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T19:20:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
-      "id": "history-39716511d216ee8fe384",
+      "id": "history-7222ef9e109f995257da",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T18:52:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-73f1f5519366961fe856",
+      "id": "history-4d3e9382edaf6647c574",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T18:20:08+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated permission controls."
+      "summary": "Development source records changes involving permission controls."
     },
     {
-      "id": "history-ccfacc57b05bbd243762",
+      "id": "history-c18d500d3d9f3e20df0f",
       "date": "2026-09-24",
       "occurredAt": "2026-09-23T17:42:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated projects, tasks and progress."
+      "summary": "Development source records changes involving progress and task status."
     },
     {
-      "id": "history-fe91bd32d88b5cc30423",
+      "id": "history-249b52d9c7abfb96e62d",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T13:59:13+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
-    },
-    {
-      "id": "history-1e71a5fa472cc6b2e0c5",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T13:59:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-d23116dfe4ccf4429dc0",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T13:53:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
       "id": "history-838b01f7866bbd324bd4",
       "date": "2026-09-23",
-      "occurredAt": "2026-09-23T13:42:49+00:00",
+      "occurredAt": "2026-09-23T13:54:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
@@ -2077,194 +1085,125 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-6d9eb5f6183b66b466f6",
+      "id": "history-7797326bd888c3fce04a",
       "date": "2026-09-23",
-      "occurredAt": "2026-09-23T13:35:19+00:00",
+      "occurredAt": "2026-09-23T13:53:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-1243a058acc68056f4c1",
+      "id": "history-0ec100a9b80072cc7eb9",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T13:28:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-7732588dd3abe83e8ba1",
+      "id": "history-29304d9bc65bdce034ad",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T13:20:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-e965f8af7313ef01286f",
+      "id": "history-1f52ced49412a1e72bad",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T13:12:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated duplicate review."
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-82e965d4c910bf9acd35",
+      "id": "history-6e3969cfdac3f1ca6ca6",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T13:07:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated permission controls."
+      "summary": "Development source records changes involving permission controls."
     },
     {
-      "id": "history-5519f0b002772b02836b",
+      "id": "history-85fb0a8c2d3a2f38fc9d",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T12:56:10+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-b9e3c3801063a51e2e98",
+      "id": "history-faa7571fb0db3c7cce92",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T12:50:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-1ea1c7e1da0c86e8a8f5",
+      "id": "history-d31536785d82bf24930a",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T12:50:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated responsiveness and resource use."
+      "summary": "Development source records changes involving responsiveness and resource use."
     },
     {
-      "id": "history-f3e61ce7592706e1b7f7",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T12:30:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for search and filtering."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-792221147778ccaa80ab",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T12:30:13+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-5689cab90e9d21ddc323",
+      "id": "history-26c587f495f5ec6ad10f",
       "date": "2026-09-23",
       "occurredAt": "2026-09-23T12:22:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-72ffc1bab47d8af59eb6",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T12:22:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-5d83f93c4b8c9333b310",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-23T03:10:23+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9ed6bee3fda0099ed385",
-      "date": "2026-09-23",
-      "occurredAt": "2026-09-22T14:07:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-92e6b668923128a8c82f",
+      "id": "history-799e8cbd52e47b615690",
       "date": "2026-09-22",
       "occurredAt": "2026-09-22T13:56:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated recruitment and scheduling."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-55ab86927bf4d00dd865",
+      "id": "history-ff64e4597f7d08d5c518",
       "date": "2026-09-22",
-      "occurredAt": "2026-09-22T13:56:58+00:00",
+      "occurredAt": "2026-09-22T13:30:03+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
     },
     {
-      "id": "history-8028c08de93ecfe753bc",
+      "id": "history-44ef7cceb8156584d799",
       "date": "2026-09-22",
       "occurredAt": "2026-09-22T13:20:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving recruitment and scheduling."
     },
     {
       "id": "rcrt-one-first-record",
@@ -2280,32 +1219,14 @@
       "occurredAt": "2026-09-22T12:12:38+00:00"
     },
     {
-      "id": "history-4fc542ec0a17cf7c7413",
+      "id": "history-b64a5a8386c0decf7a66",
       "date": "2026-09-22",
       "occurredAt": "2026-09-22T12:12:38+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-24bfd6fcca48c4ffa3aa",
-      "date": "2026-09-22",
-      "occurredAt": "2026-09-22T12:12:38+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for recruitment and scheduling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     }
   ],
   "sourceAudit": {
@@ -2326,11 +1247,6 @@
     "accessUrl": "https://github.com/sideways-living/RCRT.one-releases/releases",
     "accessLabel": "View downloads and release availability",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=RCRT.one%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added Mac workspace navigation and manual load recovery.",
-      "Created the private iOS recruiter companion foundation.",
-      "Published the signed and notarized Mac recruiter companion with Sparkle update checks."
-    ]
+    "relatedProductId": null
   }
 }

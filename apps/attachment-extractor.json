@@ -77,11 +77,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Attachment%20Extractor%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a bounded email attachment pilot with Keychain-backed accounts.",
-      "Added filename previews, corrections, and verified attachment extraction.",
-      "Created preview extraction workflows for web and native Apple clients."
-    ]
+    "relatedProductId": null
   }
 }

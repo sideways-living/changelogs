@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "feedRevision": "ba048a3b47cb973b5ad3eedb2f2b149650dd02edebfca73710d69cd53313dc59",
+  "feedRevision": "f90e9115ff78ed4d1c787dd00fc2cad2ffc61b45d32688cf1ccb99132cd10d88",
   "products": 57,
-  "records": 6401,
+  "records": 4097,
   "publisher": "GitHub Actions on push and hourly; local reviewed-manifest collector every 15 minutes"
 }

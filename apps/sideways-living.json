@@ -60,24 +60,17 @@
       ]
     },
     {
-      "id": "history-398226b8fc9d18346fcc",
+      "id": "69c1d9e29c1c9d983858f93b",
       "date": "2026-03-24",
       "occurredAt": "2026-03-24T00:25:06.670000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
-    },
-    {
-      "id": "history-5b27af7911c7229a6c04",
-      "date": "2026-03-24",
-      "occurredAt": "2026-03-24T00:25:06.670000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Moved restricted app listings into the private-app area."
+        }
+      ]
     },
     {
       "id": "69a28738f95d547f66fd14ab",
@@ -93,14 +86,30 @@
       "occurredAt": "2026-02-28T06:12:08.482000+00:00"
     },
     {
-      "id": "history-169784d8a05d633642ff",
+      "id": "69a287000a1dd2b453c81a61",
       "date": "2026-02-28",
       "occurredAt": "2026-02-28T06:11:12.267000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Updated the product links on app listings."
+        }
+      ]
+    },
+    {
+      "id": "69a27d99ad5128815f545781",
+      "date": "2026-02-28",
+      "occurredAt": "2026-02-28T05:31:05.156000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added the myGov project to the directory."
+        }
+      ]
     },
     {
       "id": "699e10e2fcbb258b57887f22",
@@ -129,54 +138,147 @@
       "occurredAt": "2026-02-24T20:56:56.187000+00:00"
     },
     {
-      "id": "history-ad100cc2f0d8d185bdcb",
+      "id": "699e1029b5c7195e331fca3c",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:55:05.331000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Moved product links to the lower part of app cards."
+        }
+      ]
+    },
+    {
+      "id": "699e0e9216d9c57a805e133f",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:48:18.405000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Adjusted product-link placement on app cards."
+        }
+      ]
+    },
+    {
+      "id": "699e0e71c5bafe85f80477fc",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T20:47:45.126000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a Wallet product link."
+        }
+      ]
     },
     {
-      "id": "history-6d04e66abb34921b8528",
+      "id": "699e0e4d79ca5db38aec4e98",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T20:47:09.522000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Updated the GiftWise product link."
+        }
+      ]
     },
     {
-      "id": "history-5feef7e0b693450343ac",
+      "id": "699e0e17473c2dcc7ff89848",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:46:15.977000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a GiftWise product link."
+        }
+      ]
+    },
+    {
+      "id": "699e0df3de5aa321821c95f7",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:45:39.729000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a Body Count product link."
+        }
+      ]
+    },
+    {
+      "id": "699e0ddcec34dbffc169dd5c",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:45:16.670000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a MedBuddy product link."
+        }
+      ]
+    },
+    {
+      "id": "699e0d5b2ea8af2ae53de8ce",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T20:43:07.194000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a Sign2File product listing."
+        }
+      ]
     },
     {
-      "id": "history-0acafb01009df1a9ba8e",
+      "id": "699e0d3471048ce7d17e82d6",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T20:42:28.966000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated lending and returns."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a Lendr.me product listing."
+        }
+      ]
     },
     {
-      "id": "history-7358f1f36b36f885092f",
+      "id": "699e0d1f85ed06312a86503b",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:42:07.803000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a CardSnap product link."
+        }
+      ]
+    },
+    {
+      "id": "699e0d09efff8063838f96cb",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T20:41:45.570000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated timer and history workflows."
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added the G Timer product listing."
+        }
+      ]
     },
     {
       "id": "699e0baaebf5ec7fd1ddb7e0",
@@ -223,10 +325,6 @@
     "accessUrl": "https://sideways.living/",
     "accessLabel": "Open product / sign in",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Sideways%20Living%20Showcase%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a searchable app history archive with dated milestones, release records, and downloadable histories.",
-      "Created the app showcase landing page."
-    ]
+    "relatedProductId": null
   }
 }

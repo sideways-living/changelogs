@@ -7,26 +7,6 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-4a80deac6cb9d9448274",
-      "date": "2026-10-05",
-      "occurredAt": "2026-10-05T11:48:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
-    },
-    {
-      "id": "history-b403bedaaabdfc74e5da",
-      "date": "2026-10-05",
-      "occurredAt": "2026-10-05T11:48:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
-    },
-    {
       "id": "a5acb3eaf0f7fd82fac689fabbadced1088f716a",
       "date": "2026-10-05",
       "kind": "development",
@@ -53,34 +33,34 @@
       "occurredAt": "2026-10-05T11:45:37+00:00"
     },
     {
-      "id": "history-29fe3bc5b23a080f71e4",
+      "id": "history-fc842942de3f7229f461",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T11:44:01+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated installation and automatic updates."
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-f797227d33fba088b580",
+      "id": "history-c16d727da7fdede0561a",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T11:44:01+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-fc6d13ff32c6293a2051",
+      "id": "history-5a9e8e4319fc2aa609bd",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T11:44:01+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
       "id": "labelme-app-release-0.9.31-2026-10-04",
@@ -96,62 +76,34 @@
       "occurredAt": "2026-10-04T03:06:00+00:00"
     },
     {
-      "id": "history-6142e32c00b37b902eee",
+      "id": "history-ba0dc75a01ec441d0ce5",
       "date": "2026-10-04",
       "occurredAt": "2026-10-04T02:57:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated installation and automatic updates."
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-c6780fb49b6a8ebcaa83",
+      "id": "history-d53292eff7f6734d2329",
       "date": "2026-10-04",
       "occurredAt": "2026-10-04T02:57:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-8b047e60ad0e4a22a34e",
-      "date": "2026-10-04",
-      "occurredAt": "2026-10-04T02:57:52+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-4dd552d4e7e9b839a79b",
+      "id": "history-b0373a470d6dee7c22a2",
       "date": "2026-09-25",
       "occurredAt": "2026-09-25T09:47:24+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for installation and automatic updates."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-0a10715d6615b4e3c67d",
-      "date": "2026-09-25",
-      "occurredAt": "2026-09-25T09:47:24+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
       "id": "labelme-app-release-0.9.30-2026-09-05",
@@ -167,42 +119,24 @@
       "occurredAt": "2026-09-04T19:21:26+00:00"
     },
     {
-      "id": "history-983558becc83ca468ea4",
+      "id": "history-6974079763b052a72b12",
       "date": "2026-09-05",
       "occurredAt": "2026-09-04T19:06:08+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-e4b8cf7b86aa9aa0f8bb",
+      "id": "history-375aded799b8a914ce07",
       "date": "2026-09-05",
       "occurredAt": "2026-09-04T18:59:51+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f0dc0c2685e5f90e1e1b",
-      "date": "2026-09-05",
-      "occurredAt": "2026-09-04T18:28:02+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
       "id": "labelme-app-release-0.9.29-2026-09-03",
@@ -218,530 +152,204 @@
       "occurredAt": "2026-09-03T04:09:40+00:00"
     },
     {
-      "id": "history-cb2f0dd0060ba742e292",
+      "id": "history-81ee2336f9bd11d63663",
       "date": "2026-09-03",
       "occurredAt": "2026-09-03T04:05:49+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-4dbe8759cd93c15c008a",
-      "date": "2026-09-03",
-      "occurredAt": "2026-09-03T04:01:19+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e0c36282701ce43a434b",
-      "date": "2026-08-21",
-      "occurredAt": "2026-08-21T08:40:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d193cfc5be0196c28391",
-      "date": "2026-08-21",
-      "occurredAt": "2026-08-21T08:40:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c03003f35d6e5d4e2c80",
+      "id": "history-6a4c69002f65b6812414",
       "date": "2026-08-20",
       "occurredAt": "2026-08-19T23:46:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
-      "id": "history-b85d4247515eb1e1f219",
+      "id": "history-29f1306a4a2c0cec1e25",
       "date": "2026-08-20",
       "occurredAt": "2026-08-19T23:46:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-3686012b003f316f8896",
-      "date": "2026-08-20",
-      "occurredAt": "2026-08-19T23:46:54+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
-    },
-    {
-      "id": "history-7a35b5fd2e99fd69eed8",
+      "id": "history-a06dfef016acb89a1b45",
       "date": "2026-08-18",
       "occurredAt": "2026-08-18T09:19:23+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of visual presentation."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-54fed114ee43b2c24a63",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T07:26:51+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b2a508def846e2c09a36",
+      "id": "history-c0453c77262f567457ed",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T06:09:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d8b656fab35acd011bbe",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T06:09:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of templates and print layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9d8f579089417fbec35c",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T06:09:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-959581e16402f0eb1b4d",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T06:09:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4b70afc75c6e67330be2",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T06:03:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-99548463420d278a47c7",
+      "id": "history-108f9867ffff777d7df4",
+      "date": "2026-08-17",
+      "occurredAt": "2026-08-17T06:09:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving templates and print layout."
+    },
+    {
+      "id": "history-c820174e9eeeb09459b2",
+      "date": "2026-08-17",
+      "occurredAt": "2026-08-17T06:09:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving backup and restoration."
+    },
+    {
+      "id": "history-b484046c6b9de1685340",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:55:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-9dbcffe557ef8e268f30",
+      "id": "history-9daf78bf26680cd04a24",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:55:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-a1ff37c92b35cd6e51b5",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:45:24+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8bce8967cf40520fb9df",
+      "id": "history-ae305f7d4d59ce90a423",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:40:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated installation and automatic updates."
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-49a2ecc52d35095489c6",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:40:19+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
-    },
-    {
-      "id": "history-c43c691ffe2a70d4289a",
+      "id": "history-07c4c72bdb668aa37dc3",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:24:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-1a2245c93bdc57c0f5bc",
+      "id": "history-77b255efda65a49fd958",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:20:07+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-0ead34668470f190090f",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:20:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-04e999e575013891d41e",
+      "id": "history-2fa62c3f3adb9f623133",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:14:39+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of reports, printing and exports."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-14b82be5d0e3daa749c4",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:04:00+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
-      "id": "history-7919133d310739f149cd",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:01:03+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dashboard and app views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6c7ecf445fd76bef3208",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T05:01:03+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for images and photo review."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e796e817ece233dd1f4e",
+      "id": "history-12812267a88dc9e6c509",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T04:55:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-ab35790b3c9c6ad8e9ac",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T04:55:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated message handling."
-    },
-    {
-      "id": "history-e4cc73bf88636b819f79",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T04:55:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
-    },
-    {
-      "id": "history-d2ac5a6da93bc845a4b5",
+      "id": "history-ea662ee21e7c1aa4f459",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T04:43:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-cb2289229b837b446188",
+      "id": "history-71dcfcf7f48cdd0b9167",
       "date": "2026-08-17",
-      "occurredAt": "2026-08-17T04:16:22+00:00",
+      "occurredAt": "2026-08-17T04:01:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-e24730a12c8f0100acbc",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T04:10:50+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for review and cleanup workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c7c50d4260195f23c958",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T03:52:01+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-fad3533e88cca866e36b",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T03:52:01+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-957360b4038737f7ca6a",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T03:33:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e0e2d39eda59f777ba29",
+      "id": "history-bb6c22ce83c665efd7a6",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T03:11:42+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-11f8878a74b9e858cf8c",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T03:11:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9f54f05540804dc07608",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T03:05:04+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-04f56acf5e3fb260791e",
-      "date": "2026-08-17",
-      "occurredAt": "2026-08-17T02:01:28+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b201d4f672af83f6dcdb",
-      "date": "2026-08-16",
-      "occurredAt": "2026-08-16T13:00:51+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
-    },
-    {
-      "id": "history-92c5a7fc296248bc39c4",
+      "id": "history-da58c797c0e40f2cee95",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:58:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated message handling."
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-98df4424b32b1a85c878",
+      "id": "history-067cbbbe0170602f8d51",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:58:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated app settings."
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-a1037bec89e11a5d8c60",
+      "id": "history-7362956d4e99095bca1f",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:08:25+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving templates and print layout."
     },
     {
       "id": "history-909b5300dbe8357fe949",
@@ -755,32 +363,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-e2c5e4e453f60f50f414",
+      "id": "history-0dcd094c60be87cb60db",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:01:33+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-5257cd2696a229859297",
+      "id": "history-3c1863df213d97eaae8e",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T09:03:17+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for installation and automatic updates."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving installation and automatic updates."
     },
     {
       "id": "86b321f32fb9b82e37c01c9c42f533d3869463f9",
@@ -840,13 +440,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=LabelMe%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a signed and notarized Mac release with Sparkle update support.",
-      "Added automatic publication of signed Sparkle updates.",
-      "Added email and PrintMe sharing.",
-      "Added four-position PDF export.",
-      "Added requested Avery templates: 105x74-R, 3427, 99X67-R, 95x65-R, J8165, L7165, L7565, and L7993."
-    ]
+    "relatedProductId": null
   }
 }

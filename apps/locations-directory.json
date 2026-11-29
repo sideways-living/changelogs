@@ -59,14 +59,14 @@
       "occurredAt": "2026-04-22T08:21:59.738000+00:00"
     },
     {
-      "id": "history-b088dd6df51ed0315e03",
+      "id": "history-9ff3978d9219baf079a3",
       "date": "2026-04-22",
       "occurredAt": "2026-04-22T08:15:58.881000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving maps and location handling."
     },
     {
       "id": "69e8739d7139264fd77d2967",
@@ -82,14 +82,14 @@
       "occurredAt": "2026-04-22T07:07:09.128000+00:00"
     },
     {
-      "id": "history-ba8341e293defe1bb34e",
+      "id": "history-5fc5efffd9687d61dc1b",
       "date": "2026-04-22",
       "occurredAt": "2026-04-22T07:02:21.339000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
+      "summary": "Development source records changes involving merchant and location records."
     },
     {
       "id": "69e223c62e8b74dd9b564ad0",
@@ -105,44 +105,34 @@
       "occurredAt": "2026-04-17T12:12:54.837000+00:00"
     },
     {
-      "id": "history-00318fe3f00e6942b591",
-      "date": "2026-04-17",
-      "occurredAt": "2026-04-17T11:51:22.835000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-d405e0ccf383de2ff10c",
+      "id": "history-db7c9d209a20a0026db8",
       "date": "2026-04-17",
       "occurredAt": "2026-04-17T11:48:10.589000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-20413bcc63333f32832a",
+      "id": "history-22917a3ce0da0b14ff81",
       "date": "2026-04-17",
       "occurredAt": "2026-04-17T11:48:10.589000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
+      "summary": "Development source records changes involving document management."
     },
     {
-      "id": "history-876b05e86375c9b05db7",
+      "id": "history-67283992033c7f0494cf",
       "date": "2026-04-17",
       "occurredAt": "2026-04-17T11:48:10.589000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
+      "summary": "Development source records changes involving merchant and location records."
     },
     {
       "id": "history-47b04edcc7da04ac3850",
@@ -154,16 +144,6 @@
       "sourceSummary": true,
       "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
       "detailStatus": "not-retained"
-    },
-    {
-      "id": "history-9393c6d7ed1a76506d24",
-      "date": "2026-04-16",
-      "occurredAt": "2026-04-15T22:44:15.045000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
     },
     {
       "id": "69dfcd0ada1e31663ebb5db5-first-record",
@@ -197,10 +177,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=locations.directory%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added a unified global location map.",
-      "Added interactive map selection."
-    ]
+    "relatedProductId": null
   }
 }

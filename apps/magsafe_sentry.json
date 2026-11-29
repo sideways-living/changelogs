@@ -49,7 +49,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MagSafe%20Sentry%20access",
-    "relatedProductId": "magsafe-watch",
-    "features": []
+    "relatedProductId": "magsafe-watch"
   }
 }

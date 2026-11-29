@@ -32,7 +32,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=InboxZero%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

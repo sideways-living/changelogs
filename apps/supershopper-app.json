@@ -20,28 +20,24 @@
       "occurredAt": "2026-04-09T22:54:30.795000+00:00"
     },
     {
-      "id": "history-99281bb5f96fc1f5c955",
+      "id": "history-518b8a64ded06f176010",
       "date": "2026-04-10",
       "occurredAt": "2026-04-09T22:52:19.022000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of app settings."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving app settings."
     },
     {
-      "id": "history-a617d0ed06cdffa74c08",
+      "id": "history-0b76f9ac7ef38dff63ad",
       "date": "2026-04-07",
       "occurredAt": "2026-04-06T14:15:00.116000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "69d3bf6fc92c2016ba706792",
@@ -57,110 +53,34 @@
       "occurredAt": "2026-04-06T14:13:03.885000+00:00"
     },
     {
-      "id": "history-9c0e829a7fc7356be082",
-      "date": "2026-04-07",
-      "occurredAt": "2026-04-06T14:06:50.911000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
-    },
-    {
-      "id": "history-1ad2d0006856b7d3f4ea",
+      "id": "history-f9fbd241f2fa4ec925a9",
       "date": "2026-04-07",
       "occurredAt": "2026-04-06T14:06:06.833000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated connections and collection status."
+      "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-a2605c5417b596857b82",
-      "date": "2026-04-07",
-      "occurredAt": "2026-04-06T14:04:34.854000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-1e49f28020cc7df41ca7",
+      "id": "history-793f268cfb81c7474815",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T13:57:37.949000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated backup and restoration."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-69b615d4635fbead79e6",
+      "id": "history-952323127f79ce8aa740",
       "date": "2026-04-06",
-      "occurredAt": "2026-04-06T13:57:37.949000+00:00",
+      "occurredAt": "2026-04-06T13:57:07.373000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-2a14187b93e055151aad",
-      "date": "2026-04-06",
-      "occurredAt": "2026-04-06T13:57:37.949000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
-    },
-    {
-      "id": "history-c01f60512619f2398c72",
-      "date": "2026-04-06",
-      "occurredAt": "2026-04-06T13:57:07.373000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of backup and restoration."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b3916f3cfafb69c282f7",
-      "date": "2026-04-06",
-      "occurredAt": "2026-04-06T13:57:07.373000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a2d9e5c74e0e16e68c6f",
-      "date": "2026-04-06",
-      "occurredAt": "2026-04-06T13:57:07.373000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
       "id": "69d3bb3319e2950a75fc2e6a",
@@ -220,7 +140,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Supershopper%20—%20App%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

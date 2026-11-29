@@ -32,7 +32,6 @@
     "accessUrl": "https://meds.sideways.living/",
     "accessLabel": "Open product / sign in",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MedBuddy%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

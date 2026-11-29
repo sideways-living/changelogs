@@ -7,54 +7,54 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-9826a02c8c6151b462db",
+      "id": "history-a03252938a452724e3df",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T08:03:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated signature capture."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-de8b154908969f1ad1d6",
+      "id": "history-8a9a98505e1510a5f54c",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T08:03:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving alerts and reminders."
     },
     {
-      "id": "history-ee6f4aa8bff53970ab7c",
+      "id": "history-68bbed1cb94fcf558616",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T08:03:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated notifications and reminders."
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-c4ad64623984367479fb",
+      "id": "history-80e7af2f9bdfd17165f0",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T08:03:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-5eab0a37842718e8947d",
+      "id": "history-4f6914088209c698ccbf",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T08:03:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated backup and restoration."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
       "id": "history-ce579d7b07369f42d1e0",
@@ -92,84 +92,74 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-9d5fdf3e00e52d10afac",
+      "id": "history-5e4962767f9c7c43c4a7",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T08:05:38+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated backup and restoration."
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-faa3ba167ffe440dbfdc",
+      "id": "history-a8e108c800363c56d16f",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:42:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated signature capture."
+      "summary": "Development source records changes involving alerts and reminders."
     },
     {
-      "id": "history-012e58251443875475bb",
+      "id": "history-0897c0b924c8c8895300",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:42:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated notifications and reminders."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-9594b2a6f190f6240c22",
+      "id": "history-a822052b36778e529a20",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:42:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-861c3a794e57fd58257d",
+      "id": "history-bd0ea782aab9b0e17055",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:42:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-8e63a50705bd3400f481",
+      "id": "history-978a139fbbac7706c989",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:42:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-ef3041e0265869e02676",
+      "id": "history-7c862d8ec3b51f2a5e95",
       "date": "2026-06-21",
       "occurredAt": "2026-06-21T06:39:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
-    },
-    {
-      "id": "history-b46704a202edde82167d",
-      "date": "2026-06-21",
-      "occurredAt": "2026-06-21T06:39:45+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving reports, printing and exports."
     },
     {
       "id": "history-1393d6c45c466970a777",
@@ -194,34 +184,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-8a88f00bf6742e7e66ff",
+      "id": "history-f854e098fc1753d1b429",
       "date": "2026-04-20",
       "occurredAt": "2026-04-19T22:36:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-5d21715cab618b15ae16",
+      "id": "history-9e6c47dabd4ac66f12d0",
       "date": "2026-03-25",
       "occurredAt": "2026-03-24T23:57:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-76dcdaa7445ef24874e5",
+      "id": "history-a1796e1de8b86a6e8f58",
       "date": "2026-03-25",
       "occurredAt": "2026-03-24T23:57:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
       "id": "history-dd8857c644ea4f1b671d",
@@ -235,24 +225,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-0a940e3c60bdbb3a2f01",
+      "id": "history-98eb8645a74037781147",
       "date": "2026-03-22",
       "occurredAt": "2026-03-21T14:00:08+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
-    },
-    {
-      "id": "history-53a4381b425e059016d0",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T14:00:08+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
       "id": "history-f5f3c17aeb7d63d5bc2b",
@@ -266,94 +246,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-3fb45f944c512a95ca15",
+      "id": "history-fad283e48e7c02ef826c",
       "date": "2026-03-22",
       "occurredAt": "2026-03-21T13:55:08+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3b0cdf946bedf94541d2",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:55:08+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4b0d5eadf2ab850b0228",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:55:08+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-03131065d762ceb02545",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:55:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-488ba34aa6f0682bd3a3",
+      "id": "history-9377a7c6c3f00242cec7",
       "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:55:07+00:00",
+      "occurredAt": "2026-03-21T13:55:08+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-39450282e47654ebd167",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:03:25+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3f92772b5498f0513ba5",
-      "date": "2026-03-22",
-      "occurredAt": "2026-03-21T13:03:25+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
       "id": "history-92c28779e8bcad91bb27",
@@ -367,128 +277,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-a43e4bd8dc38abb0b9aa",
+      "id": "history-5567ddc20f1853560980",
       "date": "2026-03-21",
       "occurredAt": "2026-03-21T12:32:17+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-658ce759a2a27a26a635",
-      "date": "2026-03-21",
-      "occurredAt": "2026-03-21T12:32:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for merchant and location records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-249c3645c71ca9dd7b90",
+      "id": "history-477d1ccdbd38ec3a8ca7",
       "date": "2026-03-19",
       "occurredAt": "2026-03-18T22:13:07+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for signature capture."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-3402cf6164c3666c1bb6",
-      "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:13:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for device records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2358d41fa48b8637adaa",
-      "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:13:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sharing and file transfer."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-29f3dd41395d4aa4dfb6",
+      "id": "history-aeeff2276dd87f21c9b1",
       "date": "2026-03-19",
       "occurredAt": "2026-03-18T22:12:12+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-ad2fddd8f5da347220bf",
+      "id": "history-4b573c81fd1990584f88",
       "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:11:47+00:00",
+      "occurredAt": "2026-03-18T22:11:21+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-900ae0eee21390a6c9d1",
-      "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:11:39+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-d47a70d18c64f84cd1fd",
-      "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:10:26+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated signature capture."
-    },
-    {
-      "id": "history-c54907255c231affbf04",
+      "id": "history-41a471b1d491f876c533",
       "date": "2026-03-19",
       "occurredAt": "2026-03-18T22:04:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
       "id": "history-14bcaf35414fcd9821a8",
@@ -502,200 +338,64 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-4c1a75b32e2a3b704462",
-      "date": "2026-03-19",
-      "occurredAt": "2026-03-18T22:04:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3257cd1a3f3231c24d43",
+      "id": "history-141cfb124c4ac3741764",
       "date": "2026-03-11",
       "occurredAt": "2026-03-11T12:08:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-2eb0c98e3d27ae97808a",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T12:08:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-3f83f0f0a0a23629a35c",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T12:08:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-7c1746ab58e7e7889486",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T12:04:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8b14100276b4a7bc9c77",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T12:04:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-753a7adbc08f13bf0a70",
+      "id": "history-c5fdbe54d41b5678278f",
       "date": "2026-03-11",
       "occurredAt": "2026-03-11T12:03:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-601067661c51fce6cb08",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:56:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
-    },
-    {
-      "id": "history-e426d6198ff679a13f00",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:56:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4d9b0cdeca64b329b2db",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:56:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2db50c277d2bd3d87445",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:56:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sales and product management."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2a9ee9608e0da620046d",
+      "id": "history-c417aa0dfd3572278efc",
       "date": "2026-03-11",
       "occurredAt": "2026-03-11T09:51:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-eb4fc1772ebf23f032ea",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:49:01+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9a70d8483b35399ed779",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:46:44+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-fa0f8dc35e27ede12234",
+      "id": "history-bca7537e499d87661469",
       "date": "2026-03-11",
       "occurredAt": "2026-03-11T09:41:43+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-5e52bb737c66ddec9afd",
+      "id": "history-27471d1d214374fac9c9",
+      "date": "2026-03-11",
+      "occurredAt": "2026-03-11T09:41:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
+    },
+    {
+      "id": "history-de9ab4a77a38cef4a1c6",
       "date": "2026-03-11",
       "occurredAt": "2026-03-11T09:40:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
       "id": "history-bffc14039da39ced6b18",
@@ -709,52 +409,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-981f6228a4145169190f",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:38:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-a10443cac4713237a623",
-      "date": "2026-03-11",
-      "occurredAt": "2026-03-11T09:38:14+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-6a8530984d1a712cf88d",
+      "id": "history-e2e407bd4b460a835077",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T21:11:18+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e7e1fefb64160b9f2563",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T21:11:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for sales and product management."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "history-9374876f262bf9ea8a1f",
@@ -768,290 +430,164 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-6ca70322dd2e52746c41",
+      "id": "history-d4fbc8fb1c93a831007b",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T14:56:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-7b504cc831b4c843d5e2",
+      "id": "history-64d5c9b3752257870037",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T14:56:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-86f0a40cc09a8b803f2b",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T14:08:19+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-b23db21c15a18cffb396",
+      "id": "history-6b2f0ae80ba7f9c03579",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T14:08:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-793e62d12d76eb61f5cb",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T13:59:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-bd80e8fac734f76ad033",
+      "id": "history-a373d12b56f6f533de97",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T13:47:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-87a30d31cd4bbd049ee4",
+      "id": "history-fb1db7dc85b95c2d1337",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T13:38:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-aa7f894cfa569a92e324",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T13:38:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
-    },
-    {
-      "id": "history-04be09f035d3fa9f6d2e",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T13:38:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-a94e4984be714b1102d7",
-      "date": "2026-02-25",
-      "occurredAt": "2026-02-24T13:33:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-2d8380b026e7b958b377",
+      "id": "history-6234eca2d3a3ebbc0f19",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T13:17:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-847425dfacc7bfe17805",
+      "id": "history-ce0064d4e2a46c046044",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T13:08:03+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-10ff2aca49340500ad6c",
+      "id": "history-d4ddcbb4ce20007c415a",
       "date": "2026-02-25",
       "occurredAt": "2026-02-24T13:08:03+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-1869d662eecb6cea8a0a",
+      "id": "history-df32f1c51f8046d9cba0",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:51:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-24e4d805ba46fbedb889",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:51:02+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-2c9336fcb4e35f331af8",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:51:02+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-ab316226aa59936b68eb",
+      "id": "history-571372fabe25fdc00e69",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:49:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-35d15dc22565560184bf",
+      "id": "history-3676f088d89ac366cbec",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:49:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-782fc18851c55b0e16d5",
+      "id": "history-5a2b2a7108d73cb8a882",
       "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:41:26+00:00",
+      "occurredAt": "2026-02-24T12:49:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-7a424e987a18227d8da8",
+      "id": "history-f3c7f3a211ed3df35de4",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-24T12:49:45+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
+    },
+    {
+      "id": "history-3e89eaa41ee67c14c8da",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:38:21+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device synchronization."
+      "summary": "Development source records changes involving device synchronization."
     },
     {
-      "id": "history-9715d180e6f30a2111f9",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:35:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for templates and print layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-7990d426e967c91f5267",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:35:48+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for maps and location handling."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-13d25780f45b6f02a60e",
+      "id": "history-dd14f1a19f9115c3e52c",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:18:22+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-eaf478c88b2e49a4ffd3",
+      "id": "history-78106c486adfcc312caf",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T12:03:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
-    },
-    {
-      "id": "history-7fa4489996d200d4c95a",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:03:46+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-f103abf20fc7a55a7da2",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T12:03:46+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated merchant and location records."
-    },
-    {
-      "id": "history-cb09c7a15cc1466d3b55",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:59:47+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
       "id": "history-2e6ced2652011f3a6f82",
@@ -1065,80 +601,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-e6b8aac644b888b94e4a",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:56:01+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-46fa11944d4c7d4e6c5d",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:56:01+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b2fb5a069593b23f0433",
+      "id": "history-8f245fe20a23c2880e92",
       "date": "2026-02-24",
       "occurredAt": "2026-02-24T11:51:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
-    },
-    {
-      "id": "history-9f582d5673b1d8b03c58",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:51:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
-    },
-    {
-      "id": "history-a8b1638f5f6481353a16",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:49:30+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-fc05e5243a34fdf225b8",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-24T11:43:23+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
       "id": "history-6bbf3a61cefe95c12419",
@@ -1152,52 +622,44 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-1516493b8e28df51aaec",
+      "id": "history-159b0005e44a4c567816",
       "date": "2026-01-08",
       "occurredAt": "2026-01-07T19:32:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-ac2ccec3fe600236417a",
+      "id": "history-b7af328cd10b059da497",
       "date": "2026-01-08",
       "occurredAt": "2026-01-07T19:28:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-2b966b5ea377b3e88819",
+      "id": "history-1c58296582a7e63042a1",
       "date": "2026-01-08",
       "occurredAt": "2026-01-07T15:30:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-b2779876f6f41a9cf59d",
+      "id": "history-d3b7b42565ed45aab07b",
       "date": "2026-01-08",
       "occurredAt": "2026-01-07T15:30:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for document management."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving document management."
     },
     {
       "id": "history-23666a9fe49eaafdda1b",
@@ -1211,24 +673,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-2a1be93e8aec2a55b989",
+      "id": "history-d8c993c599cf1ae7af06",
       "date": "2026-01-08",
       "occurredAt": "2026-01-07T15:23:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-9c42bf97e03a670dc123",
-      "date": "2026-01-08",
-      "occurredAt": "2026-01-07T15:23:45+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
       "id": "history-77135db5cabc296d7cf2",
@@ -1242,56 +694,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-dae08be60d010b01f99f",
-      "date": "2025-12-26",
-      "occurredAt": "2025-12-25T16:16:44+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-52d575dec8891e4134ed",
+      "id": "history-2f1d16ae18599f502b48",
       "date": "2025-12-26",
       "occurredAt": "2025-12-25T16:16:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-39e66ec3122cbda29e1a",
+      "id": "history-23eed0ef9c53549f8a4f",
       "date": "2025-12-19",
       "occurredAt": "2025-12-19T09:01:07+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4298e0469d2430d3de23",
-      "date": "2025-12-19",
-      "occurredAt": "2025-12-19T09:01:07+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "history-10562765e274d427c362",
@@ -1305,18 +725,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-2b68792c3eacd11ff945",
+      "id": "history-8adc0ff9730ba1169b5d",
       "date": "2025-12-18",
       "occurredAt": "2025-12-18T02:08:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "history-993f5ccc79468048ee2e",
@@ -1330,136 +746,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-c8395596fef19ec31e47",
+      "id": "history-c0520e6cdce14104cd8c",
       "date": "2025-12-18",
       "occurredAt": "2025-12-18T02:02:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-100fb660878d02095e5d",
-      "date": "2025-12-18",
-      "occurredAt": "2025-12-18T02:02:51+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-f0c106d035e38e033037",
+      "id": "history-c792d98f5957bef1b835",
       "date": "2025-12-18",
       "occurredAt": "2025-12-18T01:57:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated backup and restoration."
+      "summary": "Development source records changes involving backup and restoration."
     },
     {
-      "id": "history-f278dfb10f52b4d701af",
-      "date": "2025-12-18",
-      "occurredAt": "2025-12-18T01:44:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-7519902ab7e223361f5a",
-      "date": "2025-12-18",
-      "occurredAt": "2025-12-18T01:44:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-e92e8e258492a2b32fbd",
+      "id": "history-d8ebb84a9fdf52ecf839",
       "date": "2025-12-14",
       "occurredAt": "2025-12-13T21:20:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-bcaa4040b27644a37d09",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-10T10:55:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-52244cab14549e583d4d",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-10T10:55:58+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for history and activity tracking."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-7442bc1cecf002fa3324",
+      "id": "history-88f6e581d4ebaea64256",
       "date": "2025-12-10",
       "occurredAt": "2025-12-10T10:55:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-235f497aceea2a766ee9",
+      "id": "history-48ddfc6f57adefa07b2d",
       "date": "2025-12-10",
       "occurredAt": "2025-12-10T10:55:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
-    },
-    {
-      "id": "history-60954e62dfe40337a97e",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-10T10:31:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-2c14016e214346cc8447",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-10T10:27:24+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
       "id": "history-3119afc98e583bfaeb1f",
@@ -1473,128 +807,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-ed7be0befac7bc4315ba",
+      "id": "history-b77395f6d1ea2333c817",
       "date": "2025-12-10",
       "occurredAt": "2025-12-09T23:56:54+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2b93972a81460316504f",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-09T19:34:24+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-06f36c8d869f4e440a3d",
-      "date": "2025-12-10",
-      "occurredAt": "2025-12-09T19:18:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-70fc1b8039b9a0a914c4",
+      "id": "history-ce73dcb3b668b42c8457",
       "date": "2025-12-09",
       "occurredAt": "2025-12-09T00:35:58+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-1695db3600ebaa97eee3",
+      "id": "history-63d760b039072607c9e1",
       "date": "2025-12-09",
       "occurredAt": "2025-12-09T00:35:58+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-ea40bed2d042a118f70b",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-09T00:35:57+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-8ec3234763c2b6e95e5b",
+      "id": "history-a26cb3edceb3e58ede06",
       "date": "2025-12-09",
       "occurredAt": "2025-12-09T00:28:22+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-2734660f98fa8d92e0a6",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-09T00:28:21+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-d7238f2eeeefbcfba230",
+      "id": "history-951edf1eeebc9744dea6",
       "date": "2025-12-09",
       "occurredAt": "2025-12-09T00:27:22+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for search and filtering."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-e24bc3b46c03082f0e79",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-09T00:27:21+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
       "id": "history-7a928fe55a30cd978e14",
@@ -1608,1324 +868,544 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-3f3a51f2325283be9e45",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-09T00:09:50+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated account access."
-    },
-    {
-      "id": "history-56132bdbd1d6adf4b742",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-09T00:08:59+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-8aed5dbee4ee5d1e3cff",
+      "id": "history-6419333cc8f8a950ec6b",
       "date": "2025-12-09",
       "occurredAt": "2025-12-08T23:29:11+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-1ee431a5a2ef7dc1b933",
-      "date": "2025-12-09",
-      "occurredAt": "2025-12-08T23:27:33+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-221630347e0c38aa9939",
-      "date": "2025-11-12",
-      "occurredAt": "2025-11-12T09:29:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-13aa625fd641e4bd2c9c",
+      "id": "history-36bba83f6691fef788a3",
       "date": "2025-11-12",
       "occurredAt": "2025-11-12T08:47:56+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-abcadfafc7cbfc8ad625",
-      "date": "2025-11-11",
-      "occurredAt": "2025-11-10T22:57:07+00:00",
+      "id": "history-f983a85349fcb0334bd0",
+      "date": "2025-11-03",
+      "occurredAt": "2025-11-03T00:22:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-61a6d0c275e8463547bb",
+      "id": "history-2936e98c22c3ae440250",
       "date": "2025-11-03",
       "occurredAt": "2025-11-03T00:22:17+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-8f6162a6a12aa14fcd0d",
-      "date": "2025-11-03",
-      "occurredAt": "2025-11-03T00:22:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-560c458ebd82157cec20",
-      "date": "2025-11-03",
-      "occurredAt": "2025-11-03T00:22:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c0027c300e430f9da7d0",
+      "id": "history-0561c08bf609423cee86",
       "date": "2025-11-03",
       "occurredAt": "2025-11-03T00:14:17+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of duplicate review."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-0b1f0cd13fa3fc62a31a",
-      "date": "2025-11-03",
-      "occurredAt": "2025-11-03T00:14:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a6d3eb02b0be101bbef4",
-      "date": "2025-11-03",
-      "occurredAt": "2025-11-03T00:12:30+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-515c1abdb526dd75af6c",
+      "id": "history-21cbc60574feae96fba3",
       "date": "2025-11-03",
       "occurredAt": "2025-11-03T00:09:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-dcbc438372170d27de4f",
+      "id": "history-3ed0a737b38ec00e61b0",
       "date": "2025-11-03",
       "occurredAt": "2025-11-03T00:09:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-e6b6766322d9df998894",
+      "id": "history-f77ac19924bfdd92fe90",
       "date": "2025-11-03",
       "occurredAt": "2025-11-02T21:24:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of private storage and vault access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving private storage and vault access."
     },
     {
-      "id": "history-b77a2cf919754e8b9ab5",
+      "id": "history-bc3c5c6f9231e3324b1a",
       "date": "2025-11-03",
       "occurredAt": "2025-11-02T21:13:49+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-76315cb127fb83d2aa4b",
+      "id": "history-0bdc87471501462ada57",
       "date": "2025-11-02",
       "occurredAt": "2025-11-02T02:50:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-28e07ce64cbe08e8d7c9",
-      "date": "2025-11-02",
-      "occurredAt": "2025-11-02T02:50:52+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
-    },
-    {
-      "id": "history-f4a29e8a7009bc6afebf",
+      "id": "history-89691e8e4fb2a58ce03b",
       "date": "2025-11-02",
       "occurredAt": "2025-11-02T02:47:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-5d5ae3943e64d446242f",
-      "date": "2025-11-02",
-      "occurredAt": "2025-11-02T02:44:53+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b8b98ac63eed65db12c6",
-      "date": "2025-11-02",
-      "occurredAt": "2025-11-02T01:27:17+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-629b86deaa5725797a61",
+      "id": "history-e79bc707a0f477f3b734",
       "date": "2025-10-17",
       "occurredAt": "2025-10-17T00:43:38+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-72553e74d63557d00c38",
+      "id": "history-2214090d405d30f623bf",
       "date": "2025-10-17",
       "occurredAt": "2025-10-17T00:43:38+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-597f79b36a2a69ed6c6c",
-      "date": "2025-10-17",
-      "occurredAt": "2025-10-17T00:43:38+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
-    },
-    {
-      "id": "history-1406b8f5f0125b865772",
-      "date": "2025-08-12",
-      "occurredAt": "2025-08-12T12:46:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-fd459d08a3b6ea9cfda7",
-      "date": "2025-08-12",
-      "occurredAt": "2025-08-12T12:37:22+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for financial record workflows."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-b2173e9d7850c9b49da0",
+      "id": "history-23a04ae5b708fd77b65d",
       "date": "2025-08-08",
       "occurredAt": "2025-08-08T05:54:33+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-74a4cf9c317cd80a68fd",
+      "id": "history-7feb860ddf0a6bbc030f",
       "date": "2025-08-08",
       "occurredAt": "2025-08-08T03:30:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-61ccebfbd326589ee9aa",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-08T03:30:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c085e754ea81c172f2cb",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-08T03:30:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-111c16f6fed8d63ce266",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-08T03:26:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f7c860415b38b7a31ff7",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:58:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-b5710c487a3097aa5d72",
+      "id": "history-01334eb546db82984f46",
+      "date": "2025-08-08",
+      "occurredAt": "2025-08-08T03:30:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
+    },
+    {
+      "id": "history-eae4e9ace705d913cea0",
       "date": "2025-08-08",
       "occurredAt": "2025-08-07T17:53:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-0a0dbbd5bbed9f7b4324",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:50:51+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6de272cce5e0a36bc6d0",
+      "id": "history-f7ebe0e4777e7a9535ff",
       "date": "2025-08-08",
       "occurredAt": "2025-08-07T17:43:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-3c3a7724032e6a4763a0",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:43:51+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-ce878d99614ea1cffd6e",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:35:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4e3b7b47a2d42f9fba7a",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:35:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a3a6261522a847d6b13a",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:33:15+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-8fc46a3110833328b9f5",
+      "id": "history-8baded7a66f0d53ac1a9",
       "date": "2025-08-08",
       "occurredAt": "2025-08-07T17:24:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-39b739ee3059ba441064",
-      "date": "2025-08-08",
-      "occurredAt": "2025-08-07T17:24:32+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-a841546b48589fb2f66b",
+      "id": "history-2840ccbab89efc74c6b9",
       "date": "2025-08-08",
       "occurredAt": "2025-08-07T17:22:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-bdd6167da1444c89e7af",
+      "id": "history-7d84eb966cf4ef6164ef",
       "date": "2025-08-07",
       "occurredAt": "2025-08-06T18:41:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-840939fb41138103412d",
+      "id": "history-91a4b2fac36a887ad6a4",
       "date": "2025-08-07",
       "occurredAt": "2025-08-06T18:41:06+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-316b025866fd9e9dc61c",
+      "id": "history-e8fdcc9d809cd514e268",
       "date": "2025-08-07",
       "occurredAt": "2025-08-06T18:31:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-cec9d22f6c914ada6f7d",
-      "date": "2025-08-07",
-      "occurredAt": "2025-08-06T18:31:00+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-5b92a223623e99450815",
-      "date": "2025-08-07",
-      "occurredAt": "2025-08-06T18:28:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-bb6f00309272d278257d",
-      "date": "2025-08-07",
-      "occurredAt": "2025-08-06T18:26:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-1c8efa57f95b69d1863c",
-      "date": "2025-08-07",
-      "occurredAt": "2025-08-06T18:26:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
-    },
-    {
-      "id": "history-ac3d3b503b3394be3090",
+      "id": "history-864f0acbf800e5fad4e6",
       "date": "2025-08-07",
       "occurredAt": "2025-08-06T17:51:14+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of duplicate review."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-cd46fac1ed12a65d682c",
-      "date": "2025-08-06",
-      "occurredAt": "2025-08-06T13:44:58+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-8d8182fdd8a4c9730ee1",
+      "id": "history-67e1e0c234d50bcb299f",
       "date": "2025-08-06",
       "occurredAt": "2025-08-06T13:42:32+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-f67c905f0b18d79fcb15",
+      "id": "history-bf25f1a093b31fab03a0",
       "date": "2025-08-06",
       "occurredAt": "2025-08-06T13:40:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-a56124fe0f13ac2c0f94",
-      "date": "2025-08-06",
-      "occurredAt": "2025-08-06T13:40:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-991b4a8d08c227a24a31",
-      "date": "2025-08-06",
-      "occurredAt": "2025-08-06T13:40:31+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
-      "id": "history-f59776cff719b329effc",
-      "date": "2025-08-03",
-      "occurredAt": "2025-08-02T20:50:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4a0b02c9f41cb0fd89bf",
+      "id": "history-9e8c2ae2f42731b1c879",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:54:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated search and filtering."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-5547c19cf3d645d52358",
+      "id": "history-d43b2a72c386b3eea653",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:52:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-0c405caeac90f8e5a228",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T12:52:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-6a9eaaa786a1138a8c60",
+      "id": "history-4d29ad8da53f96368b02",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:50:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-6e1f148583600fe65828",
+      "id": "history-4be0ac5c4a43075652e5",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:42:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-6cfac5cc6b8e6427914a",
+      "id": "history-1cf8bcfc24fd7522a7cb",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:37:12+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c130ab3ff9b9d2ecb330",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T12:27:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-a7e55367ab0bd36ee8e3",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T12:16:43+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for search and filtering."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6aec77cd5edce6614e02",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T12:15:36+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-7d73ca7a345e2d319c6b",
+      "id": "history-985643171167053d3c90",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T12:12:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-77511a17061741edaaed",
+      "id": "history-4257b67c8326393875f7",
       "date": "2025-08-02",
-      "occurredAt": "2025-08-02T11:50:15+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-9c617277e4b1518b2ddb",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T11:47:44+00:00",
+      "occurredAt": "2025-08-02T11:26:06+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-4e35c54b3bc65c1ee037",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T11:47:44+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated sales and product management."
-    },
-    {
-      "id": "history-28a90394c275f65bd805",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T11:44:15+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6fce7e5e3f7ae889d26e",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T11:13:24+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3c4f7c649103ca3d5047",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T08:19:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-f426e5cbd82b45cf80ea",
+      "id": "history-30bbeb1b485070572df0",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T08:06:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated profiles and contacts."
+      "summary": "Development source records changes involving profiles and contacts."
     },
     {
-      "id": "history-f222d26b672670e44680",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T08:02:06+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-dded931c8294b5baea37",
+      "id": "history-3599a77e87a7c0afcd54",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T05:13:26+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-45a4141819e2f1f2fb60",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T05:13:26+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-bc0688f246addf634b5b",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T05:11:34+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of dates and calendar views."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-53d92b817fb269eac75f",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T05:09:39+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of signature capture."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4149968dac3bdfc17082",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T04:19:30+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for notifications and reminders."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-d6559f7ebb5b7b551250",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T04:01:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c4ccc38715c8615f6014",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T04:01:05+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-219c960aacffc70452cf",
-      "date": "2025-08-02",
-      "occurredAt": "2025-08-02T03:51:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-6b792073ace647449317",
+      "id": "history-22547a83d7cf966e86f8",
+      "date": "2025-08-02",
+      "occurredAt": "2025-08-02T04:19:30+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving alerts and reminders."
+    },
+    {
+      "id": "history-d8d5a7ae15af02e0e88d",
       "date": "2025-08-02",
       "occurredAt": "2025-08-02T03:46:35+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for message handling."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving message handling."
     },
     {
-      "id": "history-9f1dbb4e899f0dcea14e",
+      "id": "history-ea2fd4774f9efdf493ba",
       "date": "2025-07-27",
       "occurredAt": "2025-07-27T03:54:13+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-21bfa10ff82c2d58fdd8",
+      "id": "history-c192ce3ba61024607f80",
       "date": "2025-07-22",
       "occurredAt": "2025-07-21T18:28:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated duplicate review."
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-5437c2d32c924959a8bc",
+      "id": "history-2f5ca306c93cec0d021f",
       "date": "2025-07-21",
       "occurredAt": "2025-07-20T16:44:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-975909c11c1b4096bb18",
+      "id": "history-50e4341f9cef1e92d943",
       "date": "2025-07-21",
       "occurredAt": "2025-07-20T16:44:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-5b0d67e2a79fbadf2e3b",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-20T05:24:57+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-52a0698b0a39826ab020",
+      "id": "history-7adb4270f2fc8648c7b3",
       "date": "2025-07-20",
       "occurredAt": "2025-07-20T05:18:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-b6e9e77b34a52fb936fc",
+      "id": "history-3295dcc8f81c88ceb220",
       "date": "2025-07-20",
       "occurredAt": "2025-07-20T05:10:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-5a302b307ac4abca3915",
+      "id": "history-0b4d79d83065e360239d",
       "date": "2025-07-20",
-      "occurredAt": "2025-07-20T05:05:55+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for navigation and page layout."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-7826cb421b3cc634629e",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-20T04:58:51+00:00",
+      "occurredAt": "2025-07-20T02:23:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
-      "id": "history-a6c77fec6f3e17f9fb56",
+      "id": "history-f3d7e4787c7e7b20aea3",
       "date": "2025-07-20",
       "occurredAt": "2025-07-20T02:23:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
-      "id": "history-b04494de8049f2bff2e1",
+      "id": "history-862f3dc5abd3ce6ce8e8",
+      "date": "2025-07-20",
+      "occurredAt": "2025-07-20T02:22:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving navigation and page layout."
+    },
+    {
+      "id": "history-8169450afa405d25d62b",
       "date": "2025-07-20",
       "occurredAt": "2025-07-20T01:26:46+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-e8ad2c5f9b31a1007312",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-20T01:26:46+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of status feedback and recovery."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-c2518e28a5f87e717849",
+      "id": "history-74f9b8ec45a281955ee7",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T20:10:24+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for profiles and contacts."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving profiles and contacts."
     },
     {
-      "id": "history-4bed466e17e055fb5998",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T20:10:24+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-aa430ca23d6b84235ed4",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T19:48:10+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for cards and wallet records."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6b654f4d3a689e1d91d4",
+      "id": "history-c21ab182c2348aed4c35",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T19:46:18+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-3ec4f0cb2b23af7c700a",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T19:46:18+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-d25b9fa3f36ac06fe2e9",
+      "id": "history-c4179497a82d79c48e48",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T19:06:44+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-d0c661e23df880455cb2",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T18:08:12+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-4989878dd3a8887b5f6e",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T17:45:33+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of visual presentation."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3723c73b3a205a0ef9df",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T17:45:33+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of data entry and editing."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-6f7c05c882003931ddf0",
+      "id": "history-8dda4c9906d177733c1d",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T17:33:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated duplicate review."
+      "summary": "Development source records changes involving duplicate review."
     },
     {
-      "id": "history-1e7eb7e81b171f78d7eb",
+      "id": "history-31626c1272aa54711c0b",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T17:20:55+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for search and filtering."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-3e4d3917b86d6b1b4e76",
-      "date": "2025-07-20",
-      "occurredAt": "2025-07-19T17:00:55+00:00",
-      "kind": "development",
-      "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving search and filtering."
     },
     {
-      "id": "history-8952640c9c570e0025e6",
+      "id": "history-3e486cc65483a8e4c4b3",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T16:51:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated orders and delivery tracking."
+      "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-5106258a13a7e17ff9f7",
+      "id": "history-7e960fd6819fc39f3bee",
       "date": "2025-07-20",
       "occurredAt": "2025-07-19T15:29:58+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for projects, tasks and progress."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving progress and task status."
     },
     {
       "id": "sim-card-stash-hub-first-record",
@@ -2959,9 +1439,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=SIMCard%20Hub%20access",
-    "relatedProductId": "simcardsta-sh",
-    "features": [
-      "Added a backup page."
-    ]
+    "relatedProductId": "simcardsta-sh"
   }
 }

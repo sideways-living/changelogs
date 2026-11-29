@@ -7,82 +7,34 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-b95dc87be47f518389c6",
+      "id": "history-3ac317cc57dcbb7f10b9",
       "date": "2026-11-10",
       "occurredAt": "2026-11-09T14:42:46+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for search and filtering."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving accessibility and readability."
     },
     {
-      "id": "history-d57f1832e401f1b4b02d",
-      "date": "2026-11-10",
-      "occurredAt": "2026-11-09T14:42:46+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for accessibility and readability."
-        }
-      ],
-      "sourceSummary": true
-    },
-    {
-      "id": "history-797896de1d96933083cd",
+      "id": "history-a070182e53e53d691561",
       "date": "2026-11-10",
       "occurredAt": "2026-11-09T14:02:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-bc73ea0cacf794b323b9",
-      "date": "2026-11-10",
-      "occurredAt": "2026-11-09T14:02:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
-    },
-    {
-      "id": "history-de12dc8cac8abfb5b18d",
-      "date": "2026-11-10",
-      "occurredAt": "2026-11-09T14:02:27+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated accessibility and readability."
-    },
-    {
-      "id": "history-36b01c153013a77495b2",
+      "id": "history-74aecdc26ed768d37ec3",
       "date": "2026-10-22",
       "occurredAt": "2026-10-21T14:29:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated document management."
-    },
-    {
-      "id": "history-33da4d017d2780389a30",
-      "date": "2026-10-21",
-      "occurredAt": "2026-10-21T11:26:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving document management."
     },
     {
       "id": "alwayskey-first-record",
@@ -98,18 +50,14 @@
       "occurredAt": "2026-10-17T19:05:51+00:00"
     },
     {
-      "id": "history-6bd49ef861a20543dd73",
+      "id": "history-ab32bb5caa5820a27705",
       "date": "2026-10-18",
       "occurredAt": "2026-10-17T19:05:51+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for orders and delivery tracking."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving orders and delivery tracking."
     }
   ],
   "sourceAudit": {
@@ -130,7 +78,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=AlwaysKey%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

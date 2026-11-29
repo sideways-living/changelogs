@@ -25,7 +25,7 @@ with config.with_suffix('.lock').open('w') as held:
  for source,digest,a in pending:
   endpoint='repos/sideways-living/changelogs/contents/apps/'+a['id']+'.json'
   for attempt in range(3):
-   current=api(endpoint);existing=json.loads(base64.b64decode(current['content']));entries={e['id']:e for e in existing['entries']};entries.update({e['id']:e for e in a['entries']});existing['entries']=list(entries.values());validate_app(existing)
+   current=api(endpoint);existing=json.loads(base64.b64decode(current['content']));entries={e['id']:e for e in existing['entries']};entries.update({e['id']:e for e in a['entries'] if not e.get('sourceSummary')});existing['entries']=list(entries.values());validate_app(existing)
    content=json.dumps(existing,ensure_ascii=False,indent=2)+'\n'
    try:api(endpoint,{'message':'Publish reviewed '+a['name']+' history','sha':current['sha'],'branch':'main','content':base64.b64encode(content.encode()).decode()})
    except RuntimeError:

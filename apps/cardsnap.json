@@ -7,54 +7,44 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-a04b598e3c389bbe4ebb",
+      "id": "history-0b2f12d30077211c4be2",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T15:25:03.245000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated visual presentation."
+      "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-89d6781c603b4faaa727",
+      "id": "history-97e3d09ac0e590d57521",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T15:25:03.245000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-cdea142c4084e6994c8c",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-23T15:25:03.245000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-adb4deeced8b00b0acfa",
+      "id": "history-160dac3b4a8bf20fb233",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T15:21:44.059000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-3ab5ebf15325577ddb7b",
+      "id": "history-ce2435aeaf961bba0e2a",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T15:21:44.059000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
       "id": "699c6cc515242cf863f1dbfc",
@@ -83,16 +73,6 @@
       "occurredAt": "2026-02-23T15:01:48.605000+00:00"
     },
     {
-      "id": "history-ca114f1daddb0489c3ea",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-23T14:36:37.255000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
-    },
-    {
       "id": "699c648bb0843837f551f88e",
       "date": "2026-02-24",
       "kind": "development",
@@ -106,18 +86,14 @@
       "occurredAt": "2026-02-23T14:30:35.983000+00:00"
     },
     {
-      "id": "history-20c05342fbabe76a0921",
+      "id": "history-63d52d5c99b5211e871a",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T14:25:50.308000+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "fix",
-          "text": "Corrected handling of images and photo review."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving image handling."
     },
     {
       "id": "699c5c98bc1d624eb78f2f6f",
@@ -133,24 +109,14 @@
       "occurredAt": "2026-02-23T13:56:40.583000+00:00"
     },
     {
-      "id": "history-70fd633dd83c2bffdc25",
+      "id": "history-a81f218e183db825a9cb",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T13:51:24.235000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
-    },
-    {
-      "id": "history-18daacb154639094a3ba",
-      "date": "2026-02-24",
-      "occurredAt": "2026-02-23T13:51:24.235000+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
       "id": "699c5637debcc28f4c523743",
@@ -166,6 +132,16 @@
       "occurredAt": "2026-02-23T13:29:27.453000+00:00"
     },
     {
+      "id": "history-99559629a6d1b71f5388",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T13:26:47.027000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving data entry and editing."
+    },
+    {
       "id": "699c540f2fa0037afff26591",
       "date": "2026-02-24",
       "kind": "development",
@@ -179,24 +155,24 @@
       "occurredAt": "2026-02-23T13:20:15.685000+00:00"
     },
     {
-      "id": "history-0cbccbe1577930a1dad5",
+      "id": "history-07df3bc68d1fd5fafc8b",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T13:17:24.201000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated text recognition and extraction."
+      "summary": "Development source records changes involving text recognition and extraction."
     },
     {
-      "id": "history-dfbe7f048c0d6976c08c",
+      "id": "history-495122c72dcc7aa2cb13",
       "date": "2026-02-23",
       "occurredAt": "2026-02-23T00:34:33.669000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
       "id": "699b97836e9c06bbb4d2b68b",
@@ -225,14 +201,14 @@
       "occurredAt": "2026-02-22T23:53:40.220000+00:00"
     },
     {
-      "id": "history-b6ad99f3c8834665c41d",
+      "id": "history-f2627328d4bda3c735ba",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T23:52:01.193000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated status feedback and recovery."
+      "summary": "Development source records changes involving status feedback and recovery."
     },
     {
       "id": "699b962da201fa275886de56",
@@ -248,24 +224,24 @@
       "occurredAt": "2026-02-22T23:50:05.352000+00:00"
     },
     {
-      "id": "history-dcfd5b1b162def63697e",
+      "id": "history-fd83478274421629eeb2",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T23:10:41.707000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated import and processing workflows."
+      "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-62e8a2cd47051c153aa1",
+      "id": "history-df4deb57ab2bb5926946",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T23:10:41.707000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
       "id": "699b8ba9cdcbd87c8537259d",
@@ -312,13 +288,6 @@
     "accessUrl": "https://cardsnap.cc/",
     "accessLabel": "Open product / sign in",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=CardSnap%20access",
-    "relatedProductId": null,
-    "features": [
-      "Added card edge detection and cropping.",
-      "Added editable fields and updated filename handling.",
-      "Added flexible image uploads.",
-      "Created the initial card-photo processing workflow.",
-      "Saved image edits automatically."
-    ]
+    "relatedProductId": null
   }
 }

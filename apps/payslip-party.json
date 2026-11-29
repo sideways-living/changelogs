@@ -40,54 +40,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-78345f8afdda0345c623",
+      "id": "history-068fd118620579bea614",
       "date": "2026-05-26",
       "occurredAt": "2026-05-26T13:36:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-2594fc14f140924b9b19",
+      "id": "history-6b9eef56f51e4d54fa0b",
       "date": "2026-05-26",
       "occurredAt": "2026-05-26T04:23:12+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-621bff0371bddf08158b",
-      "date": "2026-05-26",
-      "occurredAt": "2026-05-26T04:23:12+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
-    },
-    {
-      "id": "history-6fdc8e86fa80d383f59e",
+      "id": "history-bf0720fded8fd42e8a2d",
       "date": "2026-05-25",
       "occurredAt": "2026-05-25T03:50:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
-    },
-    {
-      "id": "history-a7291317d721dd9b244f",
-      "date": "2026-05-25",
-      "occurredAt": "2026-05-25T03:50:42+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
+      "summary": "Development source records changes involving image handling."
     },
     {
       "id": "history-b797f46ec5863e368740",
@@ -101,54 +81,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-37b76244200f8b0a0da0",
+      "id": "history-de4dc40b5cc3a5c51b9a",
       "date": "2026-05-25",
       "occurredAt": "2026-05-25T02:01:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-fb91b71c329069fde593",
+      "id": "history-f025fd2c38695bdc50ab",
       "date": "2026-05-25",
       "occurredAt": "2026-05-25T01:52:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-aabda145bea82d0189cc",
+      "id": "history-f6e5596df4fb2d4530ea",
       "date": "2026-05-22",
       "occurredAt": "2026-05-22T01:21:36+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
-    },
-    {
-      "id": "history-73de7781f5967334aa59",
-      "date": "2026-05-22",
-      "occurredAt": "2026-05-22T01:21:36+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated images and photo review."
-    },
-    {
-      "id": "history-6ba038e4a5c82037a1bf",
-      "date": "2026-05-22",
-      "occurredAt": "2026-05-22T01:17:29+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated reports, printing and exports."
+      "summary": "Development source records changes involving image handling."
     },
     {
       "id": "history-67774a29723fa929f072",
@@ -173,14 +133,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-0187c86143cd8b88db5e",
+      "id": "history-829f61eaf62ae3a42896",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T11:26:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
       "id": "history-e1a835bc0d7cd85ac30b",
@@ -194,24 +154,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-e402afc74ceb5859f9a7",
+      "id": "history-0a89f698b00255c2704d",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:46:09+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated review and cleanup workflows."
+      "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-23cccfa716e09c62bc72",
+      "id": "history-8244d71391a111d960b8",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:42:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
       "id": "payslip-party-first-record",
@@ -227,54 +187,54 @@
       "occurredAt": "2026-05-20T04:31:04+00:00"
     },
     {
-      "id": "history-f56b1e805f8d012fc399",
+      "id": "history-be691da06cf0f99c7cfd",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated notifications and reminders."
+      "summary": "Development source records changes involving alerts and reminders."
     },
     {
-      "id": "history-e1bbc9d9271795c2ef0e",
+      "id": "history-31dbb1deaa0ca5acc206",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated templates and print layout."
+      "summary": "Development source records changes involving dates and time handling."
     },
     {
-      "id": "history-871c92c7e05eddda476e",
+      "id": "history-60ccc97ebe301c156594",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-c87ef052fb8848ed4097",
+      "id": "history-c6f9b203154a608e57d5",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving progress and task status."
     },
     {
-      "id": "history-170ff69192cc2741cc1a",
+      "id": "history-85a791e6f50290970e39",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated lending and returns."
+      "summary": "Development source records changes involving data entry and editing."
     }
   ],
   "sourceAudit": {
@@ -295,7 +255,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=PaySlip.party%20access",
-    "relatedProductId": null,
-    "features": []
+    "relatedProductId": null
   }
 }

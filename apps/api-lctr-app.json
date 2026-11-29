@@ -7,18 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-07665709b13fcb087bf2",
+      "id": "history-fae729b67aff0b621cbe",
       "date": "2026-09-13",
       "occurredAt": "2026-09-12T14:33:53+00:00",
       "kind": "development",
       "version": null,
-      "changes": [
-        {
-          "category": "new",
-          "text": "Developed support for account access."
-        }
-      ],
-      "sourceSummary": true
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "api-lctr-app-first-record",
@@ -65,9 +61,6 @@
     "accessUrl": null,
     "accessLabel": "Request product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=api.lctr.app%20access",
-    "relatedProductId": null,
-    "features": [
-      "Created the initial API implementation."
-    ]
+    "relatedProductId": null
   }
 }

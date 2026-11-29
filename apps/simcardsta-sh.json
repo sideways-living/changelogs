@@ -7,54 +7,34 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-15d3fc914aa961b78772",
+      "id": "history-a5f5b4d8ef49093f39fd",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T12:23:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving navigation and page layout."
     },
     {
-      "id": "history-4cdedcccef17f6b1e99e",
-      "date": "2026-10-05",
-      "occurredAt": "2026-10-05T12:23:20+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated private storage and vault access."
-    },
-    {
-      "id": "history-bb98869642395b6b02ca",
+      "id": "history-57c527f596296e6671e7",
       "date": "2026-08-16",
       "occurredAt": "2026-08-15T22:45:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-1d1aaafc8d3c1171aab2",
+      "id": "history-52983297e779d058caf9",
       "date": "2026-08-16",
       "occurredAt": "2026-08-15T22:45:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-5b943e628d58f38ad9e5",
-      "date": "2026-08-16",
-      "occurredAt": "2026-08-15T22:45:16+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
       "id": "history-a5c88c413658f437c66f",
@@ -68,99 +48,79 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-9fd334d06e50faaa86ce",
+      "id": "history-1e236a17c94602d7563c",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T05:28:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-f9f719b327c0fe0d215b",
+      "id": "history-3e11409cbe2dd92dcf64",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T05:17:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-cc47229982af3f24cf81",
+      "id": "history-d3879390416820077c1c",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T05:15:40+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-f55810e984130c2aff03",
-      "date": "2026-08-13",
-      "occurredAt": "2026-08-13T05:15:40+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
-    },
-    {
-      "id": "history-1f603d2789a2cb2407a0",
+      "id": "history-2d58d60525f1a4f0c932",
       "date": "2026-08-13",
       "occurredAt": "2026-08-13T04:06:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-5cdf844d35d14cc6227f",
+      "id": "history-870e717855c9afeb593f",
       "date": "2026-07-08",
       "occurredAt": "2026-07-07T21:56:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-ff443356569acd7bda62",
-      "date": "2026-07-08",
-      "occurredAt": "2026-07-07T21:54:54+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-c4230a227ae35d1e02c2",
+      "id": "history-19f1abade9ebb1795419",
       "date": "2026-07-08",
       "occurredAt": "2026-07-07T21:53:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-9de5d01cda1e43faf6b4",
+      "id": "history-517371840c8fca08356e",
       "date": "2026-07-08",
       "occurredAt": "2026-07-07T21:53:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "history-097c1d34478b3bcf24b8",
       "date": "2026-07-08",
-      "occurredAt": "2026-07-07T21:36:45+00:00",
+      "occurredAt": "2026-07-07T21:51:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
@@ -169,54 +129,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-feb1c993a7e35eadcf1f",
+      "id": "history-9f5c9943da1f0b30c836",
       "date": "2026-07-07",
       "occurredAt": "2026-07-07T11:32:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-7da7fd36d82f6d3d2b87",
+      "id": "history-8763c150e3e15e48c93c",
       "date": "2026-07-07",
       "occurredAt": "2026-07-07T11:32:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated data entry and editing."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-e55f68fb49c8c033ba93",
+      "id": "history-d412dad92e1ef8554808",
       "date": "2026-07-07",
       "occurredAt": "2026-07-07T09:32:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-986588e5855acb9d73d2",
+      "id": "history-15d34599ec347d3140f5",
       "date": "2026-07-07",
       "occurredAt": "2026-07-07T08:42:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-4212af271bdaf7fdd625",
+      "id": "history-987c765e10a69d5da3b4",
       "date": "2026-07-07",
       "occurredAt": "2026-07-07T08:34:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
       "id": "history-dc77359de0bdab01aac3",
@@ -230,104 +190,94 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-1396e449446139a33b4f",
-      "date": "2026-07-07",
-      "occurredAt": "2026-07-07T08:11:02+00:00",
-      "kind": "development",
-      "version": null,
-      "changes": [],
-      "sourceSummary": true,
-      "summary": "Development work updated navigation and page layout."
-    },
-    {
-      "id": "history-067392f9940ab3b77bc8",
+      "id": "history-e5fdd156220234739250",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T12:54:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated cards and wallet records."
+      "summary": "Development source records changes involving cards and wallet records."
     },
     {
-      "id": "history-083489f4ab26aca6e2ea",
+      "id": "history-02e97523352ba4429a82",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T12:54:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated sharing and file transfer."
+      "summary": "Development source records changes involving sharing and file transfer."
     },
     {
-      "id": "history-df6d7df4b30630752fb6",
+      "id": "history-66399168bcea8c309f04",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:35:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dashboard and app views."
+      "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-c366a6775e7228b950dc",
+      "id": "history-f71479e4894483e5d92a",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:35:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated account access."
+      "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-4c109b09c02f65b9b3ba",
+      "id": "history-2824d2f7de4d73503a9c",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:35:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated device records."
+      "summary": "Development source records changes involving device-related data."
     },
     {
-      "id": "history-2a1fcf736d5f45673aa5",
+      "id": "history-cd6ce8c8f3879b35e265",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:35:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated dates and calendar views."
+      "summary": "Development source records changes involving data entry and editing."
     },
     {
-      "id": "history-036e4a6419f9fe50222a",
+      "id": "history-413030ac215e42d2f03a",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:13:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated maps and location handling."
+      "summary": "Development source records changes involving profiles and contacts."
     },
     {
-      "id": "history-5accfc1594f0da5ebc4f",
+      "id": "history-8f7cdd4930876de86303",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:13:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated profiles and contacts."
+      "summary": "Development source records changes involving history and activity tracking."
     },
     {
-      "id": "history-042818f45ba1fa8f7013",
+      "id": "history-804cc73c1b2de2611166",
       "date": "2026-07-06",
       "occurredAt": "2026-07-06T07:13:55+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development work updated history and activity tracking."
+      "summary": "Development source records changes involving app settings."
     },
     {
       "id": "simcardsta-sh-first-record",
@@ -362,7 +312,6 @@
     "accessLabel": "Request current product access",
     "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=SIMCardSta.sh%20access",
     "relatedProductId": null,
-    "features": [],
     "unavailableAccessNote": "The previously recorded product link could not be verified. Request the current access or download location."
   }
 }
