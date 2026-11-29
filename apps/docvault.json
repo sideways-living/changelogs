@@ -1441,6 +1441,62 @@
       "changes": [],
       "sourceSummary": true,
       "summary": "Development source records changes involving data entry."
+    },
+    {
+      "id": "base44-6b0c668a7719b9d3f7bbab8b",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:53:17.590303Z",
+      "kind": "release",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Fit, rotate and zoom image previews, with scrolling to inspect enlarged details."
+        },
+        {
+          "category": "fix",
+          "text": "PDF previews expose the browser’s page navigation and zoom controls."
+        }
+      ]
+    },
+    {
+      "id": "base44-6b0c6386382042d2703ebbe1",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:40:25.375041Z",
+      "kind": "release",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Document previews and details fit small screens without horizontal scrolling."
+        }
+      ]
+    },
+    {
+      "id": "base44-6b0c60974c1a8df6ef276291",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:27:54.856278Z",
+      "kind": "release",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Rotated PDF previews stay within their panel on desktop and mobile."
+        }
+      ]
+    },
+    {
+      "id": "base44-6b0c5eb9b33b843d287f05ac",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:20:04.140372Z",
+      "kind": "release",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Document previews open upright, with manual rotation reset when switching documents."
+        }
+      ]
     }
   ],
   "sourceAudit": {
