@@ -23,6 +23,10 @@
         {
           "category": "ui",
           "text": "Expanded historical timelines from surviving source records, with explicit notes where detail was not retained."
+        },
+        {
+          "category": "new",
+          "text": "Added scheduled publishing of reviewed product histories and public release notes."
         }
       ]
     },

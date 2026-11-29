@@ -57671,6 +57671,10 @@
             {
               "category": "ui",
               "text": "Expanded historical timelines from surviving source records, with explicit notes where detail was not retained."
+            },
+            {
+              "category": "new",
+              "text": "Added scheduled publishing of reviewed product histories and public release notes."
             }
           ]
         },
@@ -75997,5 +76001,5 @@
       }
     }
   ],
-  "feedRevision": "cff79997e892a64944153305210c95ad07f32627fdd7c44361b6e4ce10ed096a"
+  "feedRevision": "bc0b2839991c4bb9c5f6a1924bf101a43d7ee9a13ffecbd6c1f7098afb24f1e5"
 }
