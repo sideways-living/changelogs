@@ -5,10 +5,11 @@
   "coverage": "partial",
   "reconstruction": {
     "status": "available-records-accounted-for",
-    "reviewedSourceRecords": 14470,
+    "reviewedSourceRecords": 14485,
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
+  "feedRevision": "dc4ce212aaa48848dd75ff41922a97db3bde2a4ad21c6ea2236016870b75abfd",
   "apps": [
     {
       "id": "alwayskey",
@@ -11057,6 +11058,47 @@
       "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
       "entries": [
         {
+          "id": "history-be44e15d85b95365c9bd",
+          "date": "2026-11-30",
+          "occurredAt": "2026-11-29T17:48:16+00:00",
+          "kind": "development",
+          "version": null,
+          "changes": [],
+          "sourceSummary": true,
+          "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+          "detailStatus": "not-retained"
+        },
+        {
+          "id": "history-bb3e588cd015c1965c2e",
+          "date": "2026-11-30",
+          "occurredAt": "2026-11-29T17:47:34+00:00",
+          "kind": "development",
+          "version": null,
+          "changes": [],
+          "sourceSummary": true,
+          "summary": "Development source records changes involving communication data."
+        },
+        {
+          "id": "history-88afabd1c0c27f2c9083",
+          "date": "2026-11-30",
+          "occurredAt": "2026-11-29T17:47:27+00:00",
+          "kind": "development",
+          "version": null,
+          "changes": [],
+          "sourceSummary": true,
+          "summary": "Development source records changes involving image handling."
+        },
+        {
+          "id": "history-c41284c61cb9ea1e5233",
+          "date": "2026-11-30",
+          "occurredAt": "2026-11-29T17:40:07+00:00",
+          "kind": "development",
+          "version": null,
+          "changes": [],
+          "sourceSummary": true,
+          "summary": "Development source records changes involving dashboard and app views."
+        },
+        {
           "id": "history-0ca529c94443df1123a7",
           "date": "2026-11-30",
           "occurredAt": "2026-11-29T17:28:33+00:00",
@@ -12551,7 +12593,7 @@
       ],
       "sourceAudit": {
         "status": "available-records-accounted-for",
-        "recordCount": 597,
+        "recordCount": 611,
         "reviewedThrough": "2026-11-30",
         "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
       },
@@ -13856,6 +13898,29 @@
       "commencedAt": null,
       "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
       "entries": [
+        {
+          "id": "5b1c5bc93b9779ce4ee57094278271c05b4904b4",
+          "date": "2026-11-27",
+          "occurredAt": "2026-11-26T14:10:39Z",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Aligned timer displays with the canonical dose record."
+            }
+          ]
+        },
+        {
+          "id": "history-96549e604b0678e2b4ae",
+          "date": "2026-11-27",
+          "occurredAt": "2026-11-26T14:10:39+00:00",
+          "kind": "development",
+          "version": null,
+          "changes": [],
+          "sourceSummary": true,
+          "summary": "Development source records changes involving timing records."
+        },
         {
           "id": "a9a9199569c8ad9434ced3537e4f104b2fedeac6",
           "date": "2026-11-24",
@@ -16413,7 +16478,7 @@
       ],
       "sourceAudit": {
         "status": "available-records-accounted-for",
-        "recordCount": 195,
+        "recordCount": 196,
         "reviewedThrough": "2026-11-30",
         "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
       },
@@ -43982,6 +44047,5 @@
         "relatedProductId": null
       }
     }
-  ],
-  "feedRevision": "60b4182b042535d6f46fcb51fe948d6d846dcfa7525933c38c18b480bbcc1dc0"
+  ]
 }

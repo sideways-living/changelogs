@@ -7,6 +7,29 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
+      "id": "5b1c5bc93b9779ce4ee57094278271c05b4904b4",
+      "date": "2026-11-27",
+      "occurredAt": "2026-11-26T14:10:39Z",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Aligned timer displays with the canonical dose record."
+        }
+      ]
+    },
+    {
+      "id": "history-96549e604b0678e2b4ae",
+      "date": "2026-11-27",
+      "occurredAt": "2026-11-26T14:10:39+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development source records changes involving timing records."
+    },
+    {
       "id": "a9a9199569c8ad9434ced3537e4f104b2fedeac6",
       "date": "2026-11-24",
       "kind": "development",
@@ -2563,7 +2586,7 @@
   ],
   "sourceAudit": {
     "status": "available-records-accounted-for",
-    "recordCount": 195,
+    "recordCount": 196,
     "reviewedThrough": "2026-11-30",
     "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
   },
