@@ -21,7 +21,6 @@ with lock.open('w') as held:
  for source,digest,a in pending:
   p=root/'apps'/(a['id']+'.json');existing=json.loads(p.read_text());entries={e['id']:e for e in existing['entries']}
   entries.update({e['id']:e for e in a['entries']});existing['entries']=list(entries.values())
-  if a.get('product'):existing['product']=a['product']
   validate_app(existing);p.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+'\n')
  subprocess.run([sys.executable,str(root/'publish.py')],check=True)
  subprocess.run(['git','-C',str(root),'add','apps','index.json','health.json'],check=True)
