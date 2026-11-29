@@ -1538,6 +1538,30 @@
           "text": "Document previews open upright, with manual rotation reset when switching documents."
         }
       ]
+    },
+    {
+      "id": "independent-synthetic-recovery-20261130",
+      "date": "2026-11-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Prepared password recovery forms and tested expiring single-use links with isolated synthetic delivery. Live recovery delivery remains unavailable."
+        }
+      ]
+    },
+    {
+      "id": "independent-deleted-recovery-20261130",
+      "date": "2026-11-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Developed clearer deleted-document recovery, with loading and error states, guarded restore actions and navigation back to recovered documents."
+        }
+      ]
     }
   ],
   "sourceAudit": {
