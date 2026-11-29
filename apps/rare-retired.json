@@ -1,0 +1,139 @@
+{
+  "id": "rare-retired",
+  "name": "Rare & Retired",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-05-23",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-9c3faee5c5d100f590e4",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T18:33:35.987000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-605eda145b5f1954d691",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T18:33:35.987000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sales and product management."
+    },
+    {
+      "id": "history-32379d1052a854738bdb",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T18:23:24.266000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "6a109ec7a8ad7d2040121749",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed routing and page layout."
+        }
+      ],
+      "occurredAt": "2026-05-22T18:21:59.862000+00:00"
+    },
+    {
+      "id": "history-6a9d2e58bba889499b9c",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T18:21:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "6a109e87168f62cd9497861a",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the LEGO collector site foundation."
+        }
+      ],
+      "occurredAt": "2026-05-22T18:20:55.782000+00:00"
+    },
+    {
+      "id": "6a109e82a8ad7d2040121735",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the LEGO collector site foundation."
+        }
+      ],
+      "occurredAt": "2026-05-22T18:20:50.850000+00:00"
+    },
+    {
+      "id": "6a109d4e168f62cd949785bd-first-record",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-05-22T18:20:50.850000+00:00"
+    },
+    {
+      "id": "rare-retired-first-record",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-05-22T18:15:46+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 11,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/rare-retired",
+    "summary": "A LEGO collector site project for organizing and exploring rare or retired sets.",
+    "gettingStarted": [
+      "Open the collector site or request preview access.",
+      "Browse the available set information.",
+      "Use the supported collection views to organize records."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Rare%20&%20Retired%20access",
+    "relatedProductId": null,
+    "features": [
+      "Created the LEGO collector site foundation."
+    ]
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "id": "top-up-native",
+  "name": "Top-up native",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-05-06",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "a8c0d9f42a9dc56f1152ec621a2226904895cb94",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Restricted duplicate detection to matching voucher codes."
+        }
+      ],
+      "occurredAt": "2026-05-07T06:01:38+00:00"
+    },
+    {
+      "id": "1c91e5b10d3a424a5cd67a966882b131046a0e85",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed a hang when saving vouchers."
+        }
+      ],
+      "occurredAt": "2026-05-07T03:43:20+00:00"
+    },
+    {
+      "id": "d574b7d43412bfdbd10261a27074a4c380479b60",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Enlarged voucher code numbers on cards."
+        }
+      ],
+      "occurredAt": "2026-05-07T03:28:03+00:00"
+    },
+    {
+      "id": "d53e540248e98c630cbb640806e3900fc6e91341",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Recognised POS Date labels as purchase dates."
+        }
+      ],
+      "occurredAt": "2026-05-07T03:25:11+00:00"
+    },
+    {
+      "id": "2920137bc939f48c9794a86f6a6b413f686758dc",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Improved PIN detection for additional label wording and short codes."
+        }
+      ],
+      "occurredAt": "2026-05-07T03:16:51+00:00"
+    },
+    {
+      "id": "e7a6050b5528a973cb0745662624e2d0477e5c6f",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Improved voucher code, date, and retailer recognition."
+        }
+      ],
+      "occurredAt": "2026-05-07T00:26:06+00:00"
+    },
+    {
+      "id": "history-c856d1b30a7991b15bcb",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-07T00:01:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of device synchronization."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-02add2f16811bc975861",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-07T00:01:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of device records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b0c3cd7691eabe8d04b8",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-07T00:00:17+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-38c59f1c12452cef3800",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-07T00:00:17+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device records."
+    },
+    {
+      "id": "history-4065f388f954f0c2a8d4",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-06T23:58:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated account access."
+    },
+    {
+      "id": "history-b59dda8cae2587d81d23",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-06T20:16:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dashboard and app views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-5ff1e909a675de86f0b6",
+      "date": "2026-05-07",
+      "occurredAt": "2026-05-06T20:16:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for app settings."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "8285562ae1a0ac04507a80ce1c80e2a242df8e21",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added spending insights and charts."
+        }
+      ],
+      "occurredAt": "2026-05-06T20:08:03+00:00"
+    },
+    {
+      "id": "b1d5dfee9b336d864214f91c81af93b8984d115c",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added spend tracking and a network breakdown dashboard."
+        }
+      ],
+      "occurredAt": "2026-05-06T20:00:49+00:00"
+    },
+    {
+      "id": "865df48032d27437c3848f2bee7256de9e8d996f",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added side-by-side duplicate voucher comparison and merging."
+        }
+      ],
+      "occurredAt": "2026-05-06T19:46:47+00:00"
+    },
+    {
+      "id": "cf56dbf6db010078fbce35eebdb7b8a65a68d1de",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Encrypted sensitive fields when saving across app views and Watch."
+        }
+      ],
+      "occurredAt": "2026-05-06T19:40:57+00:00"
+    },
+    {
+      "id": "09e43bf6bdac1b51581582ff962afc5f2aa8c8dc",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added CSV, JSON, and PDF voucher export."
+        }
+      ],
+      "occurredAt": "2026-05-06T19:28:07+00:00"
+    },
+    {
+      "id": "66bd37504af3237f26c0592f758af665cacddc38",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added raw OCR text and confidence scores to voucher records."
+        }
+      ],
+      "occurredAt": "2026-05-06T19:17:18+00:00"
+    },
+    {
+      "id": "e552adc91d6bb5d7af6a32e90355c07f2f9fdabe",
+      "date": "2026-05-07",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added expiry warnings and notifications."
+        }
+      ],
+      "occurredAt": "2026-05-06T18:58:50+00:00"
+    },
+    {
+      "id": "history-7315ef4db9d1b98457fe",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T10:05:48+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for device synchronization."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d763370f178751ecb07c",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T10:05:48+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for widgets and companion views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-086af4045fa27dd232e6",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T09:50:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-28707daef13b09e9f59f",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:26:33+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated voucher management."
+    },
+    {
+      "id": "history-f0f3ceb061c4c70df0d2",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:21:11+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for data entry and editing."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-fc3c2532db129c93ef88",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:12:39+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-947da0c77ce318190722",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:12:39+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated message handling."
+    },
+    {
+      "id": "history-e173f8484cee232f8d63",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:12:39+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "history-b92ec0c55fd5943baa24",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T04:06:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for message handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-422e864ad686081fa9d6",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:47:12+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for orders and delivery tracking."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-6622f0f6afea3845b97c",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:39:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-836e87699d363a138889",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:33:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated connections and collection status."
+    },
+    {
+      "id": "history-dc922954b9a953180265",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:33:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated text recognition and extraction."
+    },
+    {
+      "id": "history-ca04a70dc848af75204f",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:33:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-7419ec07fb2d4c57415b",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:24:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of visual presentation."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-70a9bbea3333d5ee7a75",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:24:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of profiles and contacts."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-92ea01b93905a48e5a1a",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:24:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of optional Pro features."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-868b9668a17032f5aaac",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:01:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of backup and restoration."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-29c4b95210e135930409",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:01:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of merchant and location records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-86f2317c724e269f6708",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:01:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of widgets and companion views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-bd55ffe4e32dfb05d274",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:01:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of status feedback and recovery."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ec117cc7e8aa0079cd4c",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:00:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-0dbd0cd1ab8316449232",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-06T01:00:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-937c02b1a01c9a28d539",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:39:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of text recognition and extraction."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ae6bbe20246393e42b98",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:39:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of search and filtering."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-0e3c457cc8a6df87c133",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:38:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of voucher management."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-573c8f4650c23c97b371",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:31:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-da8485ee3d9589c1494b",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:30:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of app settings."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ed8ce59ea12dbcbae50d",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:25:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-f4ee6adf041ad5741fd8",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T23:25:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of data entry and editing."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "97b5c73e711fd0e0a05d46845bf710be9a0e4a36",
+      "date": "2026-05-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available local source record."
+        }
+      ],
+      "occurredAt": "2026-05-05T23:23:18+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 37,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/top-up-native",
+    "summary": "A mobile top-up voucher organizer for reviewing receipt scans, recording voucher details and tracking spending or expiry. ",
+    "gettingStarted": [
+      "Add a voucher or scan a supported receipt.",
+      "Review the recognized voucher code, PIN, value and expiry before saving.",
+      "Find saved vouchers and review available spending, expiry and export views."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Top-up%20native%20access",
+    "relatedProductId": "top-up-mobile",
+    "features": [
+      "Added CSV, JSON, and PDF voucher export.",
+      "Added expiry warnings and notifications.",
+      "Added raw OCR text and confidence scores to voucher records.",
+      "Added side-by-side duplicate voucher comparison and merging.",
+      "Added spend tracking and a network breakdown dashboard."
+    ]
+  }
+}

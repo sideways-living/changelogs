@@ -1,0 +1,786 @@
+{
+  "id": "voicemail-archive",
+  "name": "Voicemail Archive",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-09-28",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "9936a3979f778aaef2db0e2692df49fcf45d4caa",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added printable reports for selected voicemail and folders."
+        }
+      ],
+      "occurredAt": "2026-10-28T08:16:23+00:00"
+    },
+    {
+      "id": "d57d4309871c2b2965bef1f9c30aea20cb0c630c",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Automatically processed explicitly linked voicemail screenshot shares."
+        }
+      ],
+      "occurredAt": "2026-10-28T02:21:56+00:00"
+    },
+    {
+      "id": "9977ffe1a39eb50fe9a3ceb0f72ecba26c7aa8f7",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Linked the next shared screenshot to the selected voicemail audio."
+        }
+      ],
+      "occurredAt": "2026-10-28T02:01:48+00:00"
+    },
+    {
+      "id": "cddb970dd0a2f009934195231845c798c9bcfea3",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Labelled moderate wording and duration agreement as possible matches."
+        }
+      ],
+      "occurredAt": "2026-10-28T01:13:44+00:00"
+    },
+    {
+      "id": "5da17c6ef4e86ed2427e354690c1dc70c06982f3",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Ranked manual audio choices and explained suggested matches."
+        }
+      ],
+      "occurredAt": "2026-10-28T00:29:10+00:00"
+    },
+    {
+      "id": "031cd836efbd7de72d1cdf40abb5a391b3026278",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Displayed time, duration, and transcript in manual association choices."
+        }
+      ],
+      "occurredAt": "2026-10-28T00:28:03+00:00"
+    },
+    {
+      "id": "792aba79e596d544c4bd96fed8ee42bf45ed285c",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added first-use Photos setup and labelled Inbox settings."
+        }
+      ],
+      "occurredAt": "2026-10-27T20:35:40+00:00"
+    },
+    {
+      "id": "e621ffc1e0384fcd1c248aeeb06dd77aa44e7f29",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added discovery of recent voicemail screenshots in Photos for confirmed matching."
+        }
+      ],
+      "occurredAt": "2026-10-27T20:27:37+00:00"
+    },
+    {
+      "id": "904df99e22318b14fcde4cb7c0869ff2b47f4f2a",
+      "date": "2026-10-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Matched voicemail screenshots using wording and duration rather than file timestamps."
+        }
+      ],
+      "occurredAt": "2026-10-27T20:11:14+00:00"
+    },
+    {
+      "id": "e32ac74402fd59d001d98eae5538acdce3a5c0ae",
+      "date": "2026-10-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Clarified Inbox deletion with confirmation and visible bulk selection."
+        }
+      ],
+      "occurredAt": "2026-10-24T23:28:05+00:00"
+    },
+    {
+      "id": "history-1be6ebd8cc5b42fad63b",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T23:11:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-4a77dbb3890876b5e12c",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T23:11:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-1158bbd7203cc6771b10",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T23:11:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated account access."
+    },
+    {
+      "id": "history-7f117dacb68b098b2e39",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T23:11:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-ab05c2a45caed9e027fb",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T23:11:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "e9b12194035edf5c0e2016c887db0bc12a14c9fd",
+      "date": "2026-10-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed optional iCloud library sync with conflict recovery and integrity checks."
+        }
+      ],
+      "occurredAt": "2026-10-24T22:59:01+00:00"
+    },
+    {
+      "id": "history-9de9f8ecbe9b0340a4ae",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T22:38:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-b4aefe356af50708bd17",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T22:20:19+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated installation and automatic updates."
+    },
+    {
+      "id": "history-7f3abd4be73a9d3023ed",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T22:20:19+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sales and product management."
+    },
+    {
+      "id": "history-7ebb7d910e8576617871",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T22:20:19+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated message handling."
+    },
+    {
+      "id": "a728d130564563a9e1388aab2300bb0978604b8e",
+      "date": "2026-10-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added 30-day trash retention and confirmed permanent deletion."
+        }
+      ],
+      "occurredAt": "2026-10-24T22:19:19+00:00"
+    },
+    {
+      "id": "4eba2a245d953384ab4298326299bb7461bb3f71",
+      "date": "2026-10-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added record folders and metadata-first screenshot matching."
+        }
+      ],
+      "occurredAt": "2026-10-24T22:16:59+00:00"
+    },
+    {
+      "id": "voicemail-archive-release-1.0.0-2026-10-25",
+      "date": "2026-10-25",
+      "kind": "release",
+      "version": "1.0.0",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added voicemail review, screenshot OCR, transcription correction, and chronological export."
+        },
+        {
+          "category": "new",
+          "text": "Added matching screenshot and audio metadata with manual review of ambiguous candidates."
+        },
+        {
+          "category": "new",
+          "text": "Added per-record PDF export and signed automatic updates."
+        }
+      ],
+      "occurredAt": "2026-10-24T22:04:03+00:00",
+      "releaseUrl": "https://github.com/sideways-living/releases/releases/tag/voicemail-archive-v1.0.0-6"
+    },
+    {
+      "id": "history-152d67f7120938aff281",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:49:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of dashboard and app views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-6746dbe2a3143b668867",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:49:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-737aca57e6cd3e2c1b39",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:17:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-1f214572f847325b9665",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:17:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-bcef38bcc06a75321d29",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:17:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-37256ec256a6fec6f9a0",
+      "date": "2026-10-25",
+      "occurredAt": "2026-10-24T21:14:05+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for installation and automatic updates."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-34a00bfea176ee785d7a",
+      "date": "2026-10-24",
+      "occurredAt": "2026-10-24T10:45:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated installation and automatic updates."
+    },
+    {
+      "id": "history-97fd443626633ce58194",
+      "date": "2026-10-24",
+      "occurredAt": "2026-10-24T10:45:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sales and product management."
+    },
+    {
+      "id": "history-cd83766771dbd3870e61",
+      "date": "2026-10-24",
+      "occurredAt": "2026-10-24T10:44:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for installation and automatic updates."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b3d3a833bb5a51e12467",
+      "date": "2026-10-24",
+      "occurredAt": "2026-10-24T10:44:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-3ec90b14510763d4c8b0",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:16:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-1b45e04a92d809f745a4",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:16:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-080c6562716c082663bc",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:16:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-f551ee0a593c54b0fef7",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:09:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated message handling."
+    },
+    {
+      "id": "history-d1a9e85c3509d561b373",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:00:01+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-d682ff74a43972de2930",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T07:00:01+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated projects, tasks and progress."
+    },
+    {
+      "id": "history-ec410afd3cee44969d4a",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T06:53:11+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for reports, printing and exports."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-e5a7f01557e7745899b6",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-22T06:28:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-56b2cc0e557c421d6b92",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:10:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-f1c99c530de9f9be70bc",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:10:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for message handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-da373504e5797c8ced52",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:10:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for responsiveness and resource use."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-68971e5a7f2ad3a1b20b",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:07:57+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated text recognition and extraction."
+    },
+    {
+      "id": "history-303b11cb43731b7ce4fa",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:07:57+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-c10ab6197ca0c6ad9953",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:01:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-e3aea9e5d5dcbd5d6794",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T13:57:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-59f682ebdf658aca3dca",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T13:54:50+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b4cf4d723ae6e918ff99",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T13:54:50+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of text recognition and extraction."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-6d5fb0b5f7c3b0436d17",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T13:54:50+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-6b1148c3a306349c1ebc",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T07:18:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-31fcc365b2b3270ca9d4",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T07:11:36+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-997fee96ad92c325ae61",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T07:11:36+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated responsiveness and resource use."
+    },
+    {
+      "id": "history-c77b98add3a2d53502ae",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T07:00:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-3a179edd157702fca4c8",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T07:00:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of dashboard and app views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-a2beb2f4436251badc8e",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:50:28+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated import and processing workflows."
+    },
+    {
+      "id": "history-00eeea598a2f6208b19b",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:50:28+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated connections and collection status."
+    },
+    {
+      "id": "history-ff4f097ed028c430cb25",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:50:28+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-d35300f66d1e5c3d38d3",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:37:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-ea1e13bd5cae0479f843",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T04:25:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for signature capture."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-4c2c991dbc2118567c3e",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T04:25:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for reports, printing and exports."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-557a881ab5e6b8230ff0",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T04:25:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for message handling."
+        }
+      ],
+      "sourceSummary": true
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 51,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/voicemail-archive",
+    "summary": "A voicemail archive for preserving audio, reviewing transcripts, matching screenshots and exporting chronological reports.",
+    "gettingStarted": [
+      "Import the original audio and any related screenshot.",
+      "Review the transcript and confirm suggested audio–screenshot associations.",
+      "Organize records into folders and export the selected report or evidence package."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": "https://github.com/sideways-living/releases/releases",
+    "accessLabel": "View downloads and release availability",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Voicemail%20Archive%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added 30-day trash retention and confirmed permanent deletion.",
+      "Added discovery of recent voicemail screenshots in Photos for confirmed matching.",
+      "Added matching screenshot and audio metadata with manual review of ambiguous candidates.",
+      "Added per-record PDF export and signed automatic updates.",
+      "Added printable reports for selected voicemail and folders."
+    ]
+  }
+}

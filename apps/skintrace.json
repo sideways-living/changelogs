@@ -1,0 +1,617 @@
+{
+  "id": "skintrace",
+  "name": "SkinTrace",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-09-25",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "89cdf07b50ae14c1cb2e5260e9b790a55193efae",
+      "date": "2026-09-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Connected dose records with observations and chronological clinician reports."
+        }
+      ],
+      "occurredAt": "2026-09-28T07:37:07+00:00"
+    },
+    {
+      "id": "febe7d885b033fa204dccda35be9795081786824",
+      "date": "2026-09-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Improved repeat photography and original-photo comparisons."
+        }
+      ],
+      "occurredAt": "2026-09-28T07:24:53+00:00"
+    },
+    {
+      "id": "ceb216fafd9ca9a73faf15240482f47650818e88",
+      "date": "2026-09-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Made daily recording faster and safe to retry."
+        }
+      ],
+      "occurredAt": "2026-09-28T06:58:51+00:00"
+    },
+    {
+      "id": "history-726c4ea80136eae37c10",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:40:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of signature capture."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-fc838309f2fcc7deec69",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:40:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of account access."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d9342bba61e2e3a391dc",
+      "date": "2026-09-28",
+      "occurredAt": "2026-09-28T06:40:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of profiles and contacts."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b1db080a05952e7560d0",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-26T00:17:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for merchant and location records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-1da463f44514c88f5e8d",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T22:33:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-5bd842ab0f264986ba3c",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:32:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-fa54fe06493acb557ee5",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:32:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-59ea0d9007f8708b8eca",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:26:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-85546953b3d4cba4ad84",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:21:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-ae52cacb85d7244a8a93",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:15:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ae4e2c7bfe6536242204",
+      "date": "2026-09-26",
+      "occurredAt": "2026-09-25T21:15:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for cards and wallet records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-48cf5b74873136377149",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:40:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated merchant and location records."
+    },
+    {
+      "id": "history-44fd671c39708a0d2db9",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:40:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-de93273346b2c659f6d9",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:24:48+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-4f1fdc86be955bb42b13",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:15:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-dedf1850eea4c16feb78",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:06:31+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-3aacade9ebea96c64585",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T10:01:30+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of status feedback and recovery."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-cd71e04df8545e5ea636",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:56:24+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sales and product management."
+    },
+    {
+      "id": "history-ed5adea2ef80eeeaea9e",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:42:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated text recognition and extraction."
+    },
+    {
+      "id": "history-ff66a7baad8ce389e984",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:02:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-43ceaf434466777f67d9",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:59:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-1935c5a8831927e502ca",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:59:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of data entry and editing."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-62e9864d9063af0faa06",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:52:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of backup and restoration."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-e80b2fb789d1bad601c8",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:52:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of merchant and location records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ef8f370bdcab4d21df37",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:35:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of signature capture."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-4affdf173a2827587af0",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:35:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b8a65292882375515373",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:17:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-63509b1067ab7d91ffe6",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:17:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d4dae5b051bb213bb704",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:17:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for navigation and page layout."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-0812a47b45e7d0e79e1e",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:17:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for projects, tasks and progress."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-a709170a6603ebbe8b14",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T08:11:08+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated accessibility and readability."
+    },
+    {
+      "id": "history-9eeb03a6d65f27999034",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:50:57+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Improved efficiency in review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-0c2ce6590b4d755ec9d9",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:50:57+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Improved efficiency in images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-c8fe8413c073720a6382",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:50:57+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Improved efficiency in responsiveness and resource use."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-8039094425edd6b39e32",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:33:21+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for notifications and reminders."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-55ec5a3e4f309ea05f9b",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:24:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-a263c8a9e4246398d609",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:24:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "history-133feff8078796b7ebfc",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T05:05:21+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for maps and location handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "3f06585e334a4b619da69e384eeb8e13ef1f3e56",
+      "date": "2026-09-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a private practitioner view and episode lifecycle tracking."
+        }
+      ],
+      "occurredAt": "2026-09-25T04:55:29+00:00"
+    },
+    {
+      "id": "ba246a3b70627cf21d20127ee179d9c17e74bf68",
+      "date": "2026-09-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added preview-first reports for progress photos."
+        }
+      ],
+      "occurredAt": "2026-09-25T04:28:05+00:00"
+    },
+    {
+      "id": "history-9f0cd43710615e208b00",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T03:42:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for orders and delivery tracking."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-f8562673fcf9d0c939cc",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T03:42:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for reports, printing and exports."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "skintrace-first-record",
+      "date": "2026-09-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-09-25T03:41:03+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 48,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/skintrace",
+    "summary": "A private skin-progress diary for repeat photographs, observations, recorded treatments and reviewable reports.",
+    "gettingStarted": [
+      "Create an episode or select the area you are tracking.",
+      "Take consistent progress photos and record observations.",
+      "Compare the original photographs over time and review a report before sharing it."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=SkinTrace%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a private practitioner view and episode lifecycle tracking.",
+      "Added preview-first reports for progress photos.",
+      "Connected dose records with observations and chronological clinician reports."
+    ]
+  }
+}

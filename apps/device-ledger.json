@@ -1,0 +1,256 @@
+{
+  "id": "device-ledger",
+  "name": "Device Ledger",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-11-19",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-9475f2f9c34a2ae1a579",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:20:56+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of reports, printing and exports."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d83cee18383a5165e1c8",
+      "date": "2026-11-30",
+      "occurredAt": "2026-11-29T17:20:56+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of history and activity tracking."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b6dbfd7515c400c35c0d",
+      "date": "2026-11-29",
+      "occurredAt": "2026-11-28T17:47:24+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of orders and delivery tracking."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-3fbd7ec0c6a64968e9d0",
+      "date": "2026-11-29",
+      "occurredAt": "2026-11-28T16:32:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of reports, printing and exports."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-47d6f1e26c8b101f5c38",
+      "date": "2026-11-28",
+      "occurredAt": "2026-11-28T12:28:21+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of maps and location handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d9c706b20c7acb2ab5e9",
+      "date": "2026-11-28",
+      "occurredAt": "2026-11-28T11:55:30+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for maps and location handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-c1a53f0e5cb294772c6b",
+      "date": "2026-11-28",
+      "occurredAt": "2026-11-28T11:55:30+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for permission controls."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-9d8d258fbe4b30c9cf22",
+      "date": "2026-11-28",
+      "occurredAt": "2026-11-28T11:55:30+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for private storage and vault access."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-89ab7cf855b6153fbb86",
+      "date": "2026-11-27",
+      "occurredAt": "2026-11-26T23:52:03+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for review and cleanup workflows."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-c746beccb83352fff89f",
+      "date": "2026-11-27",
+      "occurredAt": "2026-11-26T23:52:03+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for device synchronization."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-54515c339372feab7c72",
+      "date": "2026-11-27",
+      "occurredAt": "2026-11-26T23:37:28+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for device records."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "5760d3b774351a8e13a54bfd9d4d96104168faee",
+      "date": "2026-11-19",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Added iPhone CloudKit sync and fixed a startup notification deadlock."
+        }
+      ],
+      "occurredAt": "2026-11-19T08:16:49+00:00"
+    },
+    {
+      "id": "4c3dc95d74583ddc2ce00d61ea65cba307f85f8a",
+      "date": "2026-11-19",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed Mac search and improved device columns and OCR review."
+        }
+      ],
+      "occurredAt": "2026-11-19T07:13:22+00:00"
+    },
+    {
+      "id": "history-2620ec83adc718f5b864",
+      "date": "2026-11-19",
+      "occurredAt": "2026-11-19T05:56:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-d45698350229d48b5d54",
+      "date": "2026-11-19",
+      "occurredAt": "2026-11-19T05:56:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated account access."
+    },
+    {
+      "id": "history-a85cb92c961bacffc86c",
+      "date": "2026-11-19",
+      "occurredAt": "2026-11-19T05:21:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "ad7970fd6083e557ae19409fab72a3fa47bcfc33",
+      "date": "2026-11-19",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the device ledger with private storage and OCR review."
+        }
+      ],
+      "occurredAt": "2026-11-19T05:21:06+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 18,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/device-ledger",
+    "summary": "A device inventory and recordkeeping app with private storage, document OCR review and Apple-device synchronization work.",
+    "gettingStarted": [
+      "Add a device and its identifying product details.",
+      "Attach documents or photographs and review recognized information.",
+      "Search your ledger and configure supported private sync and backup options."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Device%20Ledger%20access",
+    "relatedProductId": null,
+    "features": [
+      "Created the device ledger with private storage and OCR review."
+    ]
+  }
+}

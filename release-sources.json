@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "sideways-living/bkstmt-updates",
+    "appId": "bkstmt",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/ivo-evidence-updates",
+    "appId": "ivo-evidence",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/RCRT.one-releases",
+    "appId": "rcrt-one",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/projectpulse-releases",
+    "appId": "projectpulse",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/parcelnest-releases",
+    "appId": "parcelnest",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/templateparty-releases",
+    "appId": "templateparty",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/pobox-watch-releases",
+    "appId": "pobox",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/voicemailarchive-releases",
+    "appId": "voicemail-archive",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/simcardstash-releases",
+    "appId": "simcardstash-independent",
+    "tagPattern": ".*"
+  },
+  {
+    "repository": "sideways-living/releases",
+    "appId": "bkstmt",
+    "tagPattern": "^BKSTMT-"
+  },
+  {
+    "repository": "sideways-living/releases",
+    "appId": "voicemail-archive",
+    "tagPattern": "^voicemail-archive-v"
+  },
+  {
+    "repository": "sideways-living/releases",
+    "appId": "crabvault-app",
+    "tagPattern": "^[Cc]rab[Vv]ault"
+  }
+]

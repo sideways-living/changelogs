@@ -1,0 +1,38 @@
+{
+  "id": "inboxzero",
+  "name": "InboxZero",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-03-01",
+  "commencedAt": "2026-03-01",
+  "coverageNote": "The dated commencement brief survives. Detailed Base44 conversations before 2026-03-09 were archived by the platform; those missing details are not invented.",
+  "entries": [
+    {
+      "id": "inboxzero-commencement-brief",
+      "date": "2026-03-01",
+      "occurredAt": "2026-02-28T19:42:33Z",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "summary": "The project brief established a mailbox cleanup app covering Gmail, Outlook and secure mailbox connections."
+    }
+  ],
+  "sourceAudit": {
+    "status": "archived-source-gap",
+    "reviewedThrough": "2026-11-30"
+  },
+  "product": {
+    "informationPath": "/Products/inboxzero",
+    "summary": "A mailbox cleanup project covering account connections, message review and mailing-list unsubscribe workflows. Some early development conversations are archived.",
+    "gettingStarted": [
+      "Connect a supported mailbox in an authorized preview.",
+      "Review messages, duplicates or mailing lists identified by the app.",
+      "Inspect the proposed action and confirm before changing mailbox contents."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=InboxZero%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

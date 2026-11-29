@@ -1,0 +1,87 @@
+{
+  "id": "attachment-extractor",
+  "name": "Attachment Extractor",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-09-18",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "0dc00ae00382f7d157a8db61a17c018869267f88",
+      "date": "2026-09-20",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added filename previews, corrections, and verified attachment extraction."
+        }
+      ],
+      "occurredAt": "2026-09-20T00:23:40+00:00"
+    },
+    {
+      "id": "e5bcb3ad55ba3740944ae2032a1580a2b0670db2",
+      "date": "2026-09-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a bounded email attachment pilot with Keychain-backed accounts."
+        }
+      ],
+      "occurredAt": "2026-09-18T13:04:05+00:00"
+    },
+    {
+      "id": "attachment-extractor-first-record",
+      "date": "2026-09-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-09-18T09:24:39+00:00"
+    },
+    {
+      "id": "5ba5494067c35d390b4d06033b89f9e5e3033de0",
+      "date": "2026-09-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created preview extraction workflows for web and native Apple clients."
+        }
+      ],
+      "occurredAt": "2026-09-18T09:24:39+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 4,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/attachment-extractor",
+    "summary": "An attachment-processing project for reviewing email attachments and creating useful filenames from document content.",
+    "gettingStarted": [
+      "Connect or open the authorized mailbox source used by your build.",
+      "Review the selected attachments and extracted document details.",
+      "Check filename previews, correct uncertain fields and export the selected files."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Attachment%20Extractor%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a bounded email attachment pilot with Keychain-backed accounts.",
+      "Added filename previews, corrections, and verified attachment extraction.",
+      "Created preview extraction workflows for web and native Apple clients."
+    ]
+  }
+}

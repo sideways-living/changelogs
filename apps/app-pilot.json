@@ -1,0 +1,144 @@
+{
+  "id": "app-pilot",
+  "name": "App Pilot",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-08-05",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-8078e7dbc18c3188f374",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:57:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-9dcc68314a98b9e9dccf",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:57:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-86fa312a8d7ec07f64a8",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:57:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-ef5f38710fa85682d512",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:57:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated optional Pro features."
+    },
+    {
+      "id": "history-1016d5e57265199f5b0c",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:04:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated orders and delivery tracking."
+    },
+    {
+      "id": "history-c090d053f27f90a777ba",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:04:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated accessibility and readability."
+    },
+    {
+      "id": "history-ae031316a496c9f73866",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T20:04:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "history-f002a9462b25b19f699e",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T19:33:10+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated lending and returns."
+    },
+    {
+      "id": "history-5d8c19f53cb83d9847d3",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T19:33:10+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "history-69fcb915c4bb9a5b8240",
+      "date": "2026-08-05",
+      "occurredAt": "2026-08-04T19:20:59+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "app-pilot-first-record",
+      "date": "2026-08-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-08-04T19:16:26+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 6,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/app-pilot",
+    "summary": "A development operations project for organizing app audits, project backlogs and follow-up work.",
+    "gettingStarted": [
+      "Select a registered app or project.",
+      "Review its audit and backlog.",
+      "Use the generated work items to plan the next development block."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=App%20Pilot%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

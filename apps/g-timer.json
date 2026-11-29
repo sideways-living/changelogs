@@ -1,0 +1,830 @@
+{
+  "id": "g-timer",
+  "name": "G Timer web",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-02-16",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-cdf6476154ab681e7df0",
+      "date": "2026-09-07",
+      "occurredAt": "2026-09-07T13:53:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated maps and location handling."
+    },
+    {
+      "id": "history-fe8295d9473d93391386",
+      "date": "2026-09-07",
+      "occurredAt": "2026-09-07T13:53:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-32bdbdf82b720b4e3a1c",
+      "date": "2026-04-03",
+      "occurredAt": "2026-04-03T08:45:45+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-07cc79b43d4d50834639",
+      "date": "2026-04-03",
+      "occurredAt": "2026-04-03T08:35:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-0e7c5668b34a00dc1edc",
+      "date": "2026-04-03",
+      "occurredAt": "2026-04-03T08:35:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-a264f45bae36bac82a57",
+      "date": "2026-04-03",
+      "occurredAt": "2026-04-03T08:14:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated maps and location handling."
+    },
+    {
+      "id": "history-a0a88b24869602c71bbe",
+      "date": "2026-04-03",
+      "occurredAt": "2026-04-03T08:12:23+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-f936874051eba04d8b03",
+      "date": "2026-03-14",
+      "occurredAt": "2026-03-13T17:39:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-afbc06ef207c06b36614",
+      "date": "2026-03-14",
+      "occurredAt": "2026-03-13T17:39:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-1ac37a0afcfa1f5f23e5",
+      "date": "2026-03-14",
+      "occurredAt": "2026-03-13T17:39:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-5c13e74eea49688fdb8e",
+      "date": "2026-03-14",
+      "occurredAt": "2026-03-13T17:39:52+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "history-7c29ca7896583f28dfea",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T19:02:05+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-ac92e1bdeb5c2708d931",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T19:02:05+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-29bc6e1c6bcb4612e53c",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T19:01:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-dbddc59bebf29ba4a7e0",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T16:11:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-4ff93bb9efc400f67289",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:46:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-e2c8532325cf887d187e",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:46:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-f58bed880de81eeaf00c",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:27:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-5dd091dd5b261f713fd1",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:12:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-c590cfe2fa2535234fea",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:12:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-b9940779a46c17ed3707",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:10:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated widgets and companion views."
+    },
+    {
+      "id": "history-29721fdbecf575f750ae",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:06:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-4a23da74d81aaa8f7232",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T15:06:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-65a53e2349287573e466",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-22T01:00:26+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-eddd6ef7a7d2d1aaf136",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-22T00:42:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-1185cec5e56397e72952",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-22T00:42:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-a9a2205c84ae14b9b407",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-21T23:54:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-516187bbf2567164eb01",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-21T23:54:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-e0f5a8903a8321122fa5",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-21T23:53:43+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-3821029f9eee66e849ea",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-21T23:13:11+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-062c6a03164f8bc9007c",
+      "date": "2026-02-22",
+      "occurredAt": "2026-02-21T23:13:11+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-826c03724e7f40b0dae8",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T11:04:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-937182f188d1439517f9",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T11:04:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-3fa2ec8d32252a9b6cf9",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T11:04:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-4f378ae292b0be1adb0f",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T11:04:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-d6ff49d7de00d7dc51d6",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T10:04:06+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-49a15f1282986998f25f",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T10:02:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-f4e79713a07d8abe1859",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T02:28:47+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-0f4ef5e1979f3301f3d6",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T01:04:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-db9711b8664330a8a252",
+      "date": "2026-02-20",
+      "occurredAt": "2026-02-20T00:57:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-57c4599095ec37d596fb",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T05:22:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-bf64a0cb1b08ed88a76c",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T05:22:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-f54b30bdaf436309968f",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T04:41:45+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-ce45cfdbd1e1cf8d2baa",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T03:30:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-bee91518a82af854d37e",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T03:27:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-9ae8ef6f63be98ba3c01",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T03:26:50+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-522034adf8e3cf6e714e",
+      "date": "2026-02-19",
+      "occurredAt": "2026-02-19T03:26:50+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-5737647bb689099a5377",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T12:31:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-e61a69583a95ccfbfdf7",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T11:11:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-46cdf0bbf1c665864388",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:13:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-7d6a7166492eeafa1ec5",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:13:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-c81ea190f5d68ab79c82",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:13:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-634e38eb76bada60eac8",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:13:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-1bffb223e7bd66ddadb8",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:13:18+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-95064f9b2c36673cfcbf",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-18T00:08:05+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-28ab86cda9314b89fec1",
+      "date": "2026-02-18",
+      "occurredAt": "2026-02-17T14:24:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-358bbcab2e1aa7e2efe9",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T11:41:17+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-d4de67cd076754a20b9d",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T09:56:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-ae54eacbe2de44ef6548",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T09:56:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-0b6cd9a609d2a24a2ce7",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T09:56:20+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated device synchronization."
+    },
+    {
+      "id": "history-aafa861eb50acd97fe60",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T09:56:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-ba10e3bff15f003f5073",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T09:55:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-855bec8f318385ec1aaf",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T07:56:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-cad07a01468ff4d2fbc5",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T07:41:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-c74836f9148cdf062e53",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-17T07:41:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-c4056f95d40448e9db19",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-16T16:35:51+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated widgets and companion views."
+    },
+    {
+      "id": "history-5b1adb28672bacf8837f",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-16T16:00:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-95b4ffa70790413dff62",
+      "date": "2026-02-17",
+      "occurredAt": "2026-02-16T16:00:44+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-4a46b8d8f261cd3126fc",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:59:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-55c8857f8e59d03c36bc",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:59:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "history-891585b8170ce888f427",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:59:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-d1026f48d151407ef85c",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:59:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "history-77735735d836c821baeb",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:59:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "g-timer-first-record",
+      "date": "2026-02-16",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-02-16T12:57:54+00:00"
+    },
+    {
+      "id": "history-45aa5b2bf9193cbb6814",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:57:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-95c3b8a402f799b14074",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:57:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated templates and print layout."
+    },
+    {
+      "id": "history-bf7ee7ad9ea840297446",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:57:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-8dfd6c56438207150e89",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:57:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-04295ece2a0e25ea6062",
+      "date": "2026-02-16",
+      "occurredAt": "2026-02-16T12:57:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated lending and returns."
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 290,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/g-timer",
+    "summary": "The original web edition of G Timer, for recording dose history and reviewing timing information.",
+    "gettingStarted": [
+      "Sign in to your existing account.",
+      "Record and review entries in the timer and history views.",
+      "Review notification and account settings before relying on reminders."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=G%20Timer%20web%20access",
+    "relatedProductId": "gtimer",
+    "features": []
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "id": "cardsnap",
+  "name": "CardSnap",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-02-23",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-a04b598e3c389bbe4ebb",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T15:25:03.245000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-89d6781c603b4faaa727",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T15:25:03.245000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-cdea142c4084e6994c8c",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T15:25:03.245000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-adb4deeced8b00b0acfa",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T15:21:44.059000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-3ab5ebf15325577ddb7b",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T15:21:44.059000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "699c6cc515242cf863f1dbfc",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Improved the history page."
+        }
+      ],
+      "occurredAt": "2026-02-23T15:05:41.814000+00:00"
+    },
+    {
+      "id": "699c6bdc5c6993679d9f0d9b",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Made card images adapt to available space."
+        }
+      ],
+      "occurredAt": "2026-02-23T15:01:48.605000+00:00"
+    },
+    {
+      "id": "history-ca114f1daddb0489c3ea",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T14:36:37.255000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "699c648bb0843837f551f88e",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Saved image edits automatically."
+        }
+      ],
+      "occurredAt": "2026-02-23T14:30:35.983000+00:00"
+    },
+    {
+      "id": "history-20c05342fbabe76a0921",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T14:25:50.308000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of images and photo review."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "699c5c98bc1d624eb78f2f6f",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added card edge detection and cropping."
+        }
+      ],
+      "occurredAt": "2026-02-23T13:56:40.583000+00:00"
+    },
+    {
+      "id": "history-70fd633dd83c2bffdc25",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T13:51:24.235000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated import and processing workflows."
+    },
+    {
+      "id": "history-18daacb154639094a3ba",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T13:51:24.235000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "699c5637debcc28f4c523743",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added separate image editors."
+        }
+      ],
+      "occurredAt": "2026-02-23T13:29:27.453000+00:00"
+    },
+    {
+      "id": "699c540f2fa0037afff26591",
+      "date": "2026-02-24",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added editable fields and updated filename handling."
+        }
+      ],
+      "occurredAt": "2026-02-23T13:20:15.685000+00:00"
+    },
+    {
+      "id": "history-0cbccbe1577930a1dad5",
+      "date": "2026-02-24",
+      "occurredAt": "2026-02-23T13:17:24.201000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated text recognition and extraction."
+    },
+    {
+      "id": "history-dfbe7f048c0d6976c08c",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-23T00:34:33.669000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "699b97836e9c06bbb4d2b68b",
+      "date": "2026-02-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected card image rotation."
+        }
+      ],
+      "occurredAt": "2026-02-22T23:55:47.088000+00:00"
+    },
+    {
+      "id": "699b97043c3fadf25c2a0152",
+      "date": "2026-02-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed validation of uploaded card data."
+        }
+      ],
+      "occurredAt": "2026-02-22T23:53:40.220000+00:00"
+    },
+    {
+      "id": "history-b6ad99f3c8834665c41d",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T23:52:01.193000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "699b962da201fa275886de56",
+      "date": "2026-02-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added flexible image uploads."
+        }
+      ],
+      "occurredAt": "2026-02-22T23:50:05.352000+00:00"
+    },
+    {
+      "id": "history-dcfd5b1b162def63697e",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T23:10:41.707000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated import and processing workflows."
+    },
+    {
+      "id": "history-62e8a2cd47051c153aa1",
+      "date": "2026-02-23",
+      "occurredAt": "2026-02-22T23:10:41.707000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "699b8ba9cdcbd87c8537259d",
+      "date": "2026-02-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the initial card-photo processing workflow."
+        }
+      ],
+      "occurredAt": "2026-02-22T23:05:13.858000+00:00"
+    },
+    {
+      "id": "699b8ae84f490f64e3d8a039-first-record",
+      "date": "2026-02-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-02-22T23:05:13.858000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 35,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/cardsnap",
+    "summary": "A card-photo processing project for extracting editable details and correcting card images, orientation and cropping.",
+    "gettingStarted": [
+      "Upload or capture a card image.",
+      "Review orientation, edges and the extracted fields.",
+      "Correct uncertain details and save or export the reviewed record."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": "https://cardsnap.cc/",
+    "accessLabel": "Open product / sign in",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=CardSnap%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added card edge detection and cropping.",
+      "Added editable fields and updated filename handling.",
+      "Added flexible image uploads.",
+      "Created the initial card-photo processing workflow.",
+      "Saved image edits automatically."
+    ]
+  }
+}

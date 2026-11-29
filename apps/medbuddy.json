@@ -1,0 +1,38 @@
+{
+  "id": "medbuddy",
+  "name": "MedBuddy",
+  "historyStatus": "partial",
+  "recordedFrom": "2025-12-16",
+  "commencedAt": "2025-12-16",
+  "coverageNote": "The dated commencement brief survives. Detailed Base44 conversations before 2025-12-18 were archived by the platform; those missing details are not invented.",
+  "entries": [
+    {
+      "id": "medbuddy-commencement-brief",
+      "date": "2025-12-16",
+      "occurredAt": "2025-12-15T14:22:30Z",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "summary": "The project brief established a medication reminder and tracking app with sign-in, medication records and configurable reminders."
+    }
+  ],
+  "sourceAudit": {
+    "status": "archived-source-gap",
+    "reviewedThrough": "2026-11-30"
+  },
+  "product": {
+    "informationPath": "/Products/medbuddy",
+    "summary": "A medication reminder and tracking project, with an initial brief covering medication records, schedules and configurable notifications.",
+    "gettingStarted": [
+      "Sign in to an authorized preview.",
+      "Enter medication details and review the schedule carefully.",
+      "Configure reminders and check that notifications work on your device."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": "https://meds.sideways.living/",
+    "accessLabel": "Open product / sign in",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MedBuddy%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

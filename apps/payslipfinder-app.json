@@ -1,0 +1,54 @@
+{
+  "id": "payslipfinder-app",
+  "name": "PaySlipFinder — App",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-04-30",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "69ea0ae1caddc57d55b29ba7-first-record",
+      "date": "2026-04-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-04-30T08:40:59.810000+00:00"
+    },
+    {
+      "id": "history-6cfc14cda58851bc71a3",
+      "date": "2026-04-30",
+      "occurredAt": "2026-04-30T08:40:59.810000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated projects, tasks and progress."
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 2,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/payslipfinder-app",
+    "summary": "A payslip-related project whose surviving commencement records describe setup and scope clarification; a complete working product is not established.",
+    "gettingStarted": [
+      "Read the current project description.",
+      "Request access or clarification of the intended build.",
+      "Use a preview only when its supported workflow is documented."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=PaySlipFinder%20—%20App%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "id": "top-up-mobile",
+  "name": "top-up.mobile",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-05-05",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-97e9cfaf156bffae6400",
+      "date": "2026-11-16",
+      "occurredAt": "2026-11-15T18:31:39.282000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for sales and product management."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-795c5b19acda2235215e",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:50:48.033000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-82396765f879db200e1c",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:50:48.033000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated connections and collection status."
+    },
+    {
+      "id": "history-edaae393dd23b90e3658",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:45:16.269000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of navigation and page layout."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-373469bdfc0f1b88f7a9",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:40:35.740000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-87159a06bf2bfdd0d216",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:33:03.553000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-6e90c6f48b177a492457",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:32:38.633000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated voucher management."
+    },
+    {
+      "id": "history-ab3c12df513699c99af0",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:30:08.002000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sales and product management."
+    },
+    {
+      "id": "history-05fdad9b4d8550710f44",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T22:30:08.002000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-b3c6f3d053570b1131e4",
+      "date": "2026-05-06",
+      "occurredAt": "2026-05-05T21:48:15.202000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-3ed20121afcbff7243a0",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T13:16:38.506000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-30090d4426b12e139109",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T13:16:38.506000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-841d178103275eb3add3",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T13:16:38.506000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated merchant and location records."
+    },
+    {
+      "id": "history-51b980752d2b505fe7f5",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T13:16:38.506000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-6eda822408002f76c5ab",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T13:15:28.049000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "69f9ddc9f3cf87c8384b5092-first-record",
+      "date": "2026-05-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-05-05T12:12:33.046000+00:00"
+    },
+    {
+      "id": "history-f677fda4700df628d8fd",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T12:12:33.046000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-8e2c09a0189c2e91420f",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T12:12:33.046000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated voucher management."
+    },
+    {
+      "id": "history-2f2010ac4f906ee7c365",
+      "date": "2026-05-05",
+      "occurredAt": "2026-05-05T12:12:33.046000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 21,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/top-up-mobile",
+    "summary": "A mobile top-up voucher organizer for reviewing receipt scans, recording voucher details and tracking spending or expiry. ",
+    "gettingStarted": [
+      "Add a voucher or scan a supported receipt.",
+      "Review the recognized voucher code, PIN, value and expiry before saving.",
+      "Find saved vouchers and review available spending, expiry and export views."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=top-up.mobile%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

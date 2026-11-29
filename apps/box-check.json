@@ -1,0 +1,228 @@
+{
+  "id": "box-check",
+  "name": "Box Check",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-05-23",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "4e54b37616cc51c9c0eff840539a0168aa1be9b0",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Centred the map when selecting mail from the list."
+        }
+      ],
+      "occurredAt": "2026-05-22T16:17:02+00:00"
+    },
+    {
+      "id": "0253b43af8518a5c1e58c55c79fc5fab0e137eeb",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Improved mail status labels and list readability."
+        }
+      ],
+      "occurredAt": "2026-05-22T16:15:41+00:00"
+    },
+    {
+      "id": "d23f9e5bd6439cbd5b720a7b8d93b419b5e3c9d2",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added menu-based navigation."
+        }
+      ],
+      "occurredAt": "2026-05-22T16:12:55+00:00"
+    },
+    {
+      "id": "58794b13e6840d4ef799b09441f5b07d718aa181",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a full-screen map setting."
+        }
+      ],
+      "occurredAt": "2026-05-22T16:09:22+00:00"
+    },
+    {
+      "id": "history-e71795c613ab1b2e20a9",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:07:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for maps and location handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-24bf4f960214018c0f80",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:07:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for message handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-64c3ed24bd516db512ec",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:07:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for navigation and page layout."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-84b0cb5aec5a44328160",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:05:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-cc20536784242b13839e",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:05:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated maps and location handling."
+    },
+    {
+      "id": "history-71a710c930bb4f603e89",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T16:02:48+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated message handling."
+    },
+    {
+      "id": "history-ea715aea7fd855de660c",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T15:59:09+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "history-a2f07d52efe0a61ac2e6",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T15:40:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-22341edd8229d4832a93",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T15:37:41+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-d2793a40d8d34afb2518",
+      "date": "2026-05-23",
+      "occurredAt": "2026-05-22T15:28:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dashboard and app views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "box-check-first-record",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-05-22T15:07:38+00:00"
+    },
+    {
+      "id": "8b274db03c4cc7ea8c7b1abef14eb57a61b488ad",
+      "date": "2026-05-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created a shared PO box mail tracker."
+        }
+      ],
+      "occurredAt": "2026-05-22T15:07:38+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 25,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/box-check",
+    "summary": "A PO box mail-tracking prototype with list and map views, mailbox status and collection workflows.",
+    "gettingStarted": [
+      "Choose a PO box in the list or on the map.",
+      "Review its current status and mail information.",
+      "Update the status after checking or collecting mail."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Box%20Check%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a full-screen map setting.",
+      "Created a shared PO box mail tracker."
+    ]
+  }
+}

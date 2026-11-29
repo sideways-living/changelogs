@@ -1,0 +1,588 @@
+{
+  "id": "magsafe-watch",
+  "name": "MagSafe Watch",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-08-18",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "magsafe-watch-release-0.2.0-2026-10-05",
+      "date": "2026-10-05",
+      "kind": "release",
+      "version": "0.2.0",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added menu-bar power and charging monitoring with disconnect warnings."
+        },
+        {
+          "category": "new",
+          "text": "Added configurable snoozing and notification, sound, and webhook alerts."
+        },
+        {
+          "category": "ui",
+          "text": "Added launch-at-login, Dock visibility, and notification settings."
+        },
+        {
+          "category": "new",
+          "text": "Published a signed and notarized Mac build with Sparkle updates."
+        }
+      ],
+      "occurredAt": "2026-10-05T07:49:32+00:00"
+    },
+    {
+      "id": "history-b1063b921938871c755e",
+      "date": "2026-10-04",
+      "occurredAt": "2026-10-04T03:25:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated installation and automatic updates."
+    },
+    {
+      "id": "history-9eb949ba05c524bdc5f2",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:51:33+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated installation and automatic updates."
+    },
+    {
+      "id": "history-a745481c954c7e5d9eef",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:51:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-fc9d8212d3cf1b7365aa",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:49:41+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of installation and automatic updates."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-da764ce1d5fba1cbeb16",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:47:22+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for installation and automatic updates."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-ed5bd45e566038cb6c89",
+      "date": "2026-09-25",
+      "occurredAt": "2026-09-25T09:47:22+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-91b2c0104d0a6e60b205",
+      "date": "2026-09-01",
+      "occurredAt": "2026-09-01T03:52:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-f652f0717ac62890fdcc",
+      "date": "2026-09-01",
+      "occurredAt": "2026-09-01T03:52:55+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-87faa6015d6dcfe947ca",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-28T06:37:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated installation and automatic updates."
+    },
+    {
+      "id": "history-c926abc3f7dfb996294a",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-28T06:37:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-655305535b19e4e1bc2a",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-28T06:37:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "history-b778953cfd0fa6a5f698",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-27T17:40:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated connections and collection status."
+    },
+    {
+      "id": "history-c425ec3e87f01f31ec04",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-27T17:40:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-e9a28795e6b6f5fe0df3",
+      "date": "2026-08-28",
+      "occurredAt": "2026-08-27T17:34:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for status feedback and recovery."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-8fed10b75875d1adee6c",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:39:20+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for visual presentation."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-cc42865dc9ddcb3b10e1",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:39:20+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for power monitoring."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-8c3f53af73d398c19817",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:39:20+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for navigation and page layout."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-e8131f8802361356d8d1",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:32:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-101e4d21b4fbf677eacb",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:30:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-c6705a68c64f529d51b9",
+      "date": "2026-08-27",
+      "occurredAt": "2026-08-27T11:30:34+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "history-42a5ebb8e264301dcab9",
+      "date": "2026-08-26",
+      "occurredAt": "2026-08-25T15:02:24+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-a8d541bad95139120e24",
+      "date": "2026-08-24",
+      "occurredAt": "2026-08-24T05:09:28+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-157c3e786849d0f2ef80",
+      "date": "2026-08-22",
+      "occurredAt": "2026-08-22T09:49:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-fd3165160d23f5908d6b",
+      "date": "2026-08-22",
+      "occurredAt": "2026-08-22T09:49:25+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-313d0e950585dc953ac6",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T11:52:06+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of navigation and page layout."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b3f7b5e8d4a822e2f285",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T11:16:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for installation and automatic updates."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-0c59ca9e63f7cf66c0cf",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T11:16:15+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for permission controls."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-e87178fe339ff9966e04",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T02:29:45+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dashboard and app views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-b86f44e222c0e692f464",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T02:29:45+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for power monitoring."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-6e506e20fb368474dacf",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T00:22:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-67080d0a39aa87c316d8",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T00:22:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-4faefce476c871ad7e04",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T00:22:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated status feedback and recovery."
+    },
+    {
+      "id": "history-db5e7619532c5a5a4074",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-20T00:10:07+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-f3a0eee6e0f7b1acd3f0",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-19T23:47:12+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated document management."
+    },
+    {
+      "id": "history-95b2283b86f6e362e184",
+      "date": "2026-08-20",
+      "occurredAt": "2026-08-19T23:47:12+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-d6900a7faa26c069654f",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:20:33+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for visual presentation."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-7d2dc53252250dd17393",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:20:33+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for widgets and companion views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-2fd7ab2ba9dec27acde6",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:14:58+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for dates and calendar views."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-124a4aa39d1dc83605b3",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:12:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for notifications and reminders."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-aeea6971b627138a1192",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:12:37+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for maps and location handling."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-7546626b2cfd9f48a527",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:08:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-7fb76734eeb223896226",
+      "date": "2026-08-19",
+      "occurredAt": "2026-08-18T23:08:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "27de1557b625234fc2417fe03d0ca7cfaadff2f9",
+      "date": "2026-08-19",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added onboarding, settings, and notification pages."
+        }
+      ],
+      "occurredAt": "2026-08-18T23:02:13+00:00"
+    },
+    {
+      "id": "09bbf239463fd3343761f302a11ccec08cce99b2",
+      "date": "2026-08-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Renamed the app to MagSafe Watch."
+        }
+      ],
+      "occurredAt": "2026-08-18T03:21:25+00:00"
+    },
+    {
+      "id": "magsafe-watch-first-record",
+      "date": "2026-08-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-08-18T03:01:33+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 39,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/magsafe-watch",
+    "summary": "A Mac menu-bar utility that monitors power connection changes and can warn about likely accidental disconnection.",
+    "gettingStarted": [
+      "Open the Mac app and review its power status.",
+      "Configure alerts, snoozing and launch preferences.",
+      "Use the menu-bar status to inspect power changes and review warnings."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MagSafe%20Watch%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added configurable snoozing and notification, sound, and webhook alerts.",
+      "Added menu-bar power and charging monitoring with disconnect warnings.",
+      "Added onboarding, settings, and notification pages.",
+      "Published a signed and notarized Mac build with Sparkle updates."
+    ]
+  }
+}

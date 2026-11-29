@@ -1,0 +1,301 @@
+{
+  "id": "payslip-party",
+  "name": "PaySlip.party",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-05-20",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-13581d33a37ba948f6a2",
+      "date": "2026-06-06",
+      "occurredAt": "2026-06-06T04:27:40+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-d1928a0de9dbfc08ad58",
+      "date": "2026-05-27",
+      "occurredAt": "2026-05-26T19:10:06+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-5f6b9adfd05c598a4637",
+      "date": "2026-05-26",
+      "occurredAt": "2026-05-26T13:46:10+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-78345f8afdda0345c623",
+      "date": "2026-05-26",
+      "occurredAt": "2026-05-26T13:36:00+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "history-2594fc14f140924b9b19",
+      "date": "2026-05-26",
+      "occurredAt": "2026-05-26T04:23:12+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-621bff0371bddf08158b",
+      "date": "2026-05-26",
+      "occurredAt": "2026-05-26T04:23:12+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-6fdc8e86fa80d383f59e",
+      "date": "2026-05-25",
+      "occurredAt": "2026-05-25T03:50:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-a7291317d721dd9b244f",
+      "date": "2026-05-25",
+      "occurredAt": "2026-05-25T03:50:42+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-b797f46ec5863e368740",
+      "date": "2026-05-25",
+      "occurredAt": "2026-05-25T02:07:32+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-37b76244200f8b0a0da0",
+      "date": "2026-05-25",
+      "occurredAt": "2026-05-25T02:01:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-fb91b71c329069fde593",
+      "date": "2026-05-25",
+      "occurredAt": "2026-05-25T01:52:54+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-aabda145bea82d0189cc",
+      "date": "2026-05-22",
+      "occurredAt": "2026-05-22T01:21:36+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-73de7781f5967334aa59",
+      "date": "2026-05-22",
+      "occurredAt": "2026-05-22T01:21:36+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "history-6ba038e4a5c82037a1bf",
+      "date": "2026-05-22",
+      "occurredAt": "2026-05-22T01:17:29+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated reports, printing and exports."
+    },
+    {
+      "id": "history-67774a29723fa929f072",
+      "date": "2026-05-22",
+      "occurredAt": "2026-05-22T01:13:06+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-7b287d47bb520ebd1d57",
+      "date": "2026-05-21",
+      "occurredAt": "2026-05-21T11:48:49+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-0187c86143cd8b88db5e",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T11:26:22+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated history and activity tracking."
+    },
+    {
+      "id": "history-e1a835bc0d7cd85ac30b",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T05:26:33+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-e402afc74ceb5859f9a7",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:46:09+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-23cccfa716e09c62bc72",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:42:23+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dashboard and app views."
+    },
+    {
+      "id": "payslip-party-first-record",
+      "date": "2026-05-20",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-05-20T04:31:04+00:00"
+    },
+    {
+      "id": "history-f56b1e805f8d012fc399",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:31:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated notifications and reminders."
+    },
+    {
+      "id": "history-e1bbc9d9271795c2ef0e",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:31:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated templates and print layout."
+    },
+    {
+      "id": "history-871c92c7e05eddda476e",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:31:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-c87ef052fb8848ed4097",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:31:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-170ff69192cc2741cc1a",
+      "date": "2026-05-20",
+      "occurredAt": "2026-05-20T04:31:04+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated lending and returns."
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 86,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/payslip-party",
+    "summary": "A payslip document project for reviewing payroll information and document output workflows.",
+    "gettingStarted": [
+      "Open the authorized product environment.",
+      "Enter or review the required payroll fields.",
+      "Preview the generated document and verify it before export or use."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=PaySlip.party%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

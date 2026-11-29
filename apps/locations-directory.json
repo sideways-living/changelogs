@@ -1,0 +1,206 @@
+{
+  "id": "locations-directory",
+  "name": "locations.directory",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-04-16",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "69f2fbb632ba8eecd2a93d55",
+      "date": "2026-04-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Grouped brand selection by category."
+        }
+      ],
+      "occurredAt": "2026-04-30T06:50:30.349000+00:00"
+    },
+    {
+      "id": "69e936bd3fa356820e611cdd",
+      "date": "2026-04-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added interactive map selection."
+        }
+      ],
+      "occurredAt": "2026-04-22T20:59:41.711000+00:00"
+    },
+    {
+      "id": "69e9365061ac0f3c007a53be",
+      "date": "2026-04-23",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Improved handling of service rate limits."
+        }
+      ],
+      "occurredAt": "2026-04-22T20:57:52.576000+00:00"
+    },
+    {
+      "id": "69e88527089d2857f3961826",
+      "date": "2026-04-22",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Loaded brand maps progressively."
+        }
+      ],
+      "occurredAt": "2026-04-22T08:21:59.738000+00:00"
+    },
+    {
+      "id": "history-b088dd6df51ed0315e03",
+      "date": "2026-04-22",
+      "occurredAt": "2026-04-22T08:15:58.881000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated maps and location handling."
+    },
+    {
+      "id": "69e8739d7139264fd77d2967",
+      "date": "2026-04-22",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a unified global location map."
+        }
+      ],
+      "occurredAt": "2026-04-22T07:07:09.128000+00:00"
+    },
+    {
+      "id": "history-ba8341e293defe1bb34e",
+      "date": "2026-04-22",
+      "occurredAt": "2026-04-22T07:02:21.339000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated merchant and location records."
+    },
+    {
+      "id": "69e223c62e8b74dd9b564ad0",
+      "date": "2026-04-17",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Improved the bank search dialog."
+        }
+      ],
+      "occurredAt": "2026-04-17T12:12:54.837000+00:00"
+    },
+    {
+      "id": "history-00318fe3f00e6942b591",
+      "date": "2026-04-17",
+      "occurredAt": "2026-04-17T11:51:22.835000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-d405e0ccf383de2ff10c",
+      "date": "2026-04-17",
+      "occurredAt": "2026-04-17T11:48:10.589000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated orders and delivery tracking."
+    },
+    {
+      "id": "history-20413bcc63333f32832a",
+      "date": "2026-04-17",
+      "occurredAt": "2026-04-17T11:48:10.589000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated document management."
+    },
+    {
+      "id": "history-876b05e86375c9b05db7",
+      "date": "2026-04-17",
+      "occurredAt": "2026-04-17T11:48:10.589000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated merchant and location records."
+    },
+    {
+      "id": "history-47b04edcc7da04ac3850",
+      "date": "2026-04-17",
+      "occurredAt": "2026-04-17T11:45:52.634000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    },
+    {
+      "id": "history-9393c6d7ed1a76506d24",
+      "date": "2026-04-16",
+      "occurredAt": "2026-04-15T22:44:15.045000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "69dfcd0ada1e31663ebb5db5-first-record",
+      "date": "2026-04-16",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-04-15T17:38:35.337000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 19,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/locations-directory",
+    "summary": "A directory project for organizing brands, branches and location details with map and search views.",
+    "gettingStarted": [
+      "Find or select a brand.",
+      "Review its branches and location details on the map.",
+      "Add or correct information through the supported management views."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=locations.directory%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a unified global location map.",
+      "Added interactive map selection."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "skintrace-website",
+  "name": "SkinTrace website",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-09-26",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "ecf935f3a3dafc5576e301d750ec3c67c3506701",
+      "date": "2026-09-26",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available local source record."
+        }
+      ],
+      "occurredAt": "2026-09-26T00:14:19+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 1,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/skintrace-website",
+    "summary": "The product-information companion for the SkinTrace private progress diary.",
+    "gettingStarted": [
+      "Read the SkinTrace overview.",
+      "Check current availability and preview access.",
+      "Follow the product link or request beta access."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=SkinTrace%20website%20access",
+    "relatedProductId": "skintrace",
+    "features": []
+  }
+}

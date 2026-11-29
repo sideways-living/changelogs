@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30",
+  "dateTimezone": "Australia/Melbourne",
+  "coverage": "partial",
+  "reconstruction": {
+    "status": "available-records-accounted-for",
+    "reviewedSourceRecords": 14470,
+    "originalCommencement": "only recorded where supported by dated evidence",
+    "rawEvidencePublic": false
+  }
+}

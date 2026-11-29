@@ -1,0 +1,212 @@
+{
+  "id": "mugshotmaker",
+  "name": "MugshotMaker",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-01-04",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-229f9ae129db36d36243",
+      "date": "2026-01-06",
+      "occurredAt": "2026-01-05T13:29:19.571000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Corrected handling of sharing and file transfer."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "695bbc2fbcdc5fa8c7ebe564",
+      "date": "2026-01-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed image downloads."
+        }
+      ],
+      "occurredAt": "2026-01-05T13:27:11.986000+00:00"
+    },
+    {
+      "id": "695bbbe4be26ad01bc00488b",
+      "date": "2026-01-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed high-resolution icon downloads."
+        }
+      ],
+      "occurredAt": "2026-01-05T13:25:56.275000+00:00"
+    },
+    {
+      "id": "history-34990fef72e53b162701",
+      "date": "2026-01-06",
+      "occurredAt": "2026-01-05T13:24:42.400000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-87159e857a622e8bb7ec",
+      "date": "2026-01-06",
+      "occurredAt": "2026-01-05T13:24:42.400000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "history-1cbe3cfd4905283fc215",
+      "date": "2026-01-06",
+      "occurredAt": "2026-01-05T13:23:07.694000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated navigation and page layout."
+    },
+    {
+      "id": "history-4dc0f179708e47d79128",
+      "date": "2026-01-05",
+      "occurredAt": "2026-01-04T23:14:12.954000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "695af2cc62469c018bab0934",
+      "date": "2026-01-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Labelled the colour preview."
+        }
+      ],
+      "occurredAt": "2026-01-04T23:07:56.674000+00:00"
+    },
+    {
+      "id": "history-9206b3fcf1cbcfe9249b",
+      "date": "2026-01-05",
+      "occurredAt": "2026-01-04T23:06:46.386000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-239ed1876a5d6197e3ef",
+      "date": "2026-01-05",
+      "occurredAt": "2026-01-04T22:56:11.153000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated images and photo review."
+    },
+    {
+      "id": "695ae96f47073a5494602dfc",
+      "date": "2026-01-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a passport-photo overlay guide."
+        }
+      ],
+      "occurredAt": "2026-01-04T22:27:59.932000+00:00"
+    },
+    {
+      "id": "695ae79904e510f22efcb9c3",
+      "date": "2026-01-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a camera permission prompt."
+        }
+      ],
+      "occurredAt": "2026-01-04T22:20:09.535000+00:00"
+    },
+    {
+      "id": "695ae74c2a733bc25e456809",
+      "date": "2026-01-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added a clean live camera view."
+        }
+      ],
+      "occurredAt": "2026-01-04T22:18:52.436000+00:00"
+    },
+    {
+      "id": "6959a776ba913af4aad3b5c6",
+      "date": "2026-01-04",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the passport-photo workflow."
+        }
+      ],
+      "occurredAt": "2026-01-03T23:34:14.360000+00:00"
+    },
+    {
+      "id": "6959a7120e192473053c6072-first-record",
+      "date": "2026-01-04",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-01-03T23:34:14.360000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 20,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/mugshotmaker",
+    "summary": "A passport-photo creation project with camera framing guides, colour previews and image downloads.",
+    "gettingStarted": [
+      "Allow camera access when you intend to take a photo, or use the supported image input.",
+      "Use the framing guide and review the result.",
+      "Download the image and check the destination authority’s requirements separately."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MugshotMaker%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a passport-photo overlay guide.",
+      "Created the passport-photo workflow."
+    ]
+  }
+}

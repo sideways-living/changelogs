@@ -1,0 +1,185 @@
+{
+  "id": "set-up-mobile",
+  "name": "set-up.mobile",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-03-15",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-890f31ebca3f4d746c1c",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:57:42.757000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated visual presentation."
+    },
+    {
+      "id": "history-82c8e8710fccc1ea68e9",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:57:42.757000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-1dccdae8589d87bfa001",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:55:57.136000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated sharing and file transfer."
+    },
+    {
+      "id": "69b6732ff715c18289c75ad9",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Standardized app icon shapes."
+        }
+      ],
+      "occurredAt": "2026-03-15T08:51:59.580000+00:00"
+    },
+    {
+      "id": "69b6725ef84a602bdb664fa5",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Improved view switching and labels."
+        }
+      ],
+      "occurredAt": "2026-03-15T08:48:30.479000+00:00"
+    },
+    {
+      "id": "69b6718ec8d729f8f411b8cf",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Sorted apps alphabetically."
+        }
+      ],
+      "occurredAt": "2026-03-15T08:45:02.742000+00:00"
+    },
+    {
+      "id": "history-c2ccb2d52ee196854f46",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:43:52.577000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated private storage and vault access."
+    },
+    {
+      "id": "history-416d3c5f324e753a083b",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:20:40.433000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated backup and restoration."
+    },
+    {
+      "id": "history-2b4c3d0f8d793187004d",
+      "date": "2026-03-15",
+      "occurredAt": "2026-03-15T08:20:40.433000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated merchant and location records."
+    },
+    {
+      "id": "69b66b43771c9e92839da18a",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Unified app display across platforms."
+        }
+      ],
+      "occurredAt": "2026-03-15T08:18:11.706000+00:00"
+    },
+    {
+      "id": "69b661e4aeae4a35a7952a95",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added dynamic app store buttons."
+        }
+      ],
+      "occurredAt": "2026-03-15T07:38:12.864000+00:00"
+    },
+    {
+      "id": "69b65d2e1acd09474167d62d",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the app setup tracker."
+        }
+      ],
+      "occurredAt": "2026-03-15T07:18:06.890000+00:00"
+    },
+    {
+      "id": "69b65c7913db846a4143647a-first-record",
+      "date": "2026-03-15",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-03-15T07:15:20.425000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 19,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/set-up-mobile",
+    "summary": "An app setup tracker for organizing app records and links across platforms.",
+    "gettingStarted": [
+      "Add or select an app record.",
+      "Review its available platform and store links.",
+      "Use the list and view controls to track setup progress."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=set-up.mobile%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added dynamic app store buttons.",
+      "Created the app setup tracker."
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "taskmaster",
+  "name": "TaskMaster",
+  "historyStatus": "partial",
+  "recordedFrom": "2025-12-03",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-5634efe6c929f4759c54",
+      "date": "2025-12-06",
+      "occurredAt": "2025-12-05T18:47:55.812000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated app settings."
+    },
+    {
+      "id": "69332485da78d4f77e851745",
+      "date": "2025-12-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added version and update history support."
+        }
+      ],
+      "occurredAt": "2025-12-05T18:29:25.746000+00:00"
+    },
+    {
+      "id": "history-2e9d63b11fc49fae946c",
+      "date": "2025-12-06",
+      "occurredAt": "2025-12-05T18:00:43.477000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated account access."
+    },
+    {
+      "id": "69331b4fcb1552ebded31a26",
+      "date": "2025-12-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a notification system."
+        }
+      ],
+      "occurredAt": "2025-12-05T17:50:07.158000+00:00"
+    },
+    {
+      "id": "693319931e8a211200ed5b68",
+      "date": "2025-12-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added reports and analytics."
+        }
+      ],
+      "occurredAt": "2025-12-05T17:42:43.881000+00:00"
+    },
+    {
+      "id": "69331924dfa7d5549a4466ad",
+      "date": "2025-12-06",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added task dependencies."
+        }
+      ],
+      "occurredAt": "2025-12-05T17:40:52.634000+00:00"
+    },
+    {
+      "id": "6930170d528868f9e21b643a",
+      "date": "2025-12-03",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added subtasks."
+        }
+      ],
+      "occurredAt": "2025-12-03T10:55:09.128000+00:00"
+    },
+    {
+      "id": "history-294a08e5056f50c8e389",
+      "date": "2025-12-03",
+      "occurredAt": "2025-12-03T10:46:26.359000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated profiles and contacts."
+    },
+    {
+      "id": "history-15d068ab91633e6ed58b",
+      "date": "2025-12-03",
+      "occurredAt": "2025-12-03T10:46:26.359000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "693011c578f3581d0a75c58f",
+      "date": "2025-12-03",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added projects and sharing."
+        }
+      ],
+      "occurredAt": "2025-12-03T10:32:37.950000+00:00"
+    },
+    {
+      "id": "69300b97971eaa5200efdaf6",
+      "date": "2025-12-03",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the task manager foundation."
+        }
+      ],
+      "occurredAt": "2025-12-03T10:06:15.548000+00:00"
+    },
+    {
+      "id": "69300aba83b52116099b1d14-first-record",
+      "date": "2025-12-03",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2025-12-03T10:06:15.548000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 21,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/taskmaster",
+    "summary": "A task and project manager with subtasks, dependencies, sharing, reports and notification work.",
+    "gettingStarted": [
+      "Create a project and add its tasks.",
+      "Organize subtasks and dependencies and share only with intended people.",
+      "Review reports, notifications and progress as work is completed."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=TaskMaster%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a notification system.",
+      "Added projects and sharing.",
+      "Added reports and analytics.",
+      "Added subtasks.",
+      "Added task dependencies."
+    ]
+  }
+}

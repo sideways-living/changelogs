@@ -1,0 +1,136 @@
+{
+  "id": "alwayskey",
+  "name": "AlwaysKey",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-10-18",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-b95dc87be47f518389c6",
+      "date": "2026-11-10",
+      "occurredAt": "2026-11-09T14:42:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for search and filtering."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-d57f1832e401f1b4b02d",
+      "date": "2026-11-10",
+      "occurredAt": "2026-11-09T14:42:46+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for accessibility and readability."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "history-797896de1d96933083cd",
+      "date": "2026-11-10",
+      "occurredAt": "2026-11-09T14:02:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated review and cleanup workflows."
+    },
+    {
+      "id": "history-bc73ea0cacf794b323b9",
+      "date": "2026-11-10",
+      "occurredAt": "2026-11-09T14:02:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-de12dc8cac8abfb5b18d",
+      "date": "2026-11-10",
+      "occurredAt": "2026-11-09T14:02:27+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated accessibility and readability."
+    },
+    {
+      "id": "history-36b01c153013a77495b2",
+      "date": "2026-10-22",
+      "occurredAt": "2026-10-21T14:29:02+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated document management."
+    },
+    {
+      "id": "history-33da4d017d2780389a30",
+      "date": "2026-10-21",
+      "occurredAt": "2026-10-21T11:26:16+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated data entry and editing."
+    },
+    {
+      "id": "alwayskey-first-record",
+      "date": "2026-10-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-10-17T19:05:51+00:00"
+    },
+    {
+      "id": "history-6bd49ef861a20543dd73",
+      "date": "2026-10-18",
+      "occurredAt": "2026-10-17T19:05:51+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for orders and delivery tracking."
+        }
+      ],
+      "sourceSummary": true
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 15,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/alwayskey",
+    "summary": "A macOS research project investigating carefully scoped keyboard interaction around owned test workflows. Feasibility remains gated; it is not advertised as a working credential-entry utility.",
+    "gettingStarted": [
+      "Read the current feasibility status before requesting a build.",
+      "Use only the documented, owned test workflow.",
+      "Review the recorded result; do not assume a diagnostic harness is a delivered product."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=AlwaysKey%20access",
+    "relatedProductId": null,
+    "features": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "magsafe_sentry",
+  "name": "MagSafe Sentry",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-08-18",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "magsafe_sentry-first-record",
+      "date": "2026-08-18",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-08-18T03:05:14+00:00"
+    },
+    {
+      "id": "history-ce00f0f6996b5fe78524",
+      "date": "2026-08-18",
+      "occurredAt": "2026-08-18T03:05:14+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Source revisions were recorded on this date, but their specific user-facing changes cannot be established from surviving descriptions.",
+      "detailStatus": "not-retained"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 1,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/magsafe_sentry",
+    "summary": "The early MagSafe power-monitoring project that preceded the MagSafe Watch app.",
+    "gettingStarted": [
+      "Read the MagSafe Watch overview for the current product direction.",
+      "Use an authorized development build if you are testing the earlier prototype.",
+      "Configure available monitoring options and review power-change feedback."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=MagSafe%20Sentry%20access",
+    "relatedProductId": "magsafe-watch",
+    "features": []
+  }
+}

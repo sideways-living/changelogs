@@ -1,0 +1,73 @@
+{
+  "id": "api-lctr-app",
+  "name": "api.lctr.app",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-08-31",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "history-07665709b13fcb087bf2",
+      "date": "2026-09-13",
+      "occurredAt": "2026-09-12T14:33:53+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Developed support for account access."
+        }
+      ],
+      "sourceSummary": true
+    },
+    {
+      "id": "api-lctr-app-first-record",
+      "date": "2026-08-31",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available source record."
+        }
+      ],
+      "occurredAt": "2026-08-31T03:23:34+00:00"
+    },
+    {
+      "id": "491fa6abf3c1e087e7aa8d9af7ba01e16c533bf9",
+      "date": "2026-08-31",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the initial API implementation."
+        }
+      ],
+      "occurredAt": "2026-08-31T03:23:34+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 3,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/api-lctr-app",
+    "summary": "An API project for structured location-directory data, including retail outlets, charging locations and exports.",
+    "gettingStarted": [
+      "Request the documented API access and endpoint information.",
+      "Send a request using the authorized integration.",
+      "Handle pagination and errors, and review returned records before using them."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": null,
+    "accessLabel": "Request product access",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=api.lctr.app%20access",
+    "relatedProductId": null,
+    "features": [
+      "Created the initial API implementation."
+    ]
+  }
+}

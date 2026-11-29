@@ -1,0 +1,224 @@
+{
+  "id": "sideways-living",
+  "name": "Sideways Living Showcase",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-02-25",
+  "commencedAt": null,
+  "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
+  "entries": [
+    {
+      "id": "sideways-living-0.2.1",
+      "date": "2026-11-30",
+      "kind": "release",
+      "version": "0.2.1",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added product information pages and getting-started guides, linked from every changelog."
+        },
+        {
+          "category": "new",
+          "text": "Connected the archive to an automatically published product-history feed."
+        },
+        {
+          "category": "ui",
+          "text": "Expanded historical timelines from surviving source records, with explicit notes where detail was not retained."
+        }
+      ]
+    },
+    {
+      "id": "sideways-living-history-0.1.1",
+      "date": "2026-11-25",
+      "kind": "release",
+      "version": "0.1.1",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a searchable app history archive with dated milestones, release records, and downloadable histories."
+        }
+      ],
+      "occurredAt": "2026-11-25T10:29:40Z"
+    },
+    {
+      "id": "sideways-living-history-0.1.2",
+      "date": "2026-11-25",
+      "kind": "release",
+      "version": "0.1.2",
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Expanded historical release descriptions and preserved the timing of changes recorded on the same day."
+        }
+      ]
+    },
+    {
+      "id": "history-398226b8fc9d18346fcc",
+      "date": "2026-03-24",
+      "occurredAt": "2026-03-24T00:25:06.670000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated maps and location handling."
+    },
+    {
+      "id": "history-5b27af7911c7229a6c04",
+      "date": "2026-03-24",
+      "occurredAt": "2026-03-24T00:25:06.670000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "69a28738f95d547f66fd14ab",
+      "date": "2026-02-28",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Displayed app website addresses on showcase cards."
+        }
+      ],
+      "occurredAt": "2026-02-28T06:12:08.482000+00:00"
+    },
+    {
+      "id": "history-169784d8a05d633642ff",
+      "date": "2026-02-28",
+      "occurredAt": "2026-02-28T06:11:12.267000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "699e10e2fcbb258b57887f22",
+      "date": "2026-02-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Made app cards a consistent height."
+        }
+      ],
+      "occurredAt": "2026-02-24T20:58:10.145000+00:00"
+    },
+    {
+      "id": "699e109899821970ba2f5f43",
+      "date": "2026-02-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Prevented app links from overlapping card content."
+        }
+      ],
+      "occurredAt": "2026-02-24T20:56:56.187000+00:00"
+    },
+    {
+      "id": "history-ad100cc2f0d8d185bdcb",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:47:45.126000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated cards and wallet records."
+    },
+    {
+      "id": "history-6d04e66abb34921b8528",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:47:09.522000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated dates and calendar views."
+    },
+    {
+      "id": "history-5feef7e0b693450343ac",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:43:07.194000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated signature capture."
+    },
+    {
+      "id": "history-0acafb01009df1a9ba8e",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:42:28.966000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated lending and returns."
+    },
+    {
+      "id": "history-7358f1f36b36f885092f",
+      "date": "2026-02-25",
+      "occurredAt": "2026-02-24T20:41:45.570000+00:00",
+      "kind": "development",
+      "version": null,
+      "changes": [],
+      "sourceSummary": true,
+      "summary": "Development work updated timer and history workflows."
+    },
+    {
+      "id": "699e0baaebf5ec7fd1ddb7e0",
+      "date": "2026-02-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Created the app showcase landing page."
+        }
+      ],
+      "occurredAt": "2026-02-24T20:35:54.197000+00:00"
+    },
+    {
+      "id": "699dbb4c492d746eacf15673-first-record",
+      "date": "2026-02-25",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Development is present in the earliest available project checkpoint."
+        }
+      ],
+      "occurredAt": "2026-02-24T20:34:24.464000+00:00"
+    }
+  ],
+  "sourceAudit": {
+    "status": "available-records-accounted-for",
+    "recordCount": 20,
+    "reviewedThrough": "2026-11-30",
+    "descriptions": "detailed notes where retained; module-level summaries for generic source revisions"
+  },
+  "product": {
+    "informationPath": "/Products/sideways-living",
+    "summary": "The Sideways Living product directory and release-history archive, linking products, getting-started guides and dated development records.",
+    "gettingStarted": [
+      "Choose a product from the directory.",
+      "Read its overview and getting-started guide, then use its access or download link.",
+      "Open its changelog to review dated development milestones and published releases."
+    ],
+    "availability": "Development or beta access may be restricted. Described workflows reflect the project scope; consult the linked product for the current build.",
+    "accessUrl": "https://sideways.living/",
+    "accessLabel": "Open product / sign in",
+    "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=Sideways%20Living%20Showcase%20access",
+    "relatedProductId": null,
+    "features": [
+      "Added a searchable app history archive with dated milestones, release records, and downloadable histories.",
+      "Created the app showcase landing page."
+    ]
+  }
+}
