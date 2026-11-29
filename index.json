@@ -57675,6 +57675,10 @@
             {
               "category": "new",
               "text": "Added scheduled publishing of reviewed product histories and public release notes."
+            },
+            {
+              "category": "ui",
+              "text": "Product pages provide a clear access-request option when a current public build or verified sign-in link is unavailable."
             }
           ]
         },
@@ -76001,5 +76005,5 @@
       }
     }
   ],
-  "feedRevision": "bc0b2839991c4bb9c5f6a1924bf101a43d7ee9a13ffecbd6c1f7098afb24f1e5"
+  "feedRevision": "ba048a3b47cb973b5ad3eedb2f2b149650dd02edebfca73710d69cd53313dc59"
 }
