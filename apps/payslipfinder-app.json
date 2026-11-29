@@ -20,14 +20,14 @@
       "occurredAt": "2026-04-30T08:40:59.810000+00:00"
     },
     {
-      "id": "history-5d18ffcaadd56c1f5404",
+      "id": "history-eb7b425e51c147139d56",
       "date": "2026-04-30",
       "occurredAt": "2026-04-30T08:40:59.810000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     }
   ],
   "sourceAudit": {

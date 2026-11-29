@@ -18,34 +18,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-320fe2724bc9c305fbda",
+      "id": "history-9413f1149a7077f644b3",
       "date": "2026-06-06",
       "occurredAt": "2026-06-06T02:17:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-2fcbab1cdf1a95e75e2d",
+      "id": "history-9df5506d77218d7425a6",
       "date": "2026-06-06",
       "occurredAt": "2026-06-06T02:17:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     },
     {
-      "id": "history-717f372dd8b42bc92d48",
+      "id": "history-4655fbbfb1daaf350d65",
       "date": "2026-06-06",
       "occurredAt": "2026-06-06T02:17:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-9170aff0b8a0c6737508",
@@ -70,24 +70,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-f2e06497d074a49d4f42",
+      "id": "history-eafe2e173fa84aaa3aea",
       "date": "2026-06-01",
       "occurredAt": "2026-06-01T03:30:15+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-7d2da792051b2c3accfe",
+      "id": "history-f185be5d9ed783415b8b",
       "date": "2026-05-31",
       "occurredAt": "2026-05-31T12:49:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
       "id": "history-0584c5630b0f45871485",
@@ -101,34 +101,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-be9b22f078d39c6898a0",
+      "id": "history-dddd140af79cc58b5dce",
       "date": "2026-05-31",
       "occurredAt": "2026-05-31T01:09:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     },
     {
-      "id": "history-48366e4796d75fd078d6",
+      "id": "history-5e63d832dbb79ebead10",
       "date": "2026-05-26",
       "occurredAt": "2026-05-26T12:00:21+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-e5c1d6a1ed12a3616a93",
+      "id": "history-1084a0774e93f24df939",
       "date": "2026-05-26",
       "occurredAt": "2026-05-26T11:38:09+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-4d04f514efd8a42334b1",
@@ -152,14 +152,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-e75d46e7420835428c8a",
+      "id": "history-14370cc5657b25de0376",
       "date": "2026-05-26",
       "occurredAt": "2026-05-26T11:33:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-8eb7ba9a5a4ecf74bd9a",
@@ -215,14 +215,14 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-6c7178c6343b16646261",
+      "id": "history-cdf38118b9166f3aa37d",
       "date": "2026-05-18",
       "occurredAt": "2026-05-17T22:21:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-3216a5f1a55ca65dbc5d",
@@ -235,14 +235,14 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-a70d14be78dae1e8c766",
+      "id": "history-a2f9c64aa9efeffd235b",
       "date": "2026-05-17",
       "occurredAt": "2026-05-16T22:41:10+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
       "id": "history-5afe11bf10bc6b77fd62",
@@ -276,24 +276,24 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-329a71f8ce3bd189b49e",
+      "id": "history-111cf7f9590a73e90f59",
       "date": "2026-05-17",
       "occurredAt": "2026-05-16T21:25:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
-      "id": "history-af42acbf6e21f2c5b642",
+      "id": "history-1ead4fa22526ced5546b",
       "date": "2026-05-17",
       "occurredAt": "2026-05-16T21:21:38+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving profiles and contacts."
+      "summary": "Development source records changes involving profile records."
     },
     {
       "id": "history-07ea9e1c2d9884fc6483",
@@ -306,24 +306,24 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-1a88425aa3b29e8b90c6",
+      "id": "history-eb07056cde57854738d6",
       "date": "2026-05-16",
       "occurredAt": "2026-05-15T20:46:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
-      "id": "history-ac887dcfd05f6e068f75",
+      "id": "history-f4c2e78183d27880ffe7",
       "date": "2026-05-16",
       "occurredAt": "2026-05-15T20:44:36+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "history-1ac6f4f8f840c9a828e6",
@@ -336,14 +336,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-841f90bec296bd3d2224",
+      "id": "history-9bf972944176ffe2abbe",
       "date": "2026-05-16",
       "occurredAt": "2026-05-15T20:31:33+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-cfc4b5ded03ebdb526c0",
@@ -356,14 +356,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-7eea010a554fd6310273",
+      "id": "history-6e42b051d54284943771",
       "date": "2026-05-15",
       "occurredAt": "2026-05-14T21:18:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-9180ea1b9a24c63b67c2",
@@ -398,14 +398,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-80ef139b7f0d4fe969cf",
+      "id": "history-f770229c382dcdf74a6d",
       "date": "2026-05-11",
       "occurredAt": "2026-05-11T11:58:21+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-dca5dd77f377a2ce7457",
@@ -440,14 +440,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-b800fb7dff43e1c88d3d",
+      "id": "history-589c82606d862a7544ae",
       "date": "2026-05-10",
       "occurredAt": "2026-05-09T14:21:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-f55c19ab89844ef60af8",
@@ -461,24 +461,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-de18db996065d9b2d323",
+      "id": "history-5adc66eaf2d351cf2261",
       "date": "2026-05-09",
       "occurredAt": "2026-05-09T10:59:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
-      "id": "history-1dca3e004d955f1baa1a",
+      "id": "history-4c46b53e960b7531bdf3",
       "date": "2026-05-09",
       "occurredAt": "2026-05-09T10:59:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-e06542b2a1d08accfa59",
@@ -492,24 +492,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-119c415056216b2b1cd7",
+      "id": "history-88174cb64186c1695190",
       "date": "2026-05-08",
       "occurredAt": "2026-05-08T12:58:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
-      "id": "history-16fc997035a9fd8c35f0",
+      "id": "history-20b7e8411c38f57350d3",
       "date": "2026-05-08",
       "occurredAt": "2026-05-08T12:58:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-06b20ee61c7550b859cc",
@@ -543,14 +543,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-b3da6192d347540ab534",
+      "id": "history-d0b23a5289392cac5cc0",
       "date": "2026-05-04",
       "occurredAt": "2026-05-03T16:10:11+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-0fd2d50aa833f7b3b58a",
@@ -574,14 +574,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-7de09d2c4b438115de24",
+      "id": "history-4f42ece94f8d1298b609",
       "date": "2026-05-03",
       "occurredAt": "2026-05-03T03:23:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-b18f42115b6d0c99e643",
@@ -594,14 +594,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-149c3463d464b3ef73e6",
+      "id": "history-13e10f3c216e50f28cf1",
       "date": "2026-05-02",
       "occurredAt": "2026-05-02T11:56:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-78e8a6b13e81ecb4a283",
@@ -637,14 +637,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-c51ca8b884fc3d7f13ef",
+      "id": "history-e9e501693b8f30fe236a",
       "date": "2026-04-30",
       "occurredAt": "2026-04-29T15:31:31+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "history-17882bae75d3205dbeaa",
@@ -669,14 +669,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-63d775d4ab7c4ec90a29",
+      "id": "history-6b525236ed59586f6076",
       "date": "2026-04-27",
       "occurredAt": "2026-04-26T15:02:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving profiles and contacts."
+      "summary": "Development source records changes involving profile records."
     },
     {
       "id": "history-2e1a2fd60fe8f25cd4e4",
@@ -690,14 +690,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-1e4a2994cfce4a9b149e",
+      "id": "history-d933e2e3cc90c1323041",
       "date": "2026-04-26",
       "occurredAt": "2026-04-26T12:44:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "history-cce38747322f8954daea",
@@ -710,14 +710,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-a3a5bfc7d8b1b89b5542",
+      "id": "history-fcc2a3d084a87937bf44",
       "date": "2026-04-26",
       "occurredAt": "2026-04-25T15:03:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-2e2c87a4a3d859cbd3f4",
@@ -731,24 +731,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-84b11c9dfe2c0279a8a0",
+      "id": "history-0d875a7b684fae0e80d3",
       "date": "2026-04-25",
       "occurredAt": "2026-04-25T10:39:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
-      "id": "history-e4a0e5c242ed5b0b586f",
+      "id": "history-9b835261cae369cb1879",
       "date": "2026-04-25",
       "occurredAt": "2026-04-25T10:39:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-2ac2e0206bf1ec6a3163",
@@ -771,14 +771,14 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-7eba9c566385c9c687df",
+      "id": "history-f18754a47c4982fafd69",
       "date": "2026-04-25",
       "occurredAt": "2026-04-24T17:26:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "history-dd732189baf7b66e5efd",
@@ -791,14 +791,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-eb934c6d39ac6cd11a73",
+      "id": "history-89bc399168adb26df73f",
       "date": "2026-04-25",
       "occurredAt": "2026-04-24T17:01:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-2e2adef871b48b06e07b",
@@ -822,14 +822,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-a348e74920e4a46955c1",
+      "id": "history-476182121f8de091a32d",
       "date": "2026-04-24",
       "occurredAt": "2026-04-23T14:16:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-06c150f545ad70665fa0",
@@ -906,14 +906,14 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-626a62341b183709fb13",
+      "id": "history-d35600660fde9faeaf99",
       "date": "2026-04-19",
       "occurredAt": "2026-04-19T02:58:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
       "id": "history-dd8611454af75020665e",
@@ -957,24 +957,24 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-054c58dada4ba7a63ef3",
+      "id": "history-ad4439d892b6dda4d058",
       "date": "2026-04-17",
       "occurredAt": "2026-04-16T23:08:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
-      "id": "history-7ba70eb3bdbbc924ae26",
+      "id": "history-4bc0978df411a28c4415",
       "date": "2026-04-17",
       "occurredAt": "2026-04-16T22:48:28+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
       "id": "history-5ec6d9e9db4a59f8dcbb",
@@ -1010,34 +1010,34 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-2b981bfa91b48bcb09b9",
+      "id": "history-4228ff8681073cad4ba5",
       "date": "2026-04-13",
       "occurredAt": "2026-04-13T08:53:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
-      "id": "history-af814c996374ee18f0f1",
+      "id": "history-50e5838a1a1bce1f1631",
       "date": "2026-04-13",
       "occurredAt": "2026-04-13T00:10:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-5de490a857f971372864",
+      "id": "history-10f6a7427a50da6f793c",
       "date": "2026-04-13",
       "occurredAt": "2026-04-13T00:10:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving responsiveness and resource use."
+      "summary": "Development source records changes involving performance."
     },
     {
       "id": "history-39767f2cdfdfd26a6a3b",
@@ -1061,14 +1061,14 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-1683e83cda19da84ae7a",
+      "id": "history-9653c3b09df8c65f2fc1",
       "date": "2026-04-11",
       "occurredAt": "2026-04-10T14:46:16+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "history-ca5142acfdd362b04227",
@@ -1103,24 +1103,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-2ca55592ad575b61be52",
+      "id": "history-e0a6fe7a26b960991f51",
       "date": "2026-04-09",
       "occurredAt": "2026-04-09T00:27:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
-      "id": "history-b65af3d61be91994fcc6",
+      "id": "history-8f6bcf51531b5f07a2f0",
       "date": "2026-04-09",
       "occurredAt": "2026-04-09T00:19:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "history-f1c9254ca61bee8b60a0",
@@ -1154,44 +1154,44 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-1be7369c56a6688f68ad",
+      "id": "history-67253a95e12330f1c7fe",
       "date": "2026-04-08",
       "occurredAt": "2026-04-08T01:59:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
-      "id": "history-47cb63288ae77f94fc77",
+      "id": "history-cf529287e9003481e180",
       "date": "2026-04-08",
       "occurredAt": "2026-04-08T00:09:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-63357fa92072e2d695e3",
+      "id": "history-4d8fea707f6a3f23f106",
       "date": "2026-04-08",
       "occurredAt": "2026-04-07T23:25:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
-      "id": "history-c9b9112d5e952fdc6f7b",
+      "id": "history-b321044179efbbbb53a6",
       "date": "2026-04-07",
       "occurredAt": "2026-04-07T05:56:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "history-16c042e41f0a68aee82a",
@@ -1225,14 +1225,14 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-d52fc3bb5c785d942c60",
+      "id": "history-fc70db9ab14da53ab154",
       "date": "2026-04-07",
       "occurredAt": "2026-04-06T15:45:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "history-f7c4aeaee0534f6f34a9",
@@ -1245,14 +1245,14 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-1c07bfbcbca0ee3841d5",
+      "id": "history-75499d8466a6833a975d",
       "date": "2026-04-07",
       "occurredAt": "2026-04-06T15:12:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
       "id": "history-c961e37bd31d8cfd9b74",
@@ -1266,14 +1266,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-4f0373308ac399aaefe8",
+      "id": "history-86e0de834f5e54a5b742",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T12:15:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
       "id": "history-cb840b65e716f01516e6",
@@ -1296,44 +1296,44 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-9575184f770671eef903",
+      "id": "history-d67500bfe552bf7f288d",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T02:17:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
-      "id": "history-bbe3f181a011f382734a",
+      "id": "history-a2aebc8872138b2ba42c",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T02:17:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-2a8e6adfcfea5c4db626",
+      "id": "history-aa21ba33885ccb14e022",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T02:17:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving responsiveness and resource use."
+      "summary": "Development source records changes involving performance."
     },
     {
-      "id": "history-27d968eff724ffd004f9",
+      "id": "history-718469199c4e31143b4a",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T02:08:59+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
       "id": "history-e81d4f3d1f8225b6178e",
@@ -1367,24 +1367,24 @@
       "summary": "Development source records changes involving import and processing workflows."
     },
     {
-      "id": "history-142c0d7efaefb6ed15c5",
+      "id": "history-c4f9c005704a9ae06762",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T09:07:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
-      "id": "history-92fa0d3a15dd703f63b4",
+      "id": "history-4f8d8dc6bc688aa7a2c3",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T08:53:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "history-af1a0dd3a0ed08a41cc3",
@@ -1397,74 +1397,74 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-1d493f62ca8dd41a68a8",
+      "id": "history-80cc77439372f61d9e6b",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T06:31:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving duplicate review."
+      "summary": "Development source records changes involving duplicate handling."
     },
     {
-      "id": "history-db39a85555fce41e667e",
+      "id": "history-434edf362d29a6266822",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T06:25:03+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
-      "id": "history-2ec07b2a22f3dc4b9735",
+      "id": "history-291160fb5432164a789d",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T05:55:19+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
-      "id": "history-27ca25cde4b9bf160c17",
+      "id": "history-1c5427d4ce1f11a71c71",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T04:49:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-8b05bf87e32c382ae790",
+      "id": "history-a5f6415cba8b9ac3c56e",
       "date": "2026-04-05",
       "occurredAt": "2026-04-05T04:49:26+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving responsiveness and resource use."
+      "summary": "Development source records changes involving performance."
     },
     {
-      "id": "history-eb8d7db209062a88e057",
+      "id": "history-d32686ca86ae5849c029",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T10:08:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-c135bab5db3278512630",
+      "id": "history-01c6fa70c65687a38cbd",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:57:10+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
       "id": "history-ebc324c217ee3d39faa4",
@@ -1477,24 +1477,24 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-cec33b837c6b300f5e7d",
+      "id": "history-c3c41a0d78ac259e05dd",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:50:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving search and filtering."
+      "summary": "Development source records changes involving finding records."
     },
     {
-      "id": "history-ad68bd64518fe70a7915",
+      "id": "history-8bd9238e2a3bb4e2df8d",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:50:41+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "crabvault-com-first-record",
@@ -1510,44 +1510,44 @@
       "occurredAt": "2026-04-04T09:46:24+00:00"
     },
     {
-      "id": "history-851ef1c536dbc31b8e6f",
+      "id": "history-3609f1cd5b26f764140e",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:46:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-4b45b2be98e32aa8a122",
+      "id": "history-e9ba467942dea487db64",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:46:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving dates and time handling."
+      "summary": "Development source records changes involving date handling."
     },
     {
-      "id": "history-ef718148cbca5d92429f",
+      "id": "history-eb5624c8f0c7819968f1",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:46:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-de617949eec9ccb20093",
+      "id": "history-ef2c6f663e9848027631",
       "date": "2026-04-04",
       "occurredAt": "2026-04-04T09:46:24+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     }
   ],
   "sourceAudit": {

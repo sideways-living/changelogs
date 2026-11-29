@@ -43,24 +43,24 @@
       "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-c16d727da7fdede0561a",
+      "id": "history-45d8cf8b356746707697",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T11:44:01+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-5a9e8e4319fc2aa609bd",
+      "id": "history-74cdc38758871ae94b54",
       "date": "2026-10-05",
       "occurredAt": "2026-10-05T11:44:01+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "labelme-app-release-0.9.31-2026-10-04",
@@ -86,14 +86,14 @@
       "summary": "Development source records changes involving installation and automatic updates."
     },
     {
-      "id": "history-d53292eff7f6734d2329",
+      "id": "history-afd68e2becbff30e1155",
       "date": "2026-10-04",
       "occurredAt": "2026-10-04T02:57:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
       "id": "history-b0373a470d6dee7c22a2",
@@ -119,24 +119,24 @@
       "occurredAt": "2026-09-04T19:21:26+00:00"
     },
     {
-      "id": "history-6974079763b052a72b12",
+      "id": "history-ecebed2481ff31cd2d5f",
       "date": "2026-09-05",
       "occurredAt": "2026-09-04T19:06:08+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
-      "id": "history-375aded799b8a914ce07",
+      "id": "history-5c5c77658377444cacfd",
       "date": "2026-09-05",
       "occurredAt": "2026-09-04T18:59:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "labelme-app-release-0.9.29-2026-09-03",
@@ -152,34 +152,34 @@
       "occurredAt": "2026-09-03T04:09:40+00:00"
     },
     {
-      "id": "history-81ee2336f9bd11d63663",
+      "id": "history-9f4c81cc4afb40901f90",
       "date": "2026-09-03",
       "occurredAt": "2026-09-03T04:05:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
-      "id": "history-6a4c69002f65b6812414",
+      "id": "history-308abf2e37311ce65bc4",
       "date": "2026-08-20",
       "occurredAt": "2026-08-19T23:46:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
-      "id": "history-29f1306a4a2c0cec1e25",
+      "id": "history-eb5c9db6691fc2170040",
       "date": "2026-08-20",
       "occurredAt": "2026-08-19T23:46:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-a06dfef016acb89a1b45",
@@ -202,24 +202,24 @@
       "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-108f9867ffff777d7df4",
+      "id": "history-f59fc4b581c890a671b4",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T06:09:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
-      "id": "history-c820174e9eeeb09459b2",
+      "id": "history-0a42f8c1958e88377303",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T06:09:58+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving backup and restoration."
+      "summary": "Development source records changes involving backup workflows."
     },
     {
       "id": "history-b484046c6b9de1685340",
@@ -232,14 +232,14 @@
       "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-9daf78bf26680cd04a24",
+      "id": "history-018ec499df6fd6b1a7db",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:55:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
       "id": "history-ae305f7d4d59ce90a423",
@@ -262,44 +262,44 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-77b255efda65a49fd958",
+      "id": "history-da802e099c6f207a7e34",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:20:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
-      "id": "history-2fa62c3f3adb9f623133",
+      "id": "history-c70aed26034803ac7742",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T05:14:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
-      "id": "history-12812267a88dc9e6c509",
+      "id": "history-166a93e949bd1d6ac76c",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T04:55:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving message handling."
+      "summary": "Development source records changes involving communication data."
     },
     {
-      "id": "history-ea662ee21e7c1aa4f459",
+      "id": "history-ec62a6175f80ccd395c3",
       "date": "2026-08-17",
       "occurredAt": "2026-08-17T04:43:00+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-71dcfcf7f48cdd0b9167",
@@ -322,34 +322,34 @@
       "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-da58c797c0e40f2cee95",
+      "id": "history-26f926244fad99b82853",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:58:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving message handling."
+      "summary": "Development source records changes involving communication data."
     },
     {
-      "id": "history-067cbbbe0170602f8d51",
+      "id": "history-fffdbb97c19bcb63b60e",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:58:39+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-7362956d4e99095bca1f",
+      "id": "history-ceb8fb6ab69e66d5a689",
       "date": "2026-08-16",
       "occurredAt": "2026-08-16T10:08:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving templates and print layout."
+      "summary": "Development source records changes involving template handling."
     },
     {
       "id": "history-909b5300dbe8357fe949",

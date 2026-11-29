@@ -7,24 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-ce0d10c176190c4013fa",
+      "id": "history-35a3ee1bd849740ce000",
       "date": "2026-09-07",
       "occurredAt": "2026-09-07T13:53:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
-      "id": "history-c7052e85df1a02c92166",
+      "id": "history-ffcb69685b1b241962bd",
       "date": "2026-09-07",
       "occurredAt": "2026-09-07T13:53:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
       "id": "history-9189a90c1a44df8fb812",
@@ -37,94 +37,94 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-abf745669764adfe4c86",
+      "id": "history-0b3622ac0e34e30100b4",
       "date": "2026-04-03",
       "occurredAt": "2026-04-03T08:35:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-748d796a19ad20fc0f31",
+      "id": "history-4f5962c71d27018ef970",
       "date": "2026-04-03",
       "occurredAt": "2026-04-03T08:35:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-3ebc935b18458fd4b5c3",
+      "id": "history-944c2f06edade4e58813",
       "date": "2026-04-03",
       "occurredAt": "2026-04-03T08:14:43+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
-      "id": "history-1476b9e66a82c7cd8cca",
+      "id": "history-d85e5c847921756a5304",
       "date": "2026-04-03",
       "occurredAt": "2026-04-03T08:12:23+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-d7ad4209ad31ae7ffd3c",
+      "id": "history-d2ac790ab4cea3136110",
       "date": "2026-03-14",
       "occurredAt": "2026-03-13T17:39:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
-      "id": "history-0d892d267e318f3b8f6d",
+      "id": "history-7bb2a3efeb57e0b5b641",
       "date": "2026-03-14",
       "occurredAt": "2026-03-13T17:39:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-093e41ed908fc9432b24",
+      "id": "history-d21898dddcd7188b3d64",
       "date": "2026-03-14",
       "occurredAt": "2026-03-13T17:39:52+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-d28c906871920226c09c",
+      "id": "history-929dbf8640bbac09aa20",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T19:02:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-abdfef9fa4621c4b2384",
+      "id": "history-501c7760b57ace38780d",
       "date": "2026-02-24",
       "occurredAt": "2026-02-23T19:02:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-7e7b8cb15fd05e13caa3",
@@ -148,24 +148,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-ff727068920322db242c",
+      "id": "history-9b5bc872b0c59f57525a",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T15:46:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-04f2c237e986c9a23e4a",
+      "id": "history-472715b6d7f4b7708c6d",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T15:46:27+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-b2a507371a70c2fc103a",
@@ -178,34 +178,34 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-c16922bc63b3143cc18b",
+      "id": "history-4275d76fdcb24e50419a",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T15:12:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-f0f610419f9ae1b19ea9",
+      "id": "history-337297fffb311771d276",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T15:12:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
-      "id": "history-9094015ee950972a477f",
+      "id": "history-a481f7d3a03733cdea4a",
       "date": "2026-02-23",
       "occurredAt": "2026-02-22T15:10:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving widgets and companion views."
+      "summary": "Development source records changes involving companion views."
     },
     {
       "id": "history-28eed1002e407aa4bfdb",
@@ -228,44 +228,44 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-0eca406a9ddc28b5c27a",
+      "id": "history-6f729118896a26350020",
       "date": "2026-02-22",
       "occurredAt": "2026-02-22T00:42:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
-      "id": "history-b8f09b94c55f7e8ae01c",
+      "id": "history-33371957ed5b534a3f7e",
       "date": "2026-02-22",
       "occurredAt": "2026-02-22T00:42:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-5cfbd844257cba78c8d3",
+      "id": "history-a994922af206a28741f6",
       "date": "2026-02-22",
       "occurredAt": "2026-02-21T23:54:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-781d3871e227cabce6bd",
+      "id": "history-e5cffbfd5c8972b30fe0",
       "date": "2026-02-22",
       "occurredAt": "2026-02-21T23:54:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-e0f5a8903a8321122fa5",
@@ -279,24 +279,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-570fe9cd17e5fca9c361",
+      "id": "history-5885f9e2174192b418aa",
       "date": "2026-02-22",
       "occurredAt": "2026-02-21T23:13:11+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-3e36c21309c274097051",
+      "id": "history-9e614d0f1a7cb08e64a6",
       "date": "2026-02-22",
       "occurredAt": "2026-02-21T23:13:11+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-7b3300386e81f39cdbf4",
@@ -309,54 +309,54 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-a0824fdcf5d03dd80346",
+      "id": "history-1b1d8e1cbf78ceb049dd",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T11:04:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
-      "id": "history-fb2aca5daa090278b7ff",
+      "id": "history-000e479e2486a9f4b7df",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T11:04:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-e84d8782ad111492f268",
+      "id": "history-54eacd43cb5411962c88",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T11:04:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-2afbdb27714e830021d3",
+      "id": "history-bacc6b665354c481a549",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T10:04:06+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
-      "id": "history-51a4212f37588199f3a5",
+      "id": "history-974a75c6cb1388e3c700",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T10:02:47+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-f4e79713a07d8abe1859",
@@ -370,54 +370,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-72d287929c6665bf21f2",
+      "id": "history-d311fc34e965530b4aba",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T01:04:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-4ea36b135174ea52730a",
+      "id": "history-99f9e6128bdd20e568f8",
       "date": "2026-02-20",
       "occurredAt": "2026-02-20T00:57:44+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-ab06ca1831727b61ed4e",
+      "id": "history-2bc30d7abde7e0ad3933",
       "date": "2026-02-19",
       "occurredAt": "2026-02-19T05:22:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-fbf3a6e7b61f7d23a2b6",
+      "id": "history-fb129042b84ffe2fd60b",
       "date": "2026-02-19",
       "occurredAt": "2026-02-19T05:22:25+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-48ea7996ed25856b41a4",
+      "id": "history-0129e9b2d26cbe66bfdd",
       "date": "2026-02-19",
       "occurredAt": "2026-02-19T04:41:45+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
       "id": "history-ce45cfdbd1e1cf8d2baa",
@@ -441,64 +441,64 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-a3b2c217bd7f9d9165f5",
+      "id": "history-5259d9ee0a0f86123005",
       "date": "2026-02-19",
       "occurredAt": "2026-02-19T03:26:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-923cca3b814d692bed28",
+      "id": "history-7f317c331b00f818fdc2",
       "date": "2026-02-19",
       "occurredAt": "2026-02-19T03:26:50+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-0ef9f35978820bc0dab6",
+      "id": "history-67ef09157de771b3f3a9",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T12:31:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-bca785fdda5020ee7410",
+      "id": "history-3a88a6cd38cf4a4a84ea",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T11:11:18+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
-      "id": "history-070deea474219f27496d",
+      "id": "history-a8da816c3e435be0c841",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T00:13:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-cd7adae856ca722b9da5",
+      "id": "history-0d2930d561a617479983",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T00:13:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-d5e87df9281bed9a8e9e",
@@ -511,24 +511,24 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-3bb1b2c5b01039e3f529",
+      "id": "history-a8f2f55a17ea89af2423",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T00:13:18+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-2cf486495b7cf8da56ee",
+      "id": "history-ff4c93171c4cb8a3602d",
       "date": "2026-02-18",
       "occurredAt": "2026-02-18T00:13:18+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
       "id": "history-aa48af1bfc58f0914648",
@@ -562,34 +562,34 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-e9251dcb83b69ef51cba",
+      "id": "history-b73cc483e50f55445a36",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T09:56:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-35b830c546bac7b5b3da",
+      "id": "history-90be6d0287c0be40f1ee",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T09:56:42+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-35db0296dba38ab28cf4",
+      "id": "history-076344d349bfa092709b",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T09:56:20+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
       "id": "history-aafa861eb50acd97fe60",
@@ -603,54 +603,54 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-8c505fdcbb76092f6819",
+      "id": "history-74aefb71e55529a1a5da",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T09:55:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-6eb78c3c2c140333fdac",
+      "id": "history-f40a07abb37ff8fec9c5",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T07:56:07+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
-      "id": "history-5dfb3314f001065de191",
+      "id": "history-b972651fa76d92394d11",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T07:41:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-c75526aad6035e098461",
+      "id": "history-05afa9ce31ec00d84c8b",
       "date": "2026-02-17",
       "occurredAt": "2026-02-17T07:41:29+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-a520f419c5b4167ac4a8",
+      "id": "history-279bbf9321788cdd9d8e",
       "date": "2026-02-17",
       "occurredAt": "2026-02-16T16:35:51+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving widgets and companion views."
+      "summary": "Development source records changes involving companion views."
     },
     {
       "id": "history-56d980cfc677a0a6cde0",
@@ -673,44 +673,44 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-8d73862dcaee53ffb736",
+      "id": "history-cb430d8b7e20ad71da93",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:59:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving timer and history workflows."
+      "summary": "Development source records changes involving timing records."
     },
     {
-      "id": "history-66063aeb5a5a21cbb048",
+      "id": "history-9cd4fc785e3c9023aa30",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:59:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-fe8b2ecd9c7b181fb4eb",
+      "id": "history-4d338d9aa3ba0a058148",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:59:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
-      "id": "history-69c72e862145611e57df",
+      "id": "history-cb279d21128daa20858a",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:59:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "g-timer-first-record",
@@ -726,54 +726,54 @@
       "occurredAt": "2026-02-16T12:57:54+00:00"
     },
     {
-      "id": "history-1cda145a31c5148e3c09",
+      "id": "history-ffc3cf07cd2124f9ede3",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:57:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-21ba427031906a63e1b1",
+      "id": "history-0f0b542f0467ade633bb",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:57:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving dates and time handling."
+      "summary": "Development source records changes involving date handling."
     },
     {
-      "id": "history-fa0d8b43696c28b21074",
+      "id": "history-3e67bca0c139f7903fdc",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:57:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-969fed196a3d5bebc0be",
+      "id": "history-91b5c876de8ee90dee1d",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:57:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     },
     {
-      "id": "history-1872be2ebcde135c632a",
+      "id": "history-d3a4ee68fa07cd72a53a",
       "date": "2026-02-16",
       "occurredAt": "2026-02-16T12:57:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     }
   ],
   "sourceAudit": {

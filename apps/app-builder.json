@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-2791130d207604e7c8a1",
+      "id": "history-d7d5084ea39b0633b0ce",
       "date": "2026-02-25",
       "occurredAt": "2026-02-25T03:02:18.034000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "history-b3c0ee2a9926932dd883",
@@ -54,14 +54,14 @@
       "occurredAt": "2026-02-25T02:58:29.617000+00:00"
     },
     {
-      "id": "history-16b7c58e9e4895d5ff94",
+      "id": "history-cb6b301e1a1917c4d8eb",
       "date": "2026-02-25",
       "occurredAt": "2026-02-25T02:58:29.617000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     }
   ],
   "sourceAudit": {

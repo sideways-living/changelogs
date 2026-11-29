@@ -81,24 +81,24 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-de4dc40b5cc3a5c51b9a",
+      "id": "history-05a92e409497b2b64497",
       "date": "2026-05-25",
       "occurredAt": "2026-05-25T02:01:49+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
-      "id": "history-f025fd2c38695bdc50ab",
+      "id": "history-7680451f6922c19d760a",
       "date": "2026-05-25",
       "occurredAt": "2026-05-25T01:52:54+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-f6e5596df4fb2d4530ea",
@@ -133,14 +133,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-829f61eaf62ae3a42896",
+      "id": "history-d84916c304c9b97536a7",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T11:26:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-e1a835bc0d7cd85ac30b",
@@ -187,54 +187,54 @@
       "occurredAt": "2026-05-20T04:31:04+00:00"
     },
     {
-      "id": "history-be691da06cf0f99c7cfd",
+      "id": "history-d87e52cffcf89a5e742e",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-31dbb1deaa0ca5acc206",
+      "id": "history-ae8030193866170900cf",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving dates and time handling."
+      "summary": "Development source records changes involving date handling."
     },
     {
-      "id": "history-60ccc97ebe301c156594",
+      "id": "history-e6b5a2ddbe3f969f0fde",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-c6f9b203154a608e57d5",
+      "id": "history-87a65c0240b5f300c56b",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving progress and task status."
+      "summary": "Development source records changes involving progress tracking."
     },
     {
-      "id": "history-85a791e6f50290970e39",
+      "id": "history-ca3cd93f1c1c0957a892",
       "date": "2026-05-20",
       "occurredAt": "2026-05-20T04:31:04+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     }
   ],
   "sourceAudit": {

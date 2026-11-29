@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-326542562ea3a0313911",
+      "id": "history-93e3a97a5dcb75cd6a05",
       "date": "2025-11-11",
       "occurredAt": "2025-11-10T22:51:51.386000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
       "id": "68f12b61294de359fc0fcaa5",
@@ -43,14 +43,14 @@
       "occurredAt": "2025-10-16T17:15:55.297000+00:00"
     },
     {
-      "id": "history-068de4422a32026c464e",
+      "id": "history-fdce00c3dab8ade45dd9",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:40:40.449000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
       "id": "68f11ec241f42cba89626c09",
@@ -79,64 +79,64 @@
       "occurredAt": "2025-10-16T16:31:01.343000+00:00"
     },
     {
-      "id": "history-58c9d09d98c52fc80a9d",
+      "id": "history-664a9198749d8353ea69",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:27:06.973000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving merchant and location records."
+      "summary": "Development source records changes involving business records."
     },
     {
-      "id": "history-de7f21e57ccc9987a0fd",
+      "id": "history-e5b490010929af401e9f",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:27:06.973000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-eb477a3708d0161f96ee",
+      "id": "history-96a9f12da34d9c93899a",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:21:50.596000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-8b405a29f6e719446aab",
+      "id": "history-3afdc5fd508d1338376e",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:19:54.968000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving accessibility and readability."
+      "summary": "Development source records changes involving accessibility."
     },
     {
-      "id": "history-4a5ea0634bf396ee82c3",
+      "id": "history-ebfe73762d6f69f28d2c",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T16:05:20.720000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving text recognition and extraction."
+      "summary": "Development source records changes involving document text processing."
     },
     {
-      "id": "history-7822b46803d5e2ec2b2d",
+      "id": "history-7d0f8afeeee8a98cc100",
       "date": "2025-10-17",
       "occurredAt": "2025-10-16T15:54:25.388000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "68f114c4bf2ae2f52ac8d885",
@@ -163,14 +163,14 @@
       "detailStatus": "not-retained"
     },
     {
-      "id": "history-ae5768fee8eed40d1d55",
+      "id": "history-fc7cdee72a67defe294b",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T05:47:12.944000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
       "id": "history-12f4a32467e3ba567a82",
@@ -183,34 +183,34 @@
       "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-3fe1fb4c04ffb2b63853",
+      "id": "history-c9c3200b2802bd3e7e19",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:41:49.630000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
-      "id": "history-ec3eb51fe0e29523bdff",
+      "id": "history-07442c0d27e85b7c5eca",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:30:08.013000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving data entry and editing."
+      "summary": "Development source records changes involving data entry."
     },
     {
-      "id": "history-252f97105769ba41e68b",
+      "id": "history-387ad87680124d320f1b",
       "date": "2025-10-02",
       "occurredAt": "2025-10-02T04:23:02.570000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "68dd9a8ec51f7945d97070aa",

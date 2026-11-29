@@ -59,34 +59,34 @@
       "occurredAt": "2026-05-22T16:09:22+00:00"
     },
     {
-      "id": "history-39cf99799fbadf4d2114",
+      "id": "history-7a4f68618113181c0a82",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
-      "id": "history-033d4285d51df7bb4a22",
+      "id": "history-02799b5b8e567a9817e5",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving message handling."
+      "summary": "Development source records changes involving communication data."
     },
     {
-      "id": "history-5442477f288fd04e1003",
+      "id": "history-64e85c48ced5d3ea2b0b",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T16:07:32+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
       "id": "history-843873946d5cd32044c7",
@@ -99,14 +99,14 @@
       "summary": "Development source records changes involving dashboard and app views."
     },
     {
-      "id": "history-c798fd72f7d5f4062a19",
+      "id": "history-c82ac945c94a24de02bd",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T15:59:09+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "box-check-first-record",

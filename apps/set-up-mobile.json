@@ -17,14 +17,14 @@
       "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-18a4ea0838499113c750",
+      "id": "history-d458cec41b51dc716f93",
       "date": "2026-03-15",
       "occurredAt": "2026-03-15T08:55:57.136000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "69b6732ff715c18289c75ad9",
@@ -66,14 +66,14 @@
       "occurredAt": "2026-03-15T08:45:02.742000+00:00"
     },
     {
-      "id": "history-911799eb50bcb857601f",
+      "id": "history-d4b40a46d422a68e4679",
       "date": "2026-03-15",
       "occurredAt": "2026-03-15T08:43:52.577000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "69b66b43771c9e92839da18a",

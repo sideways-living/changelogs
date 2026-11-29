@@ -7,24 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-607205059a28a7a5dcea",
+      "id": "history-ece7778bf278f818da6b",
       "date": "2026-08-05",
       "occurredAt": "2026-08-04T20:57:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
-      "id": "history-2636072508f991801c6d",
+      "id": "history-9623664a7d29f4272f64",
       "date": "2026-08-05",
       "occurredAt": "2026-08-04T20:57:34+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving optional Pro features."
+      "summary": "Development source records changes involving optional upgrade options."
     },
     {
       "id": "history-6896d8604bf6e1bc1e3e",
@@ -37,24 +37,24 @@
       "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-a497f15a701bb70cb86c",
+      "id": "history-2d19f0f2ece7bedbd5ea",
       "date": "2026-08-05",
       "occurredAt": "2026-08-04T20:04:15+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving accessibility and readability."
+      "summary": "Development source records changes involving accessibility."
     },
     {
-      "id": "history-766d8d6d7cf7f41fc692",
+      "id": "history-b81df02fb43520365d3c",
       "date": "2026-08-05",
       "occurredAt": "2026-08-04T19:33:10+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "app-pilot-first-record",

@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-d69944bad8236b135822",
+      "id": "history-97b17ca458288b9c9ec0",
       "date": "2026-11-29",
       "occurredAt": "2026-11-28T17:25:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
       "id": "history-3b32558dc085f377781d",
@@ -27,14 +27,14 @@
       "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-69636ebfa92276d5796a",
+      "id": "history-9228fb2201793b3c9ecd",
       "date": "2026-11-29",
       "occurredAt": "2026-11-28T17:25:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-cc2edd85af7071683655",
@@ -99,14 +99,14 @@
       "occurredAt": "2026-11-21T00:25:52+00:00"
     },
     {
-      "id": "history-492245c6ae7cbf0dab95",
+      "id": "history-e1fea8d8823aee1fa57a",
       "date": "2026-11-21",
       "occurredAt": "2026-11-21T00:19:40+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "history-f3dc663bfd741c25b6fc",
@@ -129,34 +129,34 @@
       "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-f23f231fd62a3dc9b2af",
+      "id": "history-b26fc1e1566b4ed7b189",
       "date": "2026-11-21",
       "occurredAt": "2026-11-20T23:40:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving message handling."
+      "summary": "Development source records changes involving communication data."
     },
     {
-      "id": "history-aea3eff646f97bedb1cc",
+      "id": "history-ec0613e0e9b0aaaad116",
       "date": "2026-11-21",
       "occurredAt": "2026-11-20T23:40:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
-      "id": "history-17c94e54563512e771ed",
+      "id": "history-f3dcb68feaef2b9bfe35",
       "date": "2026-11-21",
       "occurredAt": "2026-11-20T23:40:22+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving status feedback and recovery."
+      "summary": "Development source records changes involving status feedback."
     },
     {
       "id": "47da767ebea6ee41b21f8cd757755c34a480a0f9",
@@ -182,44 +182,44 @@
       "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-29dc5acbed7a89da3dd3",
+      "id": "history-a89683a972a384a4aa9c",
       "date": "2026-11-20",
       "occurredAt": "2026-11-19T17:06:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving backup and restoration."
+      "summary": "Development source records changes involving backup workflows."
     },
     {
-      "id": "history-3b1fa7c71b3928755514",
+      "id": "history-4a9f9866b115a0fcf66f",
       "date": "2026-11-20",
       "occurredAt": "2026-11-19T17:06:17+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
-      "id": "history-333a6f2ef939ac7795bf",
+      "id": "history-5c25a6458a1531fa1bef",
       "date": "2026-11-18",
       "occurredAt": "2026-11-17T16:50:37+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving alerts and reminders."
+      "summary": "Development source records changes involving alert handling."
     },
     {
-      "id": "history-e4d35b7e6f608147cbe2",
+      "id": "history-5afe62e14fa2fcfcad17",
       "date": "2026-11-16",
       "occurredAt": "2026-11-15T19:33:05+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-b18f6e1bd2cfd2501505",
@@ -242,14 +242,14 @@
       "summary": "Development source records changes involving image handling."
     },
     {
-      "id": "history-0e44d5bfae689e1e8987",
+      "id": "history-01aa0036ba1b6ab8d084",
       "date": "2026-11-16",
       "occurredAt": "2026-11-15T18:26:14+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving cards and wallet records."
+      "summary": "Development source records changes involving card records."
     },
     {
       "id": "wallet-first-record",

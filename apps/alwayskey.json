@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-3ac317cc57dcbb7f10b9",
+      "id": "history-08109ab2307d704fb169",
       "date": "2026-11-10",
       "occurredAt": "2026-11-09T14:42:46+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving accessibility and readability."
+      "summary": "Development source records changes involving accessibility."
     },
     {
       "id": "history-a070182e53e53d691561",
@@ -27,14 +27,14 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-74aecdc26ed768d37ec3",
+      "id": "history-80bf275b512b13474057",
       "date": "2026-10-22",
       "occurredAt": "2026-10-21T14:29:02+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
       "id": "alwayskey-first-record",

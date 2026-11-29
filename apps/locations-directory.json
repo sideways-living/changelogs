@@ -59,14 +59,14 @@
       "occurredAt": "2026-04-22T08:21:59.738000+00:00"
     },
     {
-      "id": "history-9ff3978d9219baf079a3",
+      "id": "history-efc007f05142eaddb36e",
       "date": "2026-04-22",
       "occurredAt": "2026-04-22T08:15:58.881000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving maps and location handling."
+      "summary": "Development source records changes involving location data."
     },
     {
       "id": "69e8739d7139264fd77d2967",
@@ -82,14 +82,14 @@
       "occurredAt": "2026-04-22T07:07:09.128000+00:00"
     },
     {
-      "id": "history-5fc5efffd9687d61dc1b",
+      "id": "history-7aaa0afac1d9093dac3e",
       "date": "2026-04-22",
       "occurredAt": "2026-04-22T07:02:21.339000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving merchant and location records."
+      "summary": "Development source records changes involving business records."
     },
     {
       "id": "69e223c62e8b74dd9b564ad0",
@@ -115,24 +115,24 @@
       "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-22917a3ce0da0b14ff81",
+      "id": "history-f5b447c021978b9d4ea0",
       "date": "2026-04-17",
       "occurredAt": "2026-04-17T11:48:10.589000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving document management."
+      "summary": "Development source records changes involving document organization."
     },
     {
-      "id": "history-67283992033c7f0494cf",
+      "id": "history-2f8f34a6aafbad4d2d15",
       "date": "2026-04-17",
       "occurredAt": "2026-04-17T11:48:10.589000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving merchant and location records."
+      "summary": "Development source records changes involving business records."
     },
     {
       "id": "history-47b04edcc7da04ac3850",

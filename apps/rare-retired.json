@@ -7,24 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-893730c0478807d75fb6",
+      "id": "history-6af710b9f767be0b4448",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T18:33:35.987000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
-      "id": "history-12886bb8646050878bab",
+      "id": "history-f38dfc2cf76a45234b60",
       "date": "2026-05-23",
       "occurredAt": "2026-05-22T18:23:24.266000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
       "id": "6a109ec7a8ad7d2040121749",

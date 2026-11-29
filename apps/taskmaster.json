@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-0d967c1a37ea68e413f7",
+      "id": "history-cf373c3ababe61b29a58",
       "date": "2025-12-06",
       "occurredAt": "2025-12-05T18:47:55.812000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "69332485da78d4f77e851745",
@@ -92,14 +92,14 @@
       "occurredAt": "2025-12-03T10:55:09.128000+00:00"
     },
     {
-      "id": "history-f15ad3498529f9b518ff",
+      "id": "history-b94b756d650c4ec108f1",
       "date": "2025-12-03",
       "occurredAt": "2025-12-03T10:46:26.359000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving profiles and contacts."
+      "summary": "Development source records changes involving profile records."
     },
     {
       "id": "693011c578f3581d0a75c58f",

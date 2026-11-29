@@ -20,14 +20,14 @@
       "occurredAt": "2026-04-09T22:54:30.795000+00:00"
     },
     {
-      "id": "history-518b8a64ded06f176010",
+      "id": "history-6338cbcae6ea8ce719c3",
       "date": "2026-04-10",
       "occurredAt": "2026-04-09T22:52:19.022000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving app settings."
+      "summary": "Development source records changes involving settings."
     },
     {
       "id": "history-0b76f9ac7ef38dff63ad",
@@ -73,14 +73,14 @@
       "summary": "Development source records changes involving account access."
     },
     {
-      "id": "history-952323127f79ce8aa740",
+      "id": "history-cc671a3ae7d28caf1ea1",
       "date": "2026-04-06",
       "occurredAt": "2026-04-06T13:57:07.373000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving backup and restoration."
+      "summary": "Development source records changes involving backup workflows."
     },
     {
       "id": "69d3bb3319e2950a75fc2e6a",

@@ -7,24 +7,24 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-8f21e5eb4af6d6ecde9e",
+      "id": "history-76b5f242beff2951ac11",
       "date": "2026-11-30",
       "occurredAt": "2026-11-29T17:20:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
-      "id": "history-2934a176b61851070af9",
+      "id": "history-7d4ebc16a78424cfd141",
       "date": "2026-11-30",
       "occurredAt": "2026-11-29T17:20:56+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving history and activity tracking."
+      "summary": "Development source records changes involving record history."
     },
     {
       "id": "history-9ec510c16ad8e32bf21a",
@@ -37,34 +37,34 @@
       "summary": "Development source records changes involving orders and delivery tracking."
     },
     {
-      "id": "history-3041a794c4c7b10363c5",
+      "id": "history-50658617f5a2dd5ac2b4",
       "date": "2026-11-29",
       "occurredAt": "2026-11-28T16:32:15+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving reports, printing and exports."
+      "summary": "Development source records changes involving document output."
     },
     {
-      "id": "history-2a40e7329983e03e07b4",
+      "id": "history-610e2d3c0b062e5c13b3",
       "date": "2026-11-28",
       "occurredAt": "2026-11-28T11:55:30+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving permission controls."
+      "summary": "Development source records changes involving permission handling."
     },
     {
-      "id": "history-128ce27108f1a2af40f7",
+      "id": "history-938ebf7a5f68ac2a4300",
       "date": "2026-11-28",
       "occurredAt": "2026-11-28T11:55:30+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "history-a4966fac5a98618c23d6",
@@ -77,14 +77,14 @@
       "summary": "Development source records changes involving review and cleanup workflows."
     },
     {
-      "id": "history-9b2ff41434b13e37493b",
+      "id": "history-bd4d2a7bba173e92dc7c",
       "date": "2026-11-27",
       "occurredAt": "2026-11-26T23:52:03+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving device synchronization."
+      "summary": "Development source records changes involving synchronization."
     },
     {
       "id": "history-072191170a84f7d9c6d8",
@@ -123,14 +123,14 @@
       "occurredAt": "2026-11-19T07:13:22+00:00"
     },
     {
-      "id": "history-8eb7faff07af300485ec",
+      "id": "history-9424a62ecdf197a15e31",
       "date": "2026-11-19",
       "occurredAt": "2026-11-19T05:21:53+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     },
     {
       "id": "ad7970fd6083e557ae19409fab72a3fa47bcfc33",

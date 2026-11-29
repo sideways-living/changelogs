@@ -7,14 +7,14 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
-      "id": "history-c78ce278f043aa8617a0",
+      "id": "history-f44aad6628f0f25ebf97",
       "date": "2026-01-06",
       "occurredAt": "2026-01-05T13:29:19.571000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "695bbc2fbcdc5fa8c7ebe564",
@@ -53,14 +53,14 @@
       "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-14d0adb63c7090bdcb0a",
+      "id": "history-28fa1d47bd6af7de9422",
       "date": "2026-01-06",
       "occurredAt": "2026-01-05T13:23:07.694000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
       "id": "695af2cc62469c018bab0934",

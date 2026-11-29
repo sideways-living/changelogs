@@ -17,14 +17,14 @@
       "summary": "Development source records changes involving connections and collection status."
     },
     {
-      "id": "history-4d943363e21fc358a0c0",
+      "id": "history-a6257a43a9f0f679a4c2",
       "date": "2026-05-06",
       "occurredAt": "2026-05-05T22:45:16.269000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
       "id": "history-87159a06bf2bfdd0d216",
@@ -48,14 +48,14 @@
       "summary": "Development source records changes involving voucher management."
     },
     {
-      "id": "history-dda42301ac6a45921403",
+      "id": "history-519f1a40b00d6de70452",
       "date": "2026-05-06",
       "occurredAt": "2026-05-05T21:48:15.202000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "history-f886b071908f6bb8d873",
@@ -68,24 +68,24 @@
       "summary": "Development source records changes involving visual presentation."
     },
     {
-      "id": "history-3a4875dc2fd67e4420de",
+      "id": "history-182d2116236964e6b74e",
       "date": "2026-05-05",
       "occurredAt": "2026-05-05T13:16:38.506000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving navigation and page layout."
+      "summary": "Development source records changes involving navigation."
     },
     {
-      "id": "history-331d35835d6794bd2f44",
+      "id": "history-e76f47984efc6f96bf9e",
       "date": "2026-05-05",
       "occurredAt": "2026-05-05T13:15:28.049000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving sharing and file transfer."
+      "summary": "Development source records changes involving content handling."
     },
     {
       "id": "69f9ddc9f3cf87c8384b5092-first-record",
@@ -121,14 +121,14 @@
       "summary": "Development source records changes involving voucher management."
     },
     {
-      "id": "history-315ef0127295c9bf0497",
+      "id": "history-1f3ee617959f435e0c5b",
       "date": "2026-05-05",
       "occurredAt": "2026-05-05T12:12:33.046000+00:00",
       "kind": "development",
       "version": null,
       "changes": [],
       "sourceSummary": true,
-      "summary": "Development source records changes involving private storage and vault access."
+      "summary": "Development source records changes involving protected storage."
     }
   ],
   "sourceAudit": {
