@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "2c97a87e8e789575f3e8328f7fb3a04968f253f76edc100fd335610b4d5ad8ac",
+  "feedRevision": "57410c1941bb79a256c78520b386cf4b98197bac2aafaa836b8346726a2b3761",
   "apps": [
     {
       "id": "alwayskey",
@@ -12611,6 +12611,18 @@
             {
               "category": "fix",
               "text": "Developed clearer deleted-document recovery, with loading and error states, guarded restore actions and navigation back to recovered documents."
+            }
+          ]
+        },
+        {
+          "id": "independent-bounded-recovery-20261130",
+          "date": "2026-11-30",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Added bounded recovery waits and tested lost-response reconciliation without automatic reset retries. Live recovery delivery remains unavailable."
             }
           ]
         }
