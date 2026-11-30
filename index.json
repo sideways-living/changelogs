@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "9f8372288f237b189717f8a6713d4c153374e2e132ec320e05c296af6694b4bf",
+  "feedRevision": "8a7e2a5289ff991fcd905e33b724c25182b838c48f58f0300697a71c89099235",
   "apps": [
     {
       "id": "alwayskey",
@@ -9252,6 +9252,10 @@
             {
               "category": "new",
               "text": "Added a Payslips profile module with employment summaries, a responsive 12-month history and multi-file import."
+            },
+            {
+              "category": "new",
+              "text": "Added a Payslip OCR decode family for employer, annual income, YTD income and job position fields."
             },
             {
               "category": "fix",
