@@ -1586,6 +1586,18 @@
           "text": "Prepared configurable recovery-email delivery and private failure diagnostics. Sending remains disabled pending sender setup."
         }
       ]
+    },
+    {
+      "id": "independent-synthetic-mail-attempts-20261201",
+      "date": "2026-12-01",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Prepared durable recovery-mail attempt tracking and tested reconciliation without duplicate sends in isolated fixtures. Live delivery remains disabled."
+        }
+      ]
     }
   ],
   "sourceAudit": {
