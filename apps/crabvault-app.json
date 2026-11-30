@@ -2154,6 +2154,10 @@
           "text": "Added a Payslips profile module with employment summaries, a responsive 12-month history and multi-file import."
         },
         {
+          "category": "new",
+          "text": "Added a Payslip OCR decode family for employer, annual income, YTD income and job position fields."
+        },
+        {
           "category": "fix",
           "text": "Newer payslips replace the current monthly link while every encrypted version remains available."
         }
