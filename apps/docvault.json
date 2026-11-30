@@ -1574,6 +1574,18 @@
           "text": "Added bounded recovery waits and tested lost-response reconciliation without automatic reset retries. Live recovery delivery remains unavailable."
         }
       ]
+    },
+    {
+      "id": "independent-recovery-mail-candidate-20261130",
+      "date": "2026-11-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Prepared configurable recovery-email delivery and private failure diagnostics. Sending remains disabled pending sender setup."
+        }
+      ]
     }
   ],
   "sourceAudit": {
