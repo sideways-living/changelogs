@@ -2141,6 +2141,23 @@
       "changes": [],
       "sourceSummary": true,
       "summary": "Development source records changes involving protected storage."
+    },
+    {
+      "id": "crabvault-development-2026-12-01-payslips",
+      "date": "2026-12-01",
+      "occurredAt": "2026-11-30T22:14:33Z",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added a Payslips profile module with employment summaries, a responsive 12-month history and multi-file import."
+        },
+        {
+          "category": "fix",
+          "text": "Newer payslips replace the current monthly link while every encrypted version remains available."
+        }
+      ]
     }
   ],
   "sourceAudit": {
