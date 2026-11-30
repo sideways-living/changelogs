@@ -2162,6 +2162,42 @@
           "text": "Newer payslips replace the current monthly link while every encrypted version remains available."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-01-deferred-ocr",
+      "date": "2026-12-01",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added an encrypted Add Only and OCR Later path with a persistent processing queue for unrecognised documents."
+        },
+        {
+          "category": "performance",
+          "text": "Unknown document families can now be attached without waiting for initial OCR, while recognised documents retain immediate review."
+        },
+        {
+          "category": "new",
+          "text": "Added structured weekly, fortnightly and monthly pay periods to Payslips."
+        },
+        {
+          "category": "fix",
+          "text": "Deferred files remain encrypted and queued after reopening without applying unreviewed details to a profile."
+        },
+        {
+          "category": "new",
+          "text": "Saved banking-module cards now appear once in the profile's general Cards section."
+        },
+        {
+          "category": "ui",
+          "text": "Identification rows now show compact document previews with details and actions behind a disclosure control."
+        },
+        {
+          "category": "fix",
+          "text": "Deleting identification now removes linked document-only values while retaining the profile-creation name and date of birth."
+        }
+      ]
     }
   ],
   "sourceAudit": {
