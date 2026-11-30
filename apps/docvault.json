@@ -1562,6 +1562,18 @@
           "text": "Developed clearer deleted-document recovery, with loading and error states, guarded restore actions and navigation back to recovered documents."
         }
       ]
+    },
+    {
+      "id": "independent-bounded-recovery-20261130",
+      "date": "2026-11-30",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Added bounded recovery waits and tested lost-response reconciliation without automatic reset retries. Live recovery delivery remains unavailable."
+        }
+      ]
     }
   ],
   "sourceAudit": {
