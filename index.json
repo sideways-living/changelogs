@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "34f78ef52365e29cf0d59a7c44335800404f6f2ab16edaca023ca637e0f43a1b",
+  "feedRevision": "9f8372288f237b189717f8a6713d4c153374e2e132ec320e05c296af6694b4bf",
   "apps": [
     {
       "id": "alwayskey",
@@ -9241,6 +9241,23 @@
           "changes": [],
           "sourceSummary": true,
           "summary": "Development source records changes involving protected storage."
+        },
+        {
+          "id": "crabvault-development-2026-12-01-payslips",
+          "date": "2026-12-01",
+          "occurredAt": "2026-11-30T22:14:33Z",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "new",
+              "text": "Added a Payslips profile module with employment summaries, a responsive 12-month history and multi-file import."
+            },
+            {
+              "category": "fix",
+              "text": "Newer payslips replace the current monthly link while every encrypted version remains available."
+            }
+          ]
         }
       ],
       "sourceAudit": {
