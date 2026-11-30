@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "57410c1941bb79a256c78520b386cf4b98197bac2aafaa836b8346726a2b3761",
+  "feedRevision": "34f78ef52365e29cf0d59a7c44335800404f6f2ab16edaca023ca637e0f43a1b",
   "apps": [
     {
       "id": "alwayskey",
@@ -12623,6 +12623,18 @@
             {
               "category": "fix",
               "text": "Added bounded recovery waits and tested lost-response reconciliation without automatic reset retries. Live recovery delivery remains unavailable."
+            }
+          ]
+        },
+        {
+          "id": "independent-recovery-mail-candidate-20261130",
+          "date": "2026-11-30",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "new",
+              "text": "Prepared configurable recovery-email delivery and private failure diagnostics. Sending remains disabled pending sender setup."
             }
           ]
         }
