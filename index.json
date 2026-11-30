@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "d1655d5074a57c6c33247ed5063670604d5b1b46b8aea482df08c1df8a7fa624",
+  "feedRevision": "9cb8dcd9d313ce0353bc7df9a6235690b86c674278b922f09443edc9e612b6a2",
   "apps": [
     {
       "id": "alwayskey",
@@ -12692,6 +12692,18 @@
             {
               "category": "new",
               "text": "Prepared configurable recovery-email delivery and private failure diagnostics. Sending remains disabled pending sender setup."
+            }
+          ]
+        },
+        {
+          "id": "independent-synthetic-mail-attempts-20261201",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Prepared durable recovery-mail attempt tracking and tested reconciliation without duplicate sends in isolated fixtures. Live delivery remains disabled."
             }
           ]
         }
