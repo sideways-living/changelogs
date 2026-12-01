@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "dd66db353e3993910930a7f25d6530ee246a0485b49ec585a85272435c042fb5",
+  "feedRevision": "34b6bea53dc41418de7f8baad081de153b8aad3d7bf10d5132eacf8ae78d84a8",
   "apps": [
     {
       "id": "alwayskey",
@@ -9296,6 +9296,30 @@
             {
               "category": "fix",
               "text": "Deleting identification now removes linked document-only values while retaining the profile-creation name and date of birth."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-02-multiple-payslip-jobs",
+          "date": "2026-12-02",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "new",
+              "text": "Added separate Payslips collections for people with second, third or later jobs."
+            },
+            {
+              "category": "ui",
+              "text": "Each job now has its own expandable employment summary, upload action and 12-month payslip history."
+            },
+            {
+              "category": "fix",
+              "text": "Payslip imports retain their selected job through review, encrypted save and reopen."
+            },
+            {
+              "category": "fix",
+              "text": "Existing single-job payslip records migrate without losing summary values or encrypted file links."
             }
           ]
         }
