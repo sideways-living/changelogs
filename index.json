@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "9cb8dcd9d313ce0353bc7df9a6235690b86c674278b922f09443edc9e612b6a2",
+  "feedRevision": "dd66db353e3993910930a7f25d6530ee246a0485b49ec585a85272435c042fb5",
   "apps": [
     {
       "id": "alwayskey",
@@ -12704,6 +12704,18 @@
             {
               "category": "fix",
               "text": "Prepared durable recovery-mail attempt tracking and tested reconciliation without duplicate sends in isolated fixtures. Live delivery remains disabled."
+            }
+          ]
+        },
+        {
+          "id": "independent-durable-synthetic-recovery-20261201",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Connected isolated recovery-email requests to durable attempts, preserving account ownership and preventing duplicate callback delivery. Live delivery remains disabled."
             }
           ]
         }
