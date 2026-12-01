@@ -2198,6 +2198,30 @@
           "text": "Deleting identification now removes linked document-only values while retaining the profile-creation name and date of birth."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-02-multiple-payslip-jobs",
+      "date": "2026-12-02",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Added separate Payslips collections for people with second, third or later jobs."
+        },
+        {
+          "category": "ui",
+          "text": "Each job now has its own expandable employment summary, upload action and 12-month payslip history."
+        },
+        {
+          "category": "fix",
+          "text": "Payslip imports retain their selected job through review, encrypted save and reopen."
+        },
+        {
+          "category": "fix",
+          "text": "Existing single-job payslip records migrate without losing summary values or encrypted file links."
+        }
+      ]
     }
   ],
   "sourceAudit": {
