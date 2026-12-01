@@ -1598,6 +1598,18 @@
           "text": "Prepared durable recovery-mail attempt tracking and tested reconciliation without duplicate sends in isolated fixtures. Live delivery remains disabled."
         }
       ]
+    },
+    {
+      "id": "independent-durable-synthetic-recovery-20261201",
+      "date": "2026-12-01",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Connected isolated recovery-email requests to durable attempts, preserving account ownership and preventing duplicate callback delivery. Live delivery remains disabled."
+        }
+      ]
     }
   ],
   "sourceAudit": {
