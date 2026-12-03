@@ -2258,6 +2258,22 @@
           "text": "Fixed a macOS crash that could occur when accessibility tools inspected the read-only employer field in the payslip editor."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-04-accessibility-container-hardening",
+      "date": "2026-12-04",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Removed recursive synthesized accessibility containers across profile, banking, document, relay, reminder, import and payslip views after a repeat macOS crash."
+        },
+        {
+          "category": "fix",
+          "text": "Added an app-wide release check that prevents recursive child-combining and child-containing accessibility modifiers from returning."
+        }
+      ]
     }
   ],
   "sourceAudit": {
