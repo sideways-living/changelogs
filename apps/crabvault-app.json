@@ -2274,6 +2274,22 @@
           "text": "Added an app-wide release check that prevents recursive child-combining and child-containing accessibility modifiers from returning."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-04-identity-png-previews",
+      "date": "2026-12-04",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Added identity documents now show a proportional preview beside the document type in the collapsed profile row."
+        },
+        {
+          "category": "fix",
+          "text": "Renderable identity sources now produce a dependable PNG thumbnail while the encrypted original remains unchanged."
+        }
+      ]
     }
   ],
   "sourceAudit": {
