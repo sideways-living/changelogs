@@ -2222,6 +2222,30 @@
           "text": "Existing single-job payslip records migrate without losing summary values or encrypted file links."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-03-payslip-actions",
+      "date": "2026-12-03",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Saved payslips can now be reassigned to the correct month, year and job without importing the encrypted file again."
+        },
+        {
+          "category": "ui",
+          "text": "Expanded job collections provide consistent open, edit and delete actions for every saved payslip."
+        },
+        {
+          "category": "fix",
+          "text": "Confirmed payslip deletion removes its encrypted file, links and file-derived provenance without affecting other payslips."
+        },
+        {
+          "category": "fix",
+          "text": "Edited pay periods and job assignments persist through encrypted save and reopen."
+        }
+      ]
     }
   ],
   "sourceAudit": {
