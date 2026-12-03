@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "36d6111f30783ecbf34935ae77ca389a8f78c1b9c09d16916bf792a6e2385a93",
+  "feedRevision": "8d93196216fde34431efe8d6b70e6dde1312e9b6779af7f46660401072d80762",
   "apps": [
     {
       "id": "alwayskey",
@@ -9344,6 +9344,18 @@
             {
               "category": "fix",
               "text": "Edited pay periods and job assignments persist through encrypted save and reopen."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-04-accessibility-crash",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Fixed a macOS crash that could occur when accessibility tools inspected the read-only employer field in the payslip editor."
             }
           ]
         }
