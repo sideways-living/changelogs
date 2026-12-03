@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "967ce827285905c4281de300fd7f5c546ffd83fd7290bcdabbae47f0ee659a03",
+  "feedRevision": "5d121b86768881549e8ed932a81f0b8b0e1a3495a4f7f09d76ecddf8fa5696c1",
   "apps": [
     {
       "id": "alwayskey",
@@ -9388,6 +9388,22 @@
             {
               "category": "fix",
               "text": "Renderable identity sources now produce a dependable PNG thumbnail while the encrypted original remains unchanged."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-04-identification-deletion-crash",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Deleting an identification document no longer crashes while its linked fields, images and sourced profile values are removed."
+            },
+            {
+              "category": "fix",
+              "text": "Identification deletion now preserves unrelated profile tiles and values after the encrypted vault is reopened."
             }
           ]
         }
