@@ -2246,6 +2246,18 @@
           "text": "Edited pay periods and job assignments persist through encrypted save and reopen."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-04-accessibility-crash",
+      "date": "2026-12-04",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Fixed a macOS crash that could occur when accessibility tools inspected the read-only employer field in the payslip editor."
+        }
+      ]
     }
   ],
   "sourceAudit": {
