@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "5d121b86768881549e8ed932a81f0b8b0e1a3495a4f7f09d76ecddf8fa5696c1",
+  "feedRevision": "262f60b982f2a0785d3089d600ca1dc4600eea3ff36c7a3a40dc53609277f3ea",
   "apps": [
     {
       "id": "alwayskey",
@@ -40170,6 +40170,217 @@
         "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=TemplateParty%20access",
         "relatedProductId": null
       }
+    },
+    {
+      "id": "rental-ledger",
+      "name": "tenancy.site",
+      "historyStatus": "complete",
+      "recordedFrom": "2026-12-01",
+      "commencedAt": "2026-12-01",
+      "coverageNote": "History begins with the creation of this project. Development milestones precede the verified hosted beta release on 4 December 2026.",
+      "product": {
+        "informationPath": "/Products/rental-ledger",
+        "summary": "A rental ledger for tenancy records, payment allocation, spreadsheet deposits and portrait A4 statements.",
+        "accessStatus": "beta",
+        "accessLabel": "Open tenancy.site",
+        "accessUrl": "https://tenancy.site",
+        "requestAccessUrl": null,
+        "gettingStarted": [
+          "Open https://tenancy.site and sign in with your existing account, or create an account.",
+          "Create an account, configure your agency and colours in Settings, then add a tenancy and its rent and bond details.",
+          "Record payments or import CSV/XLSX deposits, review allocations, then export a dated A4 ledger."
+        ]
+      },
+      "entries": [
+        {
+          "id": "rental-ledger-0.2.8",
+          "date": "2026-12-04",
+          "kind": "release",
+          "version": "0.2.8",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Use tenancy.site securely in your browser with your existing ledger account and saved settings."
+            },
+            {
+              "category": "ui",
+              "text": "The Mac launcher opens tenancy.site after migration, and retired local tabs cannot change an outdated ledger copy."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.7",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": "0.2.7",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Dates use DD/MM/YYYY consistently in forms, ledgers, rent schedules, saved statements, release history and PDF output."
+            },
+            {
+              "category": "ui",
+              "text": "Rent workbook dates use the same format, while date entry validates real calendar dates."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.6",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": "0.2.6",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Show one received date per payment in ledger rows, receipts and entry forms."
+            },
+            {
+              "category": "fix",
+              "text": "Use received dates consistently for statement visibility, receipt order, payment balances and spreadsheet duplicate checks."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.5",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": "0.2.5",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Rent rows show a one-month due period and full or part payment amounts in the ledger and PDF."
+            },
+            {
+              "category": "ui",
+              "text": "Smaller fonts and a wider details column keep statements compact and readable; saved notes remain available in Details and PDF notes."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.4",
+          "date": "2026-12-04",
+          "kind": "development",
+          "version": "0.2.4",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Add deposits manually with a note and choose Rent, Bond or Deposit allocation; deposit allocations also work in mapped spreadsheet imports."
+            },
+            {
+              "category": "new",
+              "text": "Download and preview account backups in Settings, then restore missing tenant ledgers with their payments, reversals, events and saved statements."
+            },
+            {
+              "category": "new",
+              "text": "Recover agency branding and settings into an empty account, with conflict checks that protect existing records."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.3",
+          "date": "2026-12-02",
+          "kind": "development",
+          "version": "0.2.3",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "The app is now named tenancy.site across its interface, login and exported documents."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.2",
+          "date": "2026-12-02",
+          "kind": "development",
+          "version": "0.2.2",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Download a tenant-specific XLSX payment workbook with expected rent dates, tenancy details and payment-entry columns."
+            },
+            {
+              "category": "new",
+              "text": "Upload completed rent workbooks, review new receipts and safely skip blank or already-recorded payments."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.1",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": "0.2.1",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Manage agency details, receipt preferences and statement options together on a dedicated Settings page."
+            },
+            {
+              "category": "new",
+              "text": "Choose eight coordinated palettes or custom colours, independently for the app and PDF statements."
+            },
+            {
+              "category": "ui",
+              "text": "Preview colour choices and keep text readable with automatic foreground contrast."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.1.3",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": "0.1.3",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Set up a shared agency profile with logo, address and contact details for every ledger and receipt."
+            },
+            {
+              "category": "new",
+              "text": "Save dated statements under tenant names and find and reopen them from the ledger library."
+            },
+            {
+              "category": "ui",
+              "text": "Align PDF tables to matching edges and use smaller transaction text."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.1.2",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": "0.1.2",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Read compact A4 statements with a smaller summary, crisp embedded fonts and two-line payment rows."
+            },
+            {
+              "category": "new",
+              "text": "Add dated warnings, notices and inspections as clearly labelled non-financial ledger entries."
+            },
+            {
+              "category": "new",
+              "text": "Add an agency name and logo to statements, with reserved logo space in the header."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.1.1",
+          "date": "2026-12-01",
+          "kind": "development",
+          "version": "0.1.1",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Manage tenancies, allocate payments, track rent changes and reversals, and export A4 ledgers."
+            },
+            {
+              "category": "new",
+              "text": "Preview spreadsheet deposits before posting them to the rent ledger."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "top-up-native",
