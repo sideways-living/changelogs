@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "262f60b982f2a0785d3089d600ca1dc4600eea3ff36c7a3a40dc53609277f3ea",
+  "feedRevision": "1b556538131c3f6d436ee41b817cbbf678ab3af07220783fd05b03db14f63a97",
   "apps": [
     {
       "id": "alwayskey",
@@ -40377,6 +40377,22 @@
             {
               "category": "new",
               "text": "Preview spreadsheet deposits before posting them to the rent ledger."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.9",
+          "date": "2026-12-05",
+          "kind": "release",
+          "version": "0.2.9",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Automatic hourly encrypted off-site backups protect ledger accounts and settings, with each uploaded copy checked by downloading and restoring it separately."
+            },
+            {
+              "category": "new",
+              "text": "Settings shows the latest verified off-site backup and highlights failed or stale backup status."
             }
           ]
         }
