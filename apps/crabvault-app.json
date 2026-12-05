@@ -2306,6 +2306,26 @@
           "text": "Identification deletion now preserves unrelated profile tiles and values after the encrypted vault is reopened."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-05-faceonshow",
+      "date": "2026-12-05",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Profiles can now select a FaceOnShow name from a catalogue shared across the encrypted vault."
+        },
+        {
+          "category": "new",
+          "text": "Each FaceOnShow name can display and manage the services where that name has been used."
+        },
+        {
+          "category": "new",
+          "text": "FaceOnShow names, profile selections and services persist through encrypted save, reopen and synchronization."
+        }
+      ]
     }
   ],
   "sourceAudit": {
