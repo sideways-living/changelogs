@@ -206,6 +206,22 @@
           "text": "Preview spreadsheet deposits before posting them to the rent ledger."
         }
       ]
+    },
+    {
+      "id": "rental-ledger-0.2.9",
+      "date": "2026-12-05",
+      "kind": "release",
+      "version": "0.2.9",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Automatic hourly encrypted off-site backups protect ledger accounts and settings, with each uploaded copy checked by downloading and restoring it separately."
+        },
+        {
+          "category": "new",
+          "text": "Settings shows the latest verified off-site backup and highlights failed or stale backup status."
+        }
+      ]
     }
   ]
 }
