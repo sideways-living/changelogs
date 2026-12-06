@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "9efcd63ce22bd71e5c97dcb31d98aaddbe3f44f149c8165e0a9c243b347e3150",
+  "feedRevision": "3829b481633c74bcbeb56772a9be10b4c40bc0dda9a5e5d79eb945289d82aad9",
   "apps": [
     {
       "id": "alwayskey",
@@ -9424,6 +9424,30 @@
             {
               "category": "new",
               "text": "FaceOnShow names, profile selections and services persist through encrypted save, reopen and synchronization."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-07-profile-switch-tiles",
+          "date": "2026-12-07",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Profile switching and profile-section expansion no longer use a recursive accessibility structure that could crash the Mac app."
+            },
+            {
+              "category": "ui",
+              "text": "Collapsed profile tiles now open or close from their complete header area."
+            },
+            {
+              "category": "ui",
+              "text": "Passports now use one Details page image while driver licences and proof-of-age or photo cards retain Front and Back images."
+            },
+            {
+              "category": "new",
+              "text": "Banking security details now record and display the date of the last branch visit."
             }
           ]
         }
