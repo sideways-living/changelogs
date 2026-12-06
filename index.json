@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "54f7dfe7b8e0026a2a56f61ec54c70231f7214e4fd034d09f3a3d0e9deae5f02",
+  "feedRevision": "30c987671e8a2f4bdaf9e7f6372b03b5b1a2370c795175cb08f26c1ac95272a9",
   "apps": [
     {
       "id": "alwayskey",
@@ -40473,6 +40473,22 @@
             {
               "category": "ui",
               "text": "Arrears day counts appear only when an amount is owing, keeping zero-arrears rows cleaner."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.3.1",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.3.1",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Agency details align to the right, with the agency name shown only when no logo is present. Property addresses wrap when needed, and the report has simpler bond and currency details."
+            },
+            {
+              "category": "new",
+              "text": "Choose the statement as-at date beside PDF export. Delete a property after confirmation and restore its intact ledger from Settings."
             }
           ]
         }
