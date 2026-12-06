@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "a39dcba5ce37cefdf4fdae4fb30449541d6b559ce6cbd5395cbeaffa4c83dd65",
+  "feedRevision": "a84d0af8de9abebb13dd64c3f3cb0350ab5b67efe58d03c97914851e0820069a",
   "apps": [
     {
       "id": "alwayskey",
@@ -40429,6 +40429,26 @@
             {
               "category": "fix",
               "text": "Hosted sign-in guidance now describes the online account and password recovery correctly."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.11",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.2.11",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Ledger PDFs use agency-only branding, and the transaction table shows rent arrears before each payment."
+            },
+            {
+              "category": "fix",
+              "text": "Final rent captions end at move-out and compare payments against the shortened period."
+            },
+            {
+              "category": "new",
+              "text": "Edit the move-in date in tenancy details, with previous dates and any rent-coverage changes retained in the audit trail."
             }
           ]
         }
