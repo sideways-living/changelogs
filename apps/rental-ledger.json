@@ -222,6 +222,22 @@
           "text": "Settings shows the latest verified off-site backup and highlights failed or stale backup status."
         }
       ]
+    },
+    {
+      "id": "rental-ledger-0.2.10",
+      "date": "2026-12-07",
+      "kind": "release",
+      "version": "0.2.10",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Operators can issue private, one-hour password reset links so users can choose a new password without changing ledger records or settings."
+        },
+        {
+          "category": "fix",
+          "text": "Hosted sign-in guidance now describes the online account and password recovery correctly."
+        }
+      ]
     }
   ]
 }
