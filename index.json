@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "30c987671e8a2f4bdaf9e7f6372b03b5b1a2370c795175cb08f26c1ac95272a9",
+  "feedRevision": "27c6c10a8bbe35fe0246d7b2a049751eabe76d66e3dc5e7dd8bbb5d9de52baff",
   "apps": [
     {
       "id": "alwayskey",
@@ -40489,6 +40489,18 @@
             {
               "category": "new",
               "text": "Choose the statement as-at date beside PDF export. Delete a property after confirmation and restore its intact ledger from Settings."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.3.2",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.3.2",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Statements omit the lengthy arrears explanation and routine agency email, jurisdiction and rent-schedule appendix for a cleaner finish."
             }
           ]
         }
