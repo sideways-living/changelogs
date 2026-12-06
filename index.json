@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "a84d0af8de9abebb13dd64c3f3cb0350ab5b67efe58d03c97914851e0820069a",
+  "feedRevision": "85925b002688c5ac19b6b32c3a38d9a9270c70b6a8b0837dfab39952d5a2fa74",
   "apps": [
     {
       "id": "alwayskey",
@@ -40449,6 +40449,18 @@
             {
               "category": "new",
               "text": "Edit the move-in date in tenancy details, with previous dates and any rent-coverage changes retained in the audit trail."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.12",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.2.12",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Rent arrears show their day count on a second line beneath the amount, using singular or plural wording in the app and PDF."
             }
           ]
         }
