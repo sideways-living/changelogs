@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "85925b002688c5ac19b6b32c3a38d9a9270c70b6a8b0837dfab39952d5a2fa74",
+  "feedRevision": "54f7dfe7b8e0026a2a56f61ec54c70231f7214e4fd034d09f3a3d0e9deae5f02",
   "apps": [
     {
       "id": "alwayskey",
@@ -40461,6 +40461,18 @@
             {
               "category": "ui",
               "text": "Rent arrears show their day count on a second line beneath the amount, using singular or plural wording in the app and PDF."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.2.13",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.2.13",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Arrears day counts appear only when an amount is owing, keeping zero-arrears rows cleaner."
             }
           ]
         }
