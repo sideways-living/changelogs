@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "27c6c10a8bbe35fe0246d7b2a049751eabe76d66e3dc5e7dd8bbb5d9de52baff",
+  "feedRevision": "9efcd63ce22bd71e5c97dcb31d98aaddbe3f44f149c8165e0a9c243b347e3150",
   "apps": [
     {
       "id": "alwayskey",
@@ -40501,6 +40501,22 @@
             {
               "category": "ui",
               "text": "Statements omit the lengthy arrears explanation and routine agency email, jurisdiction and rent-schedule appendix for a cleaner finish."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.3.3",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.3.3",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Printed ledgers and receipts show agency text on the left and the logo on the right, right-aligned monetary headings, and a dash between move-in and move-out dates. Bottom notes and additional-details appendices are removed."
+            },
+            {
+              "category": "new",
+              "text": "Record a bond amount and received date when creating or editing a tenancy. Existing receipts remain intact and new entries appear in bond totals and statements."
             }
           ]
         }
