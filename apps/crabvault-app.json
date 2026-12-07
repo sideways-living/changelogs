@@ -2350,6 +2350,26 @@
           "text": "Banking security details now record and display the date of the last branch visit."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-08-identity-import-isolation",
+      "date": "2026-12-08",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "Adding one identification document now creates only its selected identification type and does not reuse its image across unrelated identity records."
+        },
+        {
+          "category": "fix",
+          "text": "Corrected OCR values are checked against the selected identification type again when the encrypted profile is saved."
+        },
+        {
+          "category": "fix",
+          "text": "Existing profiles ignore incorrectly shared identity-image links while preserving the original encrypted files."
+        }
+      ]
     }
   ],
   "sourceAudit": {
