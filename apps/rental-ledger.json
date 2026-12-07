@@ -326,6 +326,18 @@
           "text": "Record a bond amount and received date when creating or editing a tenancy. Existing receipts remain intact and new entries appear in bond totals and statements."
         }
       ]
+    },
+    {
+      "id": "rental-ledger-0.3.4",
+      "date": "2026-12-07",
+      "kind": "release",
+      "version": "0.3.4",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Edit payments, bond receipts, notices and inspections directly from each ledger row. Change dates, references, text and allocations with confirmation, a retained audit history and recalculated statements."
+        }
+      ]
     }
   ]
 }
