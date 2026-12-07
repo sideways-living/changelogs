@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "5ceb53c53679f90e420419f0b72fd726b7f92c3e095e6132e85069d6d88ae382",
+  "feedRevision": "e01c4aa89dcfce28460df1a26712c6911b6239636655e0c8560e0b554b9be36b",
   "apps": [
     {
       "id": "alwayskey",
@@ -40565,6 +40565,18 @@
             {
               "category": "new",
               "text": "Delete ledger payments, bond receipts, notices and inspections directly after confirmation, without posting a reversal. Totals and PDFs update while original details remain in the audit trail."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.3.6",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.3.6",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Screen and printed statement summaries use an ordered six-row, three-column grid with uppercase labels and larger values. Rent credit, arrears and bond details each have their own fields, and property addresses can wrap over two lines."
             }
           ]
         }
