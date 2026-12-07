@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "e01c4aa89dcfce28460df1a26712c6911b6239636655e0c8560e0b554b9be36b",
+  "feedRevision": "2d79920887e1d09e1052454e30c54d232074c41440b64b3d10bed7602e41bc75",
   "apps": [
     {
       "id": "alwayskey",
@@ -9448,6 +9448,26 @@
             {
               "category": "new",
               "text": "Banking security details now record and display the date of the last branch visit."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-08-identity-import-isolation",
+          "date": "2026-12-08",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "fix",
+              "text": "Adding one identification document now creates only its selected identification type and does not reuse its image across unrelated identity records."
+            },
+            {
+              "category": "fix",
+              "text": "Corrected OCR values are checked against the selected identification type again when the encrypted profile is saved."
+            },
+            {
+              "category": "fix",
+              "text": "Existing profiles ignore incorrectly shared identity-image links while preserving the original encrypted files."
             }
           ]
         }
