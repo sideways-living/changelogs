@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "862f7cf443123d8b031f37e4fd6f5f2e0a4e20f3b60323334474ecea567f8cee",
+  "feedRevision": "5ceb53c53679f90e420419f0b72fd726b7f92c3e095e6132e85069d6d88ae382",
   "apps": [
     {
       "id": "alwayskey",
@@ -40553,6 +40553,18 @@
             {
               "category": "new",
               "text": "Edit payments, bond receipts, notices and inspections directly from each ledger row. Change dates, references, text and allocations with confirmation, a retained audit history and recalculated statements."
+            }
+          ]
+        },
+        {
+          "id": "rental-ledger-0.3.5",
+          "date": "2026-12-07",
+          "kind": "release",
+          "version": "0.3.5",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Delete ledger payments, bond receipts, notices and inspections directly after confirmation, without posting a reversal. Totals and PDFs update while original details remain in the audit trail."
             }
           ]
         }
