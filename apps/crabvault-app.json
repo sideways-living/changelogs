@@ -2370,6 +2370,26 @@
           "text": "Existing profiles ignore incorrectly shared identity-image links while preserving the original encrypted files."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-08-responsive-profile-read-mode",
+      "date": "2026-12-08",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "fix",
+          "text": "The profile detail pane now remains fully visible when the Mac window narrows while the profile list retains its wide normal size."
+        },
+        {
+          "category": "ui",
+          "text": "Saved profile and tile values now use compact natural read layouts, with complete grouped controls shown only during editing."
+        },
+        {
+          "category": "ui",
+          "text": "Profile summaries now present concise onboarding, photo, address and contact information with responsive wrapping."
+        }
+      ]
     }
   ],
   "sourceAudit": {
