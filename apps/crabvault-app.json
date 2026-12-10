@@ -2390,6 +2390,26 @@
           "text": "Profile summaries now present concise onboarding, photo, address and contact information with responsive wrapping."
         }
       ]
+    },
+    {
+      "id": "crabvault-development-2026-12-10-emergency-cheat-sheet",
+      "date": "2026-12-10",
+      "kind": "development",
+      "version": null,
+      "changes": [
+        {
+          "category": "new",
+          "text": "Every saved profile can now export a compact A4 Emergency Cheat Sheet with important personal, contact-history and populated module information."
+        },
+        {
+          "category": "new",
+          "text": "Banking summaries include credentials, security details, accounts, cards and PayIDs, while communication histories continue across additional pages when needed."
+        },
+        {
+          "category": "ui",
+          "text": "The native Mac, iPhone and iPad save flow clearly warns that the exported PDF is unencrypted and may contain sensitive information."
+        }
+      ]
     }
   ],
   "sourceAudit": {
