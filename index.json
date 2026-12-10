@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "599777951746fc1635787eb6ced60fb8d532fe0232e57161dce3b29cf170cd31",
+  "feedRevision": "ac271b0aa6ee97d82e85a9905fbc810cee778e7b1742dadbe81b6237b3d4236f",
   "apps": [
     {
       "id": "alwayskey",
@@ -9488,6 +9488,26 @@
             {
               "category": "ui",
               "text": "Profile summaries now present concise onboarding, photo, address and contact information with responsive wrapping."
+            }
+          ]
+        },
+        {
+          "id": "crabvault-development-2026-12-10-emergency-cheat-sheet",
+          "date": "2026-12-10",
+          "kind": "development",
+          "version": null,
+          "changes": [
+            {
+              "category": "new",
+              "text": "Every saved profile can now export a compact A4 Emergency Cheat Sheet with important personal, contact-history and populated module information."
+            },
+            {
+              "category": "new",
+              "text": "Banking summaries include credentials, security details, accounts, cards and PayIDs, while communication histories continue across additional pages when needed."
+            },
+            {
+              "category": "ui",
+              "text": "The native Mac, iPhone and iPad save flow clearly warns that the exported PDF is unencrypted and may contain sensitive information."
             }
           ]
         }
