@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "ac271b0aa6ee97d82e85a9905fbc810cee778e7b1742dadbe81b6237b3d4236f",
+  "feedRevision": "dfbe42a322363edc1322c3bbcac227406239506a19100ebb927900ede31eb617",
   "apps": [
     {
       "id": "alwayskey",
@@ -6271,6 +6271,47 @@
         "accessUrl": "https://cardsnap.cc/",
         "accessLabel": "Open product / sign in",
         "requestAccessUrl": "mailto:guineapigs@sideways.living?subject=CardSnap%20access",
+        "relatedProductId": null
+      }
+    },
+    {
+      "id": "contact-poster-studio",
+      "name": "Contact Poster Studio",
+      "historyStatus": "partial",
+      "recordedFrom": "2026-12-12",
+      "commencedAt": null,
+      "coverageNote": "This entry covers the standalone prototype for specification revision 3.5. Earlier development history is pending review.",
+      "entries": [
+        {
+          "id": "contact-poster-studio-spec-35-prototype",
+          "date": "2026-12-12",
+          "occurredAt": "2026-12-11T22:09:19Z",
+          "kind": "development",
+          "version": null,
+          "summary": "A standalone prototype now renders a poster and a square contact photo from an original logo. Display simulations are illustrative. Physical-device verification and integration with the existing application remain pending.",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Review six avatar sizes and illustrative vehicle, wearable, tablet and home display layouts in light and dark settings."
+            },
+            {
+              "category": "performance",
+              "text": "Refresh a selected layout across saved projects while retaining previous revisions and reusing unchanged artwork."
+            }
+          ]
+        }
+      ],
+      "product": {
+        "informationPath": "/Products/contact-poster-studio",
+        "summary": "Prepare logo artwork for contact photos and posters and review how it might appear on different displays.",
+        "gettingStarted": [
+          "Choose a logo and background in the prototype.",
+          "Review the circular crop and small previews, then save a local revision.",
+          "Export PNG artwork for manual review."
+        ],
+        "availability": "Standalone prototype under development. No public release confirmed.",
+        "accessUrl": null,
+        "requestAccessUrl": null,
         "relatedProductId": null
       }
     },
