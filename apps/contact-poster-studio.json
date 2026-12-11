@@ -1,0 +1,41 @@
+{
+  "id": "contact-poster-studio",
+  "name": "Contact Poster Studio",
+  "historyStatus": "partial",
+  "recordedFrom": "2026-12-12",
+  "commencedAt": null,
+  "coverageNote": "This entry covers the standalone prototype for specification revision 3.5. Earlier development history is pending review.",
+  "entries": [
+    {
+      "id": "contact-poster-studio-spec-35-prototype",
+      "date": "2026-12-12",
+      "occurredAt": "2026-12-11T22:09:19Z",
+      "kind": "development",
+      "version": null,
+      "summary": "A standalone prototype now renders a poster and a square contact photo from an original logo. Display simulations are illustrative. Physical-device verification and integration with the existing application remain pending.",
+      "changes": [
+        {
+          "category": "ui",
+          "text": "Review six avatar sizes and illustrative vehicle, wearable, tablet and home display layouts in light and dark settings."
+        },
+        {
+          "category": "performance",
+          "text": "Refresh a selected layout across saved projects while retaining previous revisions and reusing unchanged artwork."
+        }
+      ]
+    }
+  ],
+  "product": {
+    "informationPath": "/Products/contact-poster-studio",
+    "summary": "Prepare logo artwork for contact photos and posters and review how it might appear on different displays.",
+    "gettingStarted": [
+      "Choose a logo and background in the prototype.",
+      "Review the circular crop and small previews, then save a local revision.",
+      "Export PNG artwork for manual review."
+    ],
+    "availability": "Standalone prototype under development. No public release confirmed.",
+    "accessUrl": null,
+    "requestAccessUrl": null,
+    "relatedProductId": null
+  }
+}
