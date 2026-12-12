@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "866d21f0b3b12b9ddee9467ea4e4718751c6119e395b361106b0935693637e6b",
+  "feedRevision": "dc1f7e29d84d23f829dfeedadec061039f4838cc4e1647d3c8aaf5301d3bdf76",
   "apps": [
     {
       "id": "alwayskey",
@@ -6283,6 +6283,28 @@
       "coverageNote": "History covers the specification 3.5 browser prototype and native Apple development. Earlier project records remain unverified.",
       "entries": [
         {
+          "id": "contact-poster-studio-35-mac-preservation-03",
+          "date": "2026-12-12",
+          "occurredAt": "2026-12-12T01:03:39Z",
+          "kind": "development",
+          "version": null,
+          "summary": "Compiled the native Mac and iOS Simulator apps locally and added portable native project backups. Private iCloud delivery and complete interactive acceptance remain unverified.",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Back up saved native projects with original logos and parallel revision history, then restore a separate copy."
+            },
+            {
+              "category": "fix",
+              "text": "Resolved the native build failure and allowed local iOS launch checks when the Simulator window application is unavailable."
+            },
+            {
+              "category": "ui",
+              "text": "Open the full recorded development history and current native version from About."
+            }
+          ]
+        },
+        {
           "id": "contact-poster-studio-35-native-refresh-02",
           "date": "2026-12-12",
           "occurredAt": "2026-12-12T00:45:25Z",
@@ -6359,11 +6381,11 @@
         "informationPath": "/Products/contact-poster-studio",
         "summary": "Prepare logo artwork for contact photos and posters and review how it might appear on different displays.",
         "gettingStarted": [
-          "Choose a logo and background in the prototype.",
-          "Review the circular crop and small previews, then save a local revision.",
-          "Export PNG artwork for manual review."
+          "Open the native development project or standalone browser prototype supplied with the restricted source package.",
+          "Choose a logo and background, review the circular crop and save a revision.",
+          "Export PNG artwork for manual review. Back up saved native projects before transferring or restoring them."
         ],
-        "availability": "Browser prototype available for local testing. Native Apple builds and iCloud delivery are unverified.",
+        "availability": "Restricted development preview. Mac and iOS Simulator builds have launched locally; private iCloud delivery and physical-device testing remain unverified.",
         "accessUrl": null,
         "requestAccessUrl": null,
         "relatedProductId": null
