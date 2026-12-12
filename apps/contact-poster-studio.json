@@ -7,6 +7,24 @@
   "coverageNote": "History covers the specification 3.5 browser prototype and native Apple development. Earlier project records remain unverified.",
   "entries": [
     {
+      "id": "contact-poster-studio-35-native-refresh-02",
+      "date": "2026-12-12",
+      "occurredAt": "2026-12-12T00:45:25Z",
+      "kind": "development",
+      "version": null,
+      "summary": "Added selective regeneration and cross-device revision checks to the native Apple source. Xcode compilation, app launch and private iCloud delivery remain unverified.",
+      "changes": [
+        {
+          "category": "performance",
+          "text": "Refresh one layout across saved versions, including parallel edits, and reuse matching PNGs from a local cache. Optional formats remain opt-in."
+        },
+        {
+          "category": "ui",
+          "text": "Compare a saved revision’s settings and original logo across devices using a short verification code."
+        }
+      ]
+    },
+    {
       "id": "contact-poster-studio-35-native-revision-protection",
       "date": "2026-12-12",
       "occurredAt": "2026-12-12T00:19:30Z",
