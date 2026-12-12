@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "262b98e131aef4ca5004513617c1253a29d282fbc53ec02d0a82557f6486fe0d",
+  "feedRevision": "c124e9a62e35c2f2d9f488d305abe04b5f0acacb180f287e76f388bd40b3876b",
   "apps": [
     {
       "id": "alwayskey",
@@ -6282,6 +6282,24 @@
       "commencedAt": null,
       "coverageNote": "History covers the specification 3.5 browser prototype and native Apple development. Earlier project records remain unverified.",
       "entries": [
+        {
+          "id": "contact-poster-studio-35-native-revision-protection",
+          "date": "2026-12-12",
+          "occurredAt": "2026-12-12T00:19:30Z",
+          "kind": "development",
+          "version": null,
+          "summary": "Added native draft protection, parallel revision review and illustrative display previews. Apple builds and live iCloud delivery still require verification.",
+          "changes": [
+            {
+              "category": "ui",
+              "text": "Review separate versions of a project and choose whether to save changes before switching. Preview the universal photo in light and dark display simulations."
+            },
+            {
+              "category": "fix",
+              "text": "Check available copies of original logos by checksum so an incomplete copy cannot hide a valid one."
+            }
+          ]
+        },
         {
           "id": "contact-poster-studio-35-native-icloud-backup",
           "date": "2026-12-12",
