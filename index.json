@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "dfbe42a322363edc1322c3bbcac227406239506a19100ebb927900ede31eb617",
+  "feedRevision": "262b98e131aef4ca5004513617c1253a29d282fbc53ec02d0a82557f6486fe0d",
   "apps": [
     {
       "id": "alwayskey",
@@ -6280,8 +6280,26 @@
       "historyStatus": "partial",
       "recordedFrom": "2026-12-12",
       "commencedAt": null,
-      "coverageNote": "This entry covers the standalone prototype for specification revision 3.5. Earlier development history is pending review.",
+      "coverageNote": "History covers the specification 3.5 browser prototype and native Apple development. Earlier project records remain unverified.",
       "entries": [
+        {
+          "id": "contact-poster-studio-35-native-icloud-backup",
+          "date": "2026-12-12",
+          "occurredAt": "2026-12-12T00:15:30Z",
+          "kind": "development",
+          "version": null,
+          "summary": "Started a shared native iPhone, iPad and Mac app. Private iCloud syncing is configured in source and awaits signed builds and two-device verification.",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Back up all saved revisions of a browser project and restore a separate copy, including original logos and exact saved artwork."
+            },
+            {
+              "category": "new",
+              "text": "Added native SwiftUI editing, PNG export and browser project import in source. Saved revisions and original logos are designed to sync through private CloudKit."
+            }
+          ]
+        },
         {
           "id": "contact-poster-studio-spec-35-prototype",
           "date": "2026-12-12",
@@ -6309,7 +6327,7 @@
           "Review the circular crop and small previews, then save a local revision.",
           "Export PNG artwork for manual review."
         ],
-        "availability": "Standalone prototype under development. No public release confirmed.",
+        "availability": "Browser prototype available for local testing. Native Apple builds and iCloud delivery are unverified.",
         "accessUrl": null,
         "requestAccessUrl": null,
         "relatedProductId": null
