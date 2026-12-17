@@ -7,6 +7,48 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
+      "id": "public-release-485834830",
+      "date": "2026-12-17",
+      "occurredAt": "2026-12-17T04:25:34Z",
+      "kind": "release",
+      "version": "0.2.50",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Adds approved email and per-device activation for new installations."
+        },
+        {
+          "category": "new",
+          "text": "Supports a temporary replacement-Mac overlap when moving devices."
+        },
+        {
+          "category": "new",
+          "text": "Adds flexible statement date entry using either explicit dates or a duration and end date."
+        },
+        {
+          "category": "ui",
+          "text": "Simplifies new-profile creation and removes the redundant sidebar."
+        },
+        {
+          "category": "ui",
+          "text": "Adds optional Australia Post barcode setup guidance."
+        },
+        {
+          "category": "ui",
+          "text": "Makes merchant API settings safer and explains the effect of changing them."
+        },
+        {
+          "category": "fix",
+          "text": "Corrects misleading update messages when the installed build is newer than a stale published feed."
+        },
+        {
+          "category": "fix",
+          "text": "Prevents revoked installations from generating or exporting while preserving local profile data."
+        }
+      ],
+      "releaseUrl": "https://github.com/sideways-living/releases/releases/tag/BKSTMT-v0.2.50"
+    },
+    {
       "id": "history-116f043e02fcc98af38d",
       "date": "2026-11-30",
       "occurredAt": "2026-11-29T15:30:39+00:00",
