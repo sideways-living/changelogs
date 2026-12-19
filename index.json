@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-20",
   "dateTimezone": "Australia/Melbourne",
   "coverage": "partial",
   "reconstruction": {
@@ -9,7 +9,7 @@
     "originalCommencement": "only recorded where supported by dated evidence",
     "rawEvidencePublic": false
   },
-  "feedRevision": "cc8bc551d47369a97e12069537a9ebcb64c44e04b4ae092e5351e933b392ee5e",
+  "feedRevision": "d2650a2e69c9af1237353b75ea0ef03f43505e58e9d7e3f27731bf782ba293e6",
   "apps": [
     {
       "id": "alwayskey",
@@ -430,6 +430,20 @@
       "commencedAt": null,
       "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
       "entries": [
+        {
+          "id": "public-release-489171677",
+          "date": "2026-12-20",
+          "occurredAt": "2026-12-19T14:51:21Z",
+          "kind": "release",
+          "version": "0.2.52",
+          "changes": [
+            {
+              "category": "new",
+              "text": "Published version 0.2.52. See the product download page for availability and release details."
+            }
+          ],
+          "releaseUrl": "https://github.com/sideways-living/releases/releases/tag/BKSTMT-v0.2.52"
+        },
         {
           "id": "public-release-485834830",
           "date": "2026-12-17",

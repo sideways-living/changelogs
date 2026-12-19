@@ -7,6 +7,20 @@
   "coverageNote": "Available source records have been reconstructed and accounted for. Some early revisions retain only module-level descriptions; this does not establish an earlier undocumented commencement date.",
   "entries": [
     {
+      "id": "public-release-489171677",
+      "date": "2026-12-20",
+      "occurredAt": "2026-12-19T14:51:21Z",
+      "kind": "release",
+      "version": "0.2.52",
+      "changes": [
+        {
+          "category": "new",
+          "text": "Published version 0.2.52. See the product download page for availability and release details."
+        }
+      ],
+      "releaseUrl": "https://github.com/sideways-living/releases/releases/tag/BKSTMT-v0.2.52"
+    },
+    {
       "id": "public-release-485834830",
       "date": "2026-12-17",
       "occurredAt": "2026-12-17T04:25:34Z",
